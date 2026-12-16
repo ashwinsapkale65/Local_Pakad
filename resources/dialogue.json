@@ -1,0 +1,12 @@
+{
+  "start": ["अरे देवा! आज पण उशीर झाला!", "Oh no! Late again!"],
+  "bump": ["काका, जरा बाजूला व्हा ना!", "Kaka, a little room please!"],
+  "trip": ["अरे बापरे! सांभाळून!", "Watch your step!"],
+  "chai": ["एक कटिंग पाहिजे राव!", "One cutting chai, please!"],
+  "station": ["कोपरखैरणे आलं!", "Kopar Khairane!"],
+  "bridge": ["पूल ओलांडून फलाट २ वर जा", "Over the bridge to Platform 2"],
+  "train": ["आली आली! आपली लोकल आली!", "There's our local!"],
+  "board": ["उजवी लेन पकडा!", "Take the right lane!"],
+  "late": ["संपलं! आज साहेब ओरडणार!", "That's it! The boss will have my head!"],
+  "won": ["नाद नाही करायचा मुंबईकरांचा!", "Nobody beats a Mumbaikar!"]
+}
