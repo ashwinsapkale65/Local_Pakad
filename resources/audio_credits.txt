@@ -1,0 +1,27 @@
+Local Pakad! • Offline speech credits • Development build 0.3.0
+
+Original multilingual script and fictional railway announcements. Synthetic voices. No official railway recording or soundtrack is used. No model weights are included in the game. Lines were synthesized locally, adjusted for character and pacing, trimmed, levelled and encoded to Ogg Vorbis.
+
+Marathi and Hindi
+Sulabh Katiyar, Indic Tiny TTS Marathi and Hindi (2026), acoustic weights under Creative Commons Attribution 4.0.
+https://huggingface.co/sulabhkatiyar/indic-tiny-tts-marathi
+https://huggingface.co/sulabhkatiyar/indic-tiny-tts-hindi
+The models use Vocos mel-24kHz from charactr (MIT).
+https://huggingface.co/charactr/vocos-mel-24khz
+
+Training corpora
+Praveen Srinivasa Varadhan, Ashwin Sankar, Giri Raju and Mitesh M. Khapra. Rasa, Building Expressive Speech Synthesis Systems for Indian Languages in Low-resource Settings, INTERSPEECH 2024. AI4Bharat, CC BY 4.0.
+https://huggingface.co/datasets/ai4bharat/Rasa
+Marathi male voice uses LIMMITS 2024, SYSPIN project, © Indian Institute of Science, Bangalore, SPIRE Lab. CC BY 4.0 under the terms below. The model notes leave speaker consent for voice-model release undocumented. Public commercial clearance remains open.
+https://ee.iisc.ac.in/limmitsdataset/SYSPIN-Dataset-Terms.pdf
+
+English
+Michael Hansen, Piper en_US libritts_r medium. LibriTTS-R, OpenSLR 141, CC BY 4.0. English phonemes derived with the CMU Pronouncing Dictionary, Carnegie Mellon University, plus original local pronunciations.
+https://huggingface.co/rhasspy/piper-voices/blob/main/en/en_US/libritts_r/medium/MODEL_CARD
+https://www.openslr.org/141/
+https://github.com/cmusphinx/cmudict
+
+CC BY 4.0 terms
+https://creativecommons.org/licenses/by/4.0/
+
+No endorsement by the contributors or railway operators is implied.

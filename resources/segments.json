@@ -1,0 +1,6 @@
+[
+ ["residential",0,64],["crossing",64,96],["commercial",96,144],
+ ["market",144,232],["crossing",232,256],["approach",256,318],
+ ["ticket",318,324],["entrance",324,340],["stairs",340,356],
+ ["bridge",356,377],["stairs",377,393],["platform",393,446],["boarding",446,464]
+]

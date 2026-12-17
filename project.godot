@@ -20,6 +20,7 @@ config/features=PackedStringArray("4.8", "Mobile")
 
 [display]
 
+tts/text_to_speech=false
 window/size/viewport_width=720
 window/size/viewport_height=1280
 window/size/window_width_override=504

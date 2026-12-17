@@ -8,7 +8,7 @@
 
 The fonts came from the Google Fonts repository with the companion OFL files. Their filenames are shorter here. The typefaces themselves are unmodified.
 
-The character meshes and skeletons, buildings, vehicles, local train, scenery and props were authored for this project using the included Blender scripts. The icon artwork, game interface, procedural poses, sound synthesis and shader are original project work. None of the GLBs contains a downloaded commercial model. The dialogue includes the Marathi lines supplied in the brief.
+The character meshes and skeletons, buildings, vehicles, local train, scenery and props were authored for this project using the included Blender scripts. The icon artwork, game interface, procedural poses, sound synthesis and shaders are original project work. None of the GLBs contains a downloaded commercial model. Phase 2 adds original vehicle, wheel and accessory models, gait curves, shader effects, bilingual dialogue and synthesized loops. The dialogue also includes Marathi lines supplied in the brief. No commercial song, recorded announcement or voice pack ships with the game. The [Phase 3 audio notices](AUDIO_LICENSES.md) cover the synthetic voices and public-release limitations.
 
 The attempted Kenney Nature Kit download returned HTTP 403. No files from that kit were used. No outside character or animation pack is required. The project makes no new licence grant for original game content.
 

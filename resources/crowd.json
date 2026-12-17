@@ -1,0 +1,14 @@
+{
+ "roles":{
+ "office":["arjun",1.41,0.65,0.78,0.18,"watch",""],
+ "student":["meera",1.56,0.55,0.74,0.12,"phone",""],
+ "senior":["dev",0.82,1.8,0.88,0.4,"idle",""],
+ "commuter":["sahil",1.33,0.8,0.81,0.22,"idle",""],
+ "staff":["sahil",1.14,1.6,0.76,0.18,"watch","cap"],
+ "vendor":["dev",0.92,2.3,0.74,0.33,"idle",""],
+ "delivery":["meera",1.64,0.44,0.82,0.12,"watch","courier"],
+ "tourist":["dev",1.06,1.4,0.87,0.31,"idle","shades"],
+ "dabbawala":["sahil",1.46,0.67,0.79,0.17,"watch","dabba"]
+ },
+ "flows":[["Morning",0.55,0.92,0.26,2],["Office rush",0.78,1.1,0.35,3],["Heavy rush",1,1.17,0.45,5],["Evening",0.83,1.02,0.76,4],["Weekend",0.45,0.84,0.55,2]]
+}

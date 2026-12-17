@@ -1,12 +1,210 @@
 {
-  "start": ["अरे देवा! आज पण उशीर झाला!", "Oh no! Late again!"],
-  "bump": ["काका, जरा बाजूला व्हा ना!", "Kaka, a little room please!"],
-  "trip": ["अरे बापरे! सांभाळून!", "Watch your step!"],
-  "chai": ["एक कटिंग पाहिजे राव!", "One cutting chai, please!"],
-  "station": ["कोपरखैरणे आलं!", "Kopar Khairane!"],
-  "bridge": ["पूल ओलांडून फलाट २ वर जा", "Over the bridge to Platform 2"],
-  "train": ["आली आली! आपली लोकल आली!", "There's our local!"],
-  "board": ["उजवी लेन पकडा!", "Take the right lane!"],
-  "late": ["संपलं! आज साहेब ओरडणार!", "That's it! The boss will have my head!"],
-  "won": ["नाद नाही करायचा मुंबईकरांचा!", "Nobody beats a Mumbaikar!"]
+  "start": [
+    "अरे देवा! आज पण उशीर झाला!",
+    "Oh no! Late again!"
+  ],
+  "bump": [
+    "काका, जरा बाजूला व्हा ना!",
+    "Kaka, a little room please!"
+  ],
+  "trip": [
+    "अरे बापरे! सांभाळून!",
+    "Watch your step!"
+  ],
+  "chai": [
+    "एक कटिंग पाहिजे राव!",
+    "One cutting chai, please!"
+  ],
+  "station": [
+    "कोपरखैरणे आलं!",
+    "Kopar Khairane!"
+  ],
+  "bridge": [
+    "पुलावरची पाटी बघा!",
+    "Check the sign on the bridge!"
+  ],
+  "train": [
+    "आली आली! आपली लोकल आली!",
+    "There's our local!"
+  ],
+  "board": [
+    "हिरवी खूण पकडा!",
+    "Head for the green marker!"
+  ],
+  "late": [
+    "संपलं! आज साहेब ओरडणार!",
+    "That's it! The boss will have my head!"
+  ],
+  "won": [
+    "नाद नाही करायचा मुंबईकरांचा!",
+    "Nobody beats a Mumbaikar!"
+  ],
+  "start_2": [
+    "आज तरी वेळेत पोहोचू दे!",
+    "Let me make it today!"
+  ],
+  "start_3": [
+    "डबा घेतला. आता डबा पकडायचा!",
+    "Lunch box packed. Time to catch my coach!"
+  ],
+  "start_4": [
+    "अलार्मला पण आज सुट्टी होती का?",
+    "Did my alarm take the day off?"
+  ],
+  "start_5": [
+    "चहाचा शेवटचा घोट महागात पडला!",
+    "That last sip of tea cost me!"
+  ],
+  "bump_2": [
+    "माफ करा हो, पाय घसरला!",
+    "Sorry! Lost my footing!"
+  ],
+  "trip_2": [
+    "खड्डा की मिनी तलाव?",
+    "Pothole or swimming pool?"
+  ],
+  "trip_3": [
+    "बुटांची आज परीक्षा आहे!",
+    "My shoes are having a day!"
+  ],
+  "chai_2": [
+    "कटिंग छोटी, ताकद मोठी!",
+    "A tiny glass with a big kick!"
+  ],
+  "station_2": [
+    "तिकीट खिशात आहे ना?",
+    "Ticket in my pocket, right?"
+  ],
+  "station_3": [
+    "पाटी दिसली, जीवात जीव आला!",
+    "That yellow sign is a relief!"
+  ],
+  "train_2": [
+    "खिडकीची जागा मिळेल का?",
+    "Think I'll get a window seat?"
+  ],
+  "late_2": [
+    "आज पण साहेबांचा फोन येणार!",
+    "Here comes another call from the boss!"
+  ],
+  "late_3": [
+    "मी वेळेत होतो, घड्याळ पुढे होतं!",
+    "I was on time. My watch was early!"
+  ],
+  "won_2": [
+    "लोकल मिळाली, आता जग जिंकलं!",
+    "Caught the local. I can do anything!"
+  ],
+  "won_3": [
+    "मुंबईकर आहे भावा!",
+    "That's a Mumbaikar for you!"
+  ],
+  "tired": [
+    "एक कटिंग झाली असती तर बरं झालं असतं!",
+    "Could really use a cutting chai!"
+  ],
+  "tired_2": [
+    "दम लागला, जरा वेग कमी!",
+    "Out of breath. Ease up a bit!"
+  ],
+  "tired_3": [
+    "पाय म्हणतात, आज घरून काम करूया!",
+    "My legs just asked to work from home."
+  ],
+  "urgent": [
+    "घड्याळाच्या काट्यांशी शर्यत!",
+    "Racing the second hand!"
+  ],
+  "urgent_2": [
+    "शेवटची दहा सेकंदं!",
+    "Ten seconds left!"
+  ],
+  "crowd": [
+    "एवढी गर्दी कुठून आली?",
+    "Where did this crowd come from?"
+  ],
+  "crowd_2": [
+    "सगळ्यांची शिफ्ट एकाच वेळी का?",
+    "Does everyone start at nine?"
+  ],
+  "rain": [
+    "पावसानेही आज हजेरी लावली!",
+    "Even the rain clocked in today!"
+  ],
+  "rain_2": [
+    "छत्री उघडा, डबा सांभाळा!",
+    "Umbrella up. Mind the lunch box!"
+  ],
+  "rain_3": [
+    "मोजे भिजले, पण उत्साह नाही!",
+    "Socks soaked. Spirits high!"
+  ],
+  "record": [
+    "आज स्वतःचाच विक्रम मोडला!",
+    "A new personal best!"
+  ],
+  "record_2": [
+    "आजचा स्कोअर आईला दाखवणार!",
+    "Mum has to see this score!"
+  ],
+  "bridge_2": [
+    "डावी की उजवी? पाटी बघ!",
+    "Left or right? Follow the sign!"
+  ],
+  "board_2": [
+    "गाडी थांबली कीच चढा.",
+    "Wait for the train to stop."
+  ],
+  "crowd_3": [
+    "मुंबईची लोकल आणि आपली धावपळ!",
+    "Just another Mumbai local rush!"
+  ],
+  "start_6": [
+    "डबा घेतला, पास घेतला… चावी?",
+    "Lunch, pass… keys?"
+  ],
+  "start_7": [
+    "आई म्हणाली होती, पाच मिनिटं आधी निघ!",
+    "Mum did say to leave five minutes earlier."
+  ],
+  "bump_3": [
+    "माझी चूक! बॅग लागली का?",
+    "My fault! Did my bag catch you?"
+  ],
+  "trip_4": [
+    "या खड्ड्याला पत्ता द्या आता!",
+    "Give that pothole its own address!"
+  ],
+  "chai_3": [
+    "आलं जरा जास्तच झालंय!",
+    "That's quite a kick of ginger!"
+  ],
+  "station_4": [
+    "तिकीट कुठे ठेवलं? हां, वरच्या खिशात!",
+    "Where's my ticket? Ah, top pocket!"
+  ],
+  "late_4": [
+    "पुढची पकडू. तेवढ्यात चहा घेऊ.",
+    "Next train, then. Time for tea."
+  ],
+  "won_4": [
+    "उद्यापासून लवकर निघणार. नक्की!",
+    "Tomorrow I'll leave early. Promise!"
+  ],
+  "tired_4": [
+    "आज जिन्याच्या पायऱ्या वाढल्यात का?",
+    "Did they add more steps today?"
+  ],
+  "crowd_4": [
+    "आज अख्खी नवी मुंबई इथेच आहे का?",
+    "Is all of Navi Mumbai here today?"
+  ],
+  "rain_4": [
+    "छत्री माझी, पाणी शेजाऱ्याच्या छत्रीचं!",
+    "My umbrella. My neighbour's drips!"
+  ],
+  "record_3": [
+    "माझंच घड्याळ माझ्यावर खूश आहे!",
+    "Even my watch is impressed!"
+  ]
 }

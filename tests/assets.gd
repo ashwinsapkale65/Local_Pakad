@@ -36,8 +36,17 @@ func test():
 			count+=1
 	for avatar in ["arjun","meera","dev","sahil"]:
 		var person=Art.walker(root,Vector3.ZERO,0,avatar)
-		verify(person.skeleton.get_bone_count()==19,"Bone count "+avatar)
-		for state in ["idle","run","sprint","walk","jump","land","slide","stumble","victory","late"]:
+		person.enable_player()
+		person.play("walk")
+		for i in 10: person.pose(.05)
+		var walking=person.cadence
+		person.play("sprint")
+		person.pose(.05)
+		var transition=person.cadence
+		for i in 10: person.pose(.05)
+		verify(walking<transition and transition<person.cadence and person.cadence>16,"Gait blend "+avatar)
+		verify(person.skeleton.get_bone_count()==(21 if avatar=="arjun" else 19),"Bone count "+avatar)
+		for state in ["idle","run","sprint","walk","jump","land","slide","stumble","victory","late","phone","watch","dodge_left","dodge_right","stairs","fall","board","exhausted","recover","jog"]:
 			person.play(state)
 			person.pose(.161)
 			verify(person.skeleton.get_bone_pose(person.joints.head).is_finite(),"Pose "+state)
@@ -48,6 +57,6 @@ func test():
 	for pair in data.values():
 		for letter in pair[0]:
 			verify(Art.FONT.has_char(letter.unicode_at(0)),letter)
-	verify(count==35,"Expected full model set")
+	verify(count==46,"Expected full model set")
 	print("Models ",count," validation failures ",failures)
 	quit(failures)

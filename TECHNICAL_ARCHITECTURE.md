@@ -1,34 +1,34 @@
-# Technical architecture
+# Runtime architecture
 
-## Runtime
+Godot 4.8 Mobile loads [office_rush.tscn](scenes/levels/office_rush.tscn) for all three modes. The design viewport is 720 × 1280 in portrait. The root creates services for that scene. No autoload or network dependency is required.
 
-[Office Rush](scenes/levels/office_rush.tscn) is the main scene. [game.gd](scripts/core/game.gd) owns the menu, running, paused, boarding, victory and timeout states. It translates input into commands and passes simulation results to the scene, camera, sound manager and HUD.
+## Components and ownership
 
-[The run simulation](scripts/gameplay/rush.gd) is a RefCounted object. It has no mesh, UI, physics server or audio dependency. A retry creates fresh state and reuses the presentation nodes. Local X measures lane position, Y measures height and negative Z measures distance. Lane centres are 2.28 m apart.
-
-The collision table holds half-width, half-depth, bottom and top in metres. The simulation tests these bounds against a narrow runner volume. It uses substeps no longer than 16.66 ms. Ducking changes the volume height. Jump and collision checks use height relative to the track. A pedestrian's depth oscillates in the simulation so the visible model and collision volume agree. A collision stops the runner and selects a clear lane. Repeated contact with that instance cannot deduct time twice.
-
-| Signal | Consumer |
+| Responsibility | Source and lifetime |
 | --- | --- |
-| `collected(index, kind)` | Coin burst, pickup cue, boost text and dialogue |
-| `bumped(kind)` | Recovery animation, flash, sound and dialogue |
-| `landmark(metres)` | Station arrival, bridge, train and boarding prompts |
-| `finish(won)` | Save best score and wallet, trigger the ending camera and gate train departure |
+| Game and train scheduling | [game.gd](scripts/core/game.gd) owns menu, run, pause and endings, records touch IDs, and coordinates the station, timer, camera, train and sound. |
+| Simulation | [rush.gd](scripts/gameplay/rush.gd) is a fresh RefCounted object per journey. Its signals cover collection, impact, landmarks, events and the outcome. |
+| Player motion | [controller.gd](scripts/player/controller.gd) integrates velocity, lane interpolation, height, recovery and a 180 ms input buffer. Pose priority selects the current movement state. |
+| Animation and camera | [gait.gd](scripts/player/gait.gd) blends stride and cadence in an AnimationTree. [commuter.gd](scripts/player/commuter.gd) mixes joint rotations, facial expressions and pack movement. [chase.gd](scripts/player/chase.gd) handles following and FOV. The root directs approach and ending shots. |
+| Journey planning | [segments.gd](scripts/managers/segments.gd), [events.gd](scripts/managers/events.gd) and [difficulty.gd](scripts/managers/difficulty.gd) select rows, weather, timing, platform and events from a private seeded generator and effective rank. |
+| Station and train | [station.gd](scripts/managers/station.gd) handles the pass, landings and side. [train.gd](scripts/environment/train.gd) owns coach motion, doors and phase signals. [city.gd](scripts/environment/city.gd) starts the approach and schedules passenger waves. |
+| Environment | [weather.gd](scripts/managers/weather.gd) updates sky, fog, light, wet surfaces, exposure and precipitation. City controls visibility and bay reuse. |
+| People and vehicles | [crowd.gd](scripts/managers/crowd.gd) and [traffic.gd](scripts/managers/traffic.gd) schedule [NPCs](scripts/environment/npc.gd) and [vehicles](scripts/environment/vehicle.gd). Both run only close to the player. |
+| Pooling | [route.gd](scripts/environment/route.gd) leases obstacles and pickups by type within 54 m. Traffic keeps its own per-model free lists. Sound reuses ten 2D and four positional players. The pools stay with their owners across retries. |
+| Powers, score and combos | [powers.tres](resources/powers.tres) supplies a per-run [power resource](scripts/gameplay/powers.gd). [score.gd](scripts/gameplay/score.gd) tracks passed rows, clean streaks, coin multipliers and finish bonuses. |
+| Settings and records | [overlay.gd](scripts/ui/overlay.gd) draws the interface, captures buttons, applies preferences and commits records through [save.gd](scripts/managers/save.gd). |
+| Dialogue and audio | [dialogue.gd](scripts/managers/dialogue.gd) groups variants by tag with an eight-second cooldown and priority overrides. [sound.gd](scripts/managers/sound.gd) fades zone loops, handles cue pools and coordinates the [offline voice queue](AUDIO_ARCHITECTURE.md). |
 
-The fixed rows in `Rush.ROWS` make the challenge repeatable. The last column selects a power-up. Each row must have a free lane at its marked index and a gap of at least 12 m from the previous row. The playthrough verifies an actual route through the entire sequence.
+## Update order
 
-## Rendering and animation
+Forward distance increases along negative Z. A run reads the previous traffic and door state, then divides long frames into simulation steps of at most 16.66 ms. Focus slows game time while journey time measures unpaused elapsed input time. The driver consumes commands, advances events, checks the station, moves the runner, checks nearby collision envelopes and updates the score. Obstacles use lane, longitudinal and height bounds. This avoids a physics body per pickup or background walker.
 
-The Mobile renderer uses a 720 by 1280 portrait layout and preserves 9:16 on different window shapes. The camera tracks lateral motion and elevation separately. A short slope sample anticipates the stairs. Sprint changes the vertical field of view. The runner pose controller blends quaternions over the imported rig and uses per-eye scaling for blinks. Face, head and torso poses change at the result screen.
+The city then updates traffic, train, nearby pedestrians and visible scenery. The route maps simulation entries to pooled scene nodes. The character and camera follow the resulting position. The HUD and audio react to signals. Reset creates a new run, keeps the scenery and pools, and clears touch capture. The original obstacle template remains available as a regression fixture.
 
-[city.gd](scripts/environment/city.gd) composes 16 m street sections, a raised bridge and the platform. [art.gd](scripts/environment/art.gd) caches model resources and materials, batches repeating painted blocks into MultiMeshes and sizes bilingual Label3Ds. [route.gd](scripts/environment/route.gd) checks out obstacle and pickup scenes up to 54 m ahead and returns them to per-kind pools after passing.
+## Local persistence
 
-The high preset uses 2x MSAA, two directional shadow splits and camera-relative scenery visibility. Low mode disables MSAA, sun shadows and dust. It shortens the street and pedestrian draw ranges. A small transparent ground shader gives the runner a contact shadow in both modes. Only nearby pedestrians update their poses.
+The profile lives at `user://commute_v2.json`. Its arrays hold three best scores, three difficulty selections, seven volume levels and up to four recent results. A write flushes a temporary copy, validates the JSON, preserves a valid prior file as a backup and renames the temporary file. Reads try the main file, backup and temporary copy in that order, then migrate `user://local.cfg` or use defaults. Early version 2 profiles with a shared rank copy it into all three choices. A failed write raises a HUD notice. Tests with `-- --test` use in-memory defaults and skip profile writes.
 
-[train.gd](scripts/environment/train.gd) instantiates six connected coaches with three vestibules per coach. Each near-side door has two independently positioned panels. The gate requires an open, stationary train at the berth. After the walk-in and celebration, panels close before acceleration begins. The runner travels with the train after boarding.
+## Extension points
 
-## UI, sound and storage
-
-[overlay.gd](scripts/ui/overlay.gd) draws the animated logo, touch targets, HUD, controls and results. It reads strings from [dialogue.json](resources/dialogue.json). Baloo 2 shapes Marathi and Lilita One provides headline lettering. Fourteen mono effects play through ten reusable AudioStreamPlayers. `user://local.cfg` stores settings, wallet and best score. Tests use `-- --test` to avoid touching the player's save.
-
-The local build helper uses Godot's [Android export options](https://raw.githubusercontent.com/godotengine/godot/4.8-stable/platform/android/export/export_plugin.cpp) through the preset. It signs the exported APK with the local test key. Runtime gameplay needs no account, server or network service.
+The [segment list](resources/segments.json) names districts and boundaries. [Crowd profiles](resources/crowd.json), [events](resources/events.json), [timetable](resources/timetable.json) and [dialogue](resources/dialogue.json) are packaged JSON. The route geometry, two crossings, stair limits and berth coordinates still depend on Kopar Khairane. A future station would need to move these coordinates and some spoken strings into its own layout resource. The signed Windows runner and Android test packaging are assembled by [build.py](tools/asset_pipeline/build.py).

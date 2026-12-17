@@ -14,9 +14,16 @@ func _initialize():
 func begin():
 	game=Game.instantiate()
 	root.add_child(game)
+	game.hud.profile.read_only=true
 	game.audio.enabled=false
 	for i in 20: await process_frame
+	game.journey={"seed":835,"mode":1,"rank":2,"flow":2,"weather":4}
+	var level=2
+	for arg in OS.get_cmdline_user_args():
+		if arg.begins_with("--quality="): level=int(arg.substr(10))
+	game.city.quality(level)
 	game.reset()
+	print("Quality ",level," scenario ",game.rush.plan.weather," crowd ",game.rush.plan.flow)
 	first=Time.get_ticks_msec()
 	started=true
 
@@ -24,12 +31,7 @@ func _process(dt):
 	if not started: return false
 	if game.mode=="run":
 		var r=game.rush
-		for row in Rush.ROWS:
-			if r.distance>row[0]+4: continue
-			if r.lane<row[4]: game.command("right")
-			if r.lane>row[4]: game.command("left")
-			break
-		if r.distance>448: game.command("right")
+		preload("res://tests/driver.gd").steer(game)
 		game.held=fmod(r.elapsed,6)<1.7
 		if game.age>.5: samples.append(dt*1000.0)
 		calls=maxi(calls,RenderingServer.get_rendering_info(RenderingServer.RENDERING_INFO_TOTAL_DRAW_CALLS_IN_FRAME))

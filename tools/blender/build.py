@@ -137,10 +137,12 @@ def commuter(style):
         for s in (-1,1):
             line([(s*.095,1.36,.122),(s*.079,1.27,.158),(0,1.094,.177)],.013,'1e4386')
             line([(s*.15,1.11,-.17),(s*.203,1.32,-.09),(s*.169,1.345,.067),(s*.193,1.26,.104),(s*.185,1.07,.075),(s*.153,.986,-.145)],.034,ink)
+        bone('badge',(0,1.103,.18),'spine')
         box((0,1.045,.18),(.108,.139,.018),white,.012)
         box((0,1.1,.193),(.101,.029,.012),'1966bf')
         box((-.02,1.049,.193),(.043,.046,.012),sky)
         box((.023,1.048,.194),(.029,.012,.012),steel)
+        bone('pack',(0,1.31,-.185),'spine')
         line([(-.078,1.32,-.18),(-.07,1.413,-.2),(.07,1.413,-.2),(.078,1.32,-.18)],.022,ink)
         box((0,1.137,-.21),(.454,.52,.23),ink,.108)
         box((0,1.135,-.267),(.438,.478,.199),'314a79',.091)
@@ -206,6 +208,6 @@ def commuter(style):
         for i in range(3): box((x,.156-i*.008,.071+i*.023),(.098,.014,.013),'414054')
     export('characters/'+['arjun','meera','sahil','dev'][style])
 for style in range(4): commuter(style)
-for script in ('transport','district','extras'):
+for script in ('transport','district','extras','commute'):
     path=Path(__file__).with_name(script+'.py')
     if path.exists(): exec(compile(path.read_text(encoding='utf8'),str(path),'exec'))

@@ -1,0 +1,4068 @@
+[
+  {
+    "id": "home_mother_01",
+    "character": "mother",
+    "mr": "डबा घेतलास ना? आज बटाट्याची भाजी आहे!",
+    "en": "Packed your lunch? Potato curry today!",
+    "hi": "डिब्बा ले लिया? आज आलू की सब्ज़ी है!",
+    "trigger": "home",
+    "priority": 66,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.839,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/mother/home_mother_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/mother/home_mother_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/mother/home_mother_01.ogg"
+    }
+  },
+  {
+    "id": "home_mother_02",
+    "character": "mother",
+    "mr": "जरा छत्री बघ, दारामागे आहे.",
+    "en": "Check behind the door for your umbrella.",
+    "hi": "छाता देख लेना, दरवाज़े के पीछे है।",
+    "trigger": "home",
+    "priority": 66,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.568,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/mother/home_mother_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/mother/home_mother_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/mother/home_mother_02.ogg"
+    }
+  },
+  {
+    "id": "home_mother_03",
+    "character": "mother",
+    "mr": "दार ओढून घे रे, माझे हात ओले आहेत.",
+    "en": "Pull the door shut, my hands are wet.",
+    "hi": "दरवाज़ा बंद कर देना, मेरे हाथ गीले हैं।",
+    "trigger": "home",
+    "priority": 66,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.289,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/mother/home_mother_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/mother/home_mother_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/mother/home_mother_03.ogg"
+    }
+  },
+  {
+    "id": "home_mother_04",
+    "character": "mother",
+    "mr": "पोचल्यावर कळव हं, काळजी वाटते.",
+    "en": "Let me know when you get there. I worry.",
+    "hi": "पहुँचकर बता देना, फ़िक्र होती है।",
+    "trigger": "home",
+    "priority": 66,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.769,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/mother/home_mother_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/mother/home_mother_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/mother/home_mother_04.ogg"
+    }
+  },
+  {
+    "id": "home_mother_05",
+    "character": "mother",
+    "mr": "खिशात सुट्टे ठेव, रिक्षाला लागतील.",
+    "en": "Keep some change for the auto.",
+    "hi": "रिक्शे के लिए छुट्टे रख लो।",
+    "trigger": "home",
+    "priority": 66,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.862,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/mother/home_mother_05.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/mother/home_mother_05.ogg",
+      "en": "res://assets/audio/voiceovers/en/mother/home_mother_05.ogg"
+    }
+  },
+  {
+    "id": "leave_man_01",
+    "character": "man",
+    "mr": "हो आई, डबा बॅगेत आहे!",
+    "en": "Yes Mum, lunch is in the bag!",
+    "hi": "हाँ माँ, डिब्बा बैग में है!",
+    "trigger": "leave",
+    "priority": 65,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.467,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/leave_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/leave_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/leave_man_01.ogg"
+    }
+  },
+  {
+    "id": "leave_woman_01",
+    "character": "woman",
+    "mr": "हो आई, डबा बॅगेत आहे!",
+    "en": "Yes Mum, lunch is in the bag!",
+    "hi": "हाँ माँ, डिब्बा बैग में है!",
+    "trigger": "leave",
+    "priority": 65,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.895,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/leave_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/leave_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/leave_woman_01.ogg"
+    }
+  },
+  {
+    "id": "leave_man_02",
+    "character": "man",
+    "mr": "हो, छत्री पण घेतली!",
+    "en": "Yes, got the umbrella too!",
+    "hi": "हाँ, छाता भी ले लिया!",
+    "trigger": "leave",
+    "priority": 65,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.432,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/leave_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/leave_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/leave_man_02.ogg"
+    }
+  },
+  {
+    "id": "leave_woman_02",
+    "character": "woman",
+    "mr": "हो, छत्री पण घेतली!",
+    "en": "Yes, got the umbrella too!",
+    "hi": "हाँ, छाता भी ले लिया!",
+    "trigger": "leave",
+    "priority": 65,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.78,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/leave_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/leave_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/leave_woman_02.ogg"
+    }
+  },
+  {
+    "id": "leave_man_03",
+    "character": "man",
+    "mr": "दार लावलं आई, येतो!",
+    "en": "Door's shut, Mum. See you!",
+    "hi": "दरवाज़ा बंद कर दिया माँ, चलता हूँ!",
+    "trigger": "leave",
+    "priority": 65,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.342,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/leave_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/leave_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/leave_man_03.ogg"
+    }
+  },
+  {
+    "id": "leave_woman_03",
+    "character": "woman",
+    "mr": "दार लावलं आई, येते!",
+    "en": "Door's shut, Mum. See you!",
+    "hi": "दरवाज़ा बंद कर दिया माँ, चलती हूँ!",
+    "trigger": "leave",
+    "priority": 65,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.66,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/leave_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/leave_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/leave_woman_03.ogg"
+    }
+  },
+  {
+    "id": "leave_man_04",
+    "character": "man",
+    "mr": "हो आई, पोचल्यावर फोन करतो.",
+    "en": "I'll call when I get there.",
+    "hi": "हाँ माँ, पहुँचकर फ़ोन करूँगा।",
+    "trigger": "leave",
+    "priority": 65,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.835,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/leave_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/leave_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/leave_man_04.ogg"
+    }
+  },
+  {
+    "id": "leave_woman_04",
+    "character": "woman",
+    "mr": "हो आई, पोचल्यावर फोन करते.",
+    "en": "I'll call when I get there.",
+    "hi": "हाँ माँ, पहुँचकर फ़ोन करूँगी।",
+    "trigger": "leave",
+    "priority": 65,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.057,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/leave_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/leave_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/leave_woman_04.ogg"
+    }
+  },
+  {
+    "id": "leave_man_05",
+    "character": "man",
+    "mr": "सुट्टे आहेत. चल, येतो!",
+    "en": "Got change. See you!",
+    "hi": "छुट्टे हैं, चलता हूँ!",
+    "trigger": "leave",
+    "priority": 65,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.874,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/leave_man_05.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/leave_man_05.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/leave_man_05.ogg"
+    }
+  },
+  {
+    "id": "leave_woman_05",
+    "character": "woman",
+    "mr": "सुट्टे आहेत. चल, येते!",
+    "en": "Got change. See you!",
+    "hi": "छुट्टे हैं, चलती हूँ!",
+    "trigger": "leave",
+    "priority": 65,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.287,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/leave_woman_05.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/leave_woman_05.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/leave_woman_05.ogg"
+    }
+  },
+  {
+    "id": "start_man_01",
+    "character": "man",
+    "mr": "नऊ पंधराची गाठू या!",
+    "en": "Let's catch the nine fifteen!",
+    "hi": "नौ पंद्रह वाली पकड़ें!",
+    "trigger": "start",
+    "priority": 42,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.431,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/start_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/start_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/start_man_01.ogg"
+    }
+  },
+  {
+    "id": "start_woman_01",
+    "character": "woman",
+    "mr": "नऊ पंधराची गाठू या!",
+    "en": "Let's catch the nine fifteen!",
+    "hi": "नौ पंद्रह वाली पकड़ें!",
+    "trigger": "start",
+    "priority": 42,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.571,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/start_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/start_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/start_woman_01.ogg"
+    }
+  },
+  {
+    "id": "start_man_02",
+    "character": "man",
+    "mr": "आज खिडकीची जागा हवी!",
+    "en": "I want a window seat today!",
+    "hi": "आज खिड़की वाली सीट चाहिए!",
+    "trigger": "start",
+    "priority": 42,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.404,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/start_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/start_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/start_man_02.ogg"
+    }
+  },
+  {
+    "id": "start_woman_02",
+    "character": "woman",
+    "mr": "आज खिडकीची जागा हवी!",
+    "en": "I want a window seat today!",
+    "hi": "आज खिड़की वाली सीट चाहिए!",
+    "trigger": "start",
+    "priority": 42,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.645,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/start_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/start_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/start_woman_02.ogg"
+    }
+  },
+  {
+    "id": "start_man_03",
+    "character": "man",
+    "mr": "चला, ठाण्याची वाट धरू या!",
+    "en": "Off to Thane!",
+    "hi": "चलो, ठाणे चलते हैं!",
+    "trigger": "start",
+    "priority": 42,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.556,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/start_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/start_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/start_man_03.ogg"
+    }
+  },
+  {
+    "id": "start_woman_03",
+    "character": "woman",
+    "mr": "चला, ठाण्याची वाट धरू या!",
+    "en": "Off to Thane!",
+    "hi": "चलो, ठाणे चलते हैं!",
+    "trigger": "start",
+    "priority": 42,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.902,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/start_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/start_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/start_woman_03.ogg"
+    }
+  },
+  {
+    "id": "start_man_04",
+    "character": "man",
+    "mr": "आज लिफ्ट वेळेत आली, नशीब!",
+    "en": "The lift came on time for once!",
+    "hi": "आज लिफ्ट समय पर आ गई!",
+    "trigger": "start",
+    "priority": 42,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.542,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/start_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/start_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/start_man_04.ogg"
+    }
+  },
+  {
+    "id": "start_woman_04",
+    "character": "woman",
+    "mr": "आज लिफ्ट वेळेत आली, नशीब!",
+    "en": "The lift came on time for once!",
+    "hi": "आज लिफ्ट समय पर आ गई!",
+    "trigger": "start",
+    "priority": 42,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.772,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/start_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/start_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/start_woman_04.ogg"
+    }
+  },
+  {
+    "id": "late_man_01",
+    "character": "man",
+    "mr": "अरे बापरे, काटा पुढे गेला!",
+    "en": "That minute hand is flying!",
+    "hi": "अरे, सुई कितनी आगे आ गई!",
+    "trigger": "late",
+    "priority": 61,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 1.627,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/late_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/late_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/late_man_01.ogg"
+    }
+  },
+  {
+    "id": "late_woman_01",
+    "character": "woman",
+    "mr": "अरे बापरे, काटा पुढे गेला!",
+    "en": "That minute hand is flying!",
+    "hi": "अरे, सुई कितनी आगे आ गई!",
+    "trigger": "late",
+    "priority": 61,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 1.916,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/late_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/late_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/late_woman_01.ogg"
+    }
+  },
+  {
+    "id": "late_man_02",
+    "character": "man",
+    "mr": "वेळ बघ, अजून एवढं अंतर!",
+    "en": "Look at the time! Still so far!",
+    "hi": "समय देखो, अभी इतना रास्ता!",
+    "trigger": "late",
+    "priority": 61,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 1.595,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/late_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/late_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/late_man_02.ogg"
+    }
+  },
+  {
+    "id": "late_woman_02",
+    "character": "woman",
+    "mr": "वेळ बघ, अजून एवढं अंतर!",
+    "en": "Look at the time! Still so far!",
+    "hi": "समय देखो, अभी इतना रास्ता!",
+    "trigger": "late",
+    "priority": 61,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 1.888,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/late_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/late_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/late_woman_02.ogg"
+    }
+  },
+  {
+    "id": "late_man_03",
+    "character": "man",
+    "mr": "घड्याळ जरा हळू चालेल का?",
+    "en": "Could the clock slow down a bit?",
+    "hi": "घड़ी ज़रा धीरे चलेगी क्या?",
+    "trigger": "late",
+    "priority": 61,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 1.429,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/late_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/late_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/late_man_03.ogg"
+    }
+  },
+  {
+    "id": "late_woman_03",
+    "character": "woman",
+    "mr": "घड्याळ जरा हळू चालेल का?",
+    "en": "Could the clock slow down a bit?",
+    "hi": "घड़ी ज़रा धीरे चलेगी क्या?",
+    "trigger": "late",
+    "priority": 61,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 1.633,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/late_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/late_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/late_woman_03.ogg"
+    }
+  },
+  {
+    "id": "late_man_04",
+    "character": "man",
+    "mr": "बस, आता धीर धर!",
+    "en": "Steady now, almost there!",
+    "hi": "बस, अब हिम्मत रखो!",
+    "trigger": "late",
+    "priority": 61,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 1.197,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/late_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/late_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/late_man_04.ogg"
+    }
+  },
+  {
+    "id": "late_woman_04",
+    "character": "woman",
+    "mr": "बस, आता धीर धर!",
+    "en": "Steady now, almost there!",
+    "hi": "बस, अब हिम्मत रखो!",
+    "trigger": "late",
+    "priority": 61,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 1.579,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/late_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/late_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/late_woman_04.ogg"
+    }
+  },
+  {
+    "id": "sprint_man_01",
+    "character": "man",
+    "mr": "पायांनो, थोडी साथ द्या!",
+    "en": "Legs, don't fail me now!",
+    "hi": "पैरो, थोड़ा साथ दो!",
+    "trigger": "sprint",
+    "priority": 31,
+    "cooldown": 15,
+    "probability": 0.57,
+    "emotion": "energetic",
+    "subtitle_duration": 1.44,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/sprint_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/sprint_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/sprint_man_01.ogg"
+    }
+  },
+  {
+    "id": "sprint_woman_01",
+    "character": "woman",
+    "mr": "पायांनो, थोडी साथ द्या!",
+    "en": "Legs, don't fail me now!",
+    "hi": "पैरो, थोड़ा साथ दो!",
+    "trigger": "sprint",
+    "priority": 31,
+    "cooldown": 15,
+    "probability": 0.57,
+    "emotion": "energetic",
+    "subtitle_duration": 1.752,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/sprint_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/sprint_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/sprint_woman_01.ogg"
+    }
+  },
+  {
+    "id": "sprint_man_02",
+    "character": "man",
+    "mr": "जरा वेग वाढवू या!",
+    "en": "Let's pick up the pace!",
+    "hi": "थोड़ी रफ़्तार बढ़ाएँ!",
+    "trigger": "sprint",
+    "priority": 31,
+    "cooldown": 15,
+    "probability": 0.57,
+    "emotion": "energetic",
+    "subtitle_duration": 1.053,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/sprint_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/sprint_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/sprint_man_02.ogg"
+    }
+  },
+  {
+    "id": "sprint_woman_02",
+    "character": "woman",
+    "mr": "जरा वेग वाढवू या!",
+    "en": "Let's pick up the pace!",
+    "hi": "थोड़ी रफ़्तार बढ़ाएँ!",
+    "trigger": "sprint",
+    "priority": 31,
+    "cooldown": 15,
+    "probability": 0.57,
+    "emotion": "energetic",
+    "subtitle_duration": 1.202,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/sprint_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/sprint_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/sprint_woman_02.ogg"
+    }
+  },
+  {
+    "id": "sprint_man_03",
+    "character": "man",
+    "mr": "चला, रस्ता मोकळा आहे!",
+    "en": "The way is clear!",
+    "hi": "चलो, रास्ता खाली है!",
+    "trigger": "sprint",
+    "priority": 31,
+    "cooldown": 15,
+    "probability": 0.57,
+    "emotion": "energetic",
+    "subtitle_duration": 1.37,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/sprint_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/sprint_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/sprint_man_03.ogg"
+    }
+  },
+  {
+    "id": "sprint_woman_03",
+    "character": "woman",
+    "mr": "चला, रस्ता मोकळा आहे!",
+    "en": "The way is clear!",
+    "hi": "चलो, रास्ता खाली है!",
+    "trigger": "sprint",
+    "priority": 31,
+    "cooldown": 15,
+    "probability": 0.57,
+    "emotion": "energetic",
+    "subtitle_duration": 1.726,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/sprint_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/sprint_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/sprint_woman_03.ogg"
+    }
+  },
+  {
+    "id": "sprint_man_04",
+    "character": "man",
+    "mr": "आज बुटांत वारा भरलाय!",
+    "en": "My shoes have wings today!",
+    "hi": "आज जूतों में पंख लग गए!",
+    "trigger": "sprint",
+    "priority": 31,
+    "cooldown": 15,
+    "probability": 0.57,
+    "emotion": "energetic",
+    "subtitle_duration": 1.33,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/sprint_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/sprint_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/sprint_man_04.ogg"
+    }
+  },
+  {
+    "id": "sprint_woman_04",
+    "character": "woman",
+    "mr": "आज बुटांत वारा भरलाय!",
+    "en": "My shoes have wings today!",
+    "hi": "आज जूतों में पंख लग गए!",
+    "trigger": "sprint",
+    "priority": 31,
+    "cooldown": 15,
+    "probability": 0.57,
+    "emotion": "energetic",
+    "subtitle_duration": 1.608,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/sprint_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/sprint_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/sprint_woman_04.ogg"
+    }
+  },
+  {
+    "id": "tired_man_01",
+    "character": "man",
+    "mr": "दम लागला, जरा निवांत!",
+    "en": "Out of breath. Easy now.",
+    "hi": "साँस फूल गई, ज़रा आराम!",
+    "trigger": "tired",
+    "priority": 50,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "tired",
+    "subtitle_duration": 1.519,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/tired_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/tired_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/tired_man_01.ogg"
+    }
+  },
+  {
+    "id": "tired_woman_01",
+    "character": "woman",
+    "mr": "दम लागला, जरा निवांत!",
+    "en": "Out of breath. Easy now.",
+    "hi": "साँस फूल गई, ज़रा आराम!",
+    "trigger": "tired",
+    "priority": 50,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "tired",
+    "subtitle_duration": 1.984,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/tired_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/tired_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/tired_woman_01.ogg"
+    }
+  },
+  {
+    "id": "tired_man_02",
+    "character": "man",
+    "mr": "एवढा चढ रोज कोण चढणार?",
+    "en": "Who can climb this every day?",
+    "hi": "इतनी चढ़ाई रोज़ कौन चढ़ेगा?",
+    "trigger": "tired",
+    "priority": 50,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "tired",
+    "subtitle_duration": 1.668,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/tired_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/tired_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/tired_man_02.ogg"
+    }
+  },
+  {
+    "id": "tired_woman_02",
+    "character": "woman",
+    "mr": "एवढा चढ रोज कोण चढणार?",
+    "en": "Who can climb this every day?",
+    "hi": "इतनी चढ़ाई रोज़ कौन चढ़ेगा?",
+    "trigger": "tired",
+    "priority": 50,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "tired",
+    "subtitle_duration": 1.911,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/tired_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/tired_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/tired_woman_02.ogg"
+    }
+  },
+  {
+    "id": "tired_man_03",
+    "character": "man",
+    "mr": "पाण्याची बाटली कुठे ठेवली?",
+    "en": "Where did I put my water bottle?",
+    "hi": "पानी की बोतल कहाँ रखी?",
+    "trigger": "tired",
+    "priority": 50,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "tired",
+    "subtitle_duration": 1.599,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/tired_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/tired_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/tired_man_03.ogg"
+    }
+  },
+  {
+    "id": "tired_woman_03",
+    "character": "woman",
+    "mr": "पाण्याची बाटली कुठे ठेवली?",
+    "en": "Where did I put my water bottle?",
+    "hi": "पानी की बोतल कहाँ रखी?",
+    "trigger": "tired",
+    "priority": 50,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "tired",
+    "subtitle_duration": 1.819,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/tired_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/tired_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/tired_woman_03.ogg"
+    }
+  },
+  {
+    "id": "tired_man_04",
+    "character": "man",
+    "mr": "पाय म्हणतात, आज सुट्टी घे!",
+    "en": "My legs want a day off!",
+    "hi": "पैर कह रहे हैं, आज छुट्टी लो!",
+    "trigger": "tired",
+    "priority": 50,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "tired",
+    "subtitle_duration": 1.659,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/tired_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/tired_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/tired_man_04.ogg"
+    }
+  },
+  {
+    "id": "tired_woman_04",
+    "character": "woman",
+    "mr": "पाय म्हणतात, आज सुट्टी घे!",
+    "en": "My legs want a day off!",
+    "hi": "पैर कह रहे हैं, आज छुट्टी लो!",
+    "trigger": "tired",
+    "priority": 50,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "tired",
+    "subtitle_duration": 2.404,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/tired_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/tired_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/tired_woman_04.ogg"
+    }
+  },
+  {
+    "id": "coin_man_01",
+    "character": "man",
+    "mr": "चहाचे पैसे जमले!",
+    "en": "That's tea money sorted!",
+    "hi": "चाय के पैसे हो गए!",
+    "trigger": "coin",
+    "priority": 25,
+    "cooldown": 15,
+    "probability": 0.4,
+    "emotion": "bright",
+    "subtitle_duration": 1.226,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/coin_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/coin_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/coin_man_01.ogg"
+    }
+  },
+  {
+    "id": "coin_woman_01",
+    "character": "woman",
+    "mr": "चहाचे पैसे जमले!",
+    "en": "That's tea money sorted!",
+    "hi": "चाय के पैसे हो गए!",
+    "trigger": "coin",
+    "priority": 25,
+    "cooldown": 15,
+    "probability": 0.4,
+    "emotion": "bright",
+    "subtitle_duration": 1.484,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/coin_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/coin_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/coin_woman_01.ogg"
+    }
+  },
+  {
+    "id": "coin_man_02",
+    "character": "man",
+    "mr": "अजून एक रुपया खिशात!",
+    "en": "Another rupee in the pocket!",
+    "hi": "एक और रुपया जेब में!",
+    "trigger": "coin",
+    "priority": 25,
+    "cooldown": 15,
+    "probability": 0.4,
+    "emotion": "bright",
+    "subtitle_duration": 1.422,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/coin_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/coin_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/coin_man_02.ogg"
+    }
+  },
+  {
+    "id": "coin_woman_02",
+    "character": "woman",
+    "mr": "अजून एक रुपया खिशात!",
+    "en": "Another rupee in the pocket!",
+    "hi": "एक और रुपया जेब में!",
+    "trigger": "coin",
+    "priority": 25,
+    "cooldown": 15,
+    "probability": 0.4,
+    "emotion": "bright",
+    "subtitle_duration": 1.8,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/coin_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/coin_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/coin_woman_02.ogg"
+    }
+  },
+  {
+    "id": "coin_man_03",
+    "character": "man",
+    "mr": "खिसा वाजायला लागला!",
+    "en": "My pocket's jingling!",
+    "hi": "जेब खनकने लगी!",
+    "trigger": "coin",
+    "priority": 25,
+    "cooldown": 15,
+    "probability": 0.4,
+    "emotion": "bright",
+    "subtitle_duration": 1.161,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/coin_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/coin_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/coin_man_03.ogg"
+    }
+  },
+  {
+    "id": "coin_woman_03",
+    "character": "woman",
+    "mr": "खिसा वाजायला लागला!",
+    "en": "My pocket's jingling!",
+    "hi": "जेब खनकने लगी!",
+    "trigger": "coin",
+    "priority": 25,
+    "cooldown": 15,
+    "probability": 0.4,
+    "emotion": "bright",
+    "subtitle_duration": 1.21,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/coin_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/coin_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/coin_woman_03.ogg"
+    }
+  },
+  {
+    "id": "coin_man_04",
+    "character": "man",
+    "mr": "ही तर खाऊची बचत!",
+    "en": "That's my snack fund!",
+    "hi": "ये तो नाश्ते की बचत है!",
+    "trigger": "coin",
+    "priority": 25,
+    "cooldown": 15,
+    "probability": 0.4,
+    "emotion": "bright",
+    "subtitle_duration": 1.17,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/coin_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/coin_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/coin_man_04.ogg"
+    }
+  },
+  {
+    "id": "coin_woman_04",
+    "character": "woman",
+    "mr": "ही तर खाऊची बचत!",
+    "en": "That's my snack fund!",
+    "hi": "ये तो नाश्ते की बचत है!",
+    "trigger": "coin",
+    "priority": 25,
+    "cooldown": 15,
+    "probability": 0.4,
+    "emotion": "bright",
+    "subtitle_duration": 1.335,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/coin_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/coin_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/coin_woman_04.ogg"
+    }
+  },
+  {
+    "id": "power_man_01",
+    "character": "man",
+    "mr": "आता जरा बरं वाटतंय!",
+    "en": "Feeling better already!",
+    "hi": "अब कुछ अच्छा लग रहा है!",
+    "trigger": "power",
+    "priority": 37,
+    "cooldown": 15,
+    "probability": 0.78,
+    "emotion": "bright",
+    "subtitle_duration": 1.287,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/power_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/power_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/power_man_01.ogg"
+    }
+  },
+  {
+    "id": "power_woman_01",
+    "character": "woman",
+    "mr": "आता जरा बरं वाटतंय!",
+    "en": "Feeling better already!",
+    "hi": "अब कुछ अच्छा लग रहा है!",
+    "trigger": "power",
+    "priority": 37,
+    "cooldown": 15,
+    "probability": 0.78,
+    "emotion": "bright",
+    "subtitle_duration": 1.39,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/power_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/power_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/power_woman_01.ogg"
+    }
+  },
+  {
+    "id": "power_man_02",
+    "character": "man",
+    "mr": "हेच तर हवं होतं!",
+    "en": "Just what I needed!",
+    "hi": "बस यही चाहिए था!",
+    "trigger": "power",
+    "priority": 37,
+    "cooldown": 15,
+    "probability": 0.78,
+    "emotion": "bright",
+    "subtitle_duration": 1.041,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/power_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/power_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/power_man_02.ogg"
+    }
+  },
+  {
+    "id": "power_woman_02",
+    "character": "woman",
+    "mr": "हेच तर हवं होतं!",
+    "en": "Just what I needed!",
+    "hi": "बस यही चाहिए था!",
+    "trigger": "power",
+    "priority": 37,
+    "cooldown": 15,
+    "probability": 0.78,
+    "emotion": "bright",
+    "subtitle_duration": 1.136,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/power_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/power_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/power_woman_02.ogg"
+    }
+  },
+  {
+    "id": "power_man_03",
+    "character": "man",
+    "mr": "वा, छान जमलं!",
+    "en": "That worked nicely!",
+    "hi": "वाह, बढ़िया हुआ!",
+    "trigger": "power",
+    "priority": 37,
+    "cooldown": 15,
+    "probability": 0.78,
+    "emotion": "bright",
+    "subtitle_duration": 1.112,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/power_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/power_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/power_man_03.ogg"
+    }
+  },
+  {
+    "id": "power_woman_03",
+    "character": "woman",
+    "mr": "वा, छान जमलं!",
+    "en": "That worked nicely!",
+    "hi": "वाह, बढ़िया हुआ!",
+    "trigger": "power",
+    "priority": 37,
+    "cooldown": 15,
+    "probability": 0.78,
+    "emotion": "bright",
+    "subtitle_duration": 1.391,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/power_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/power_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/power_woman_03.ogg"
+    }
+  },
+  {
+    "id": "power_man_04",
+    "character": "man",
+    "mr": "बरोबर वेळी मिळालं!",
+    "en": "Perfect timing!",
+    "hi": "सही वक़्त पर मिला!",
+    "trigger": "power",
+    "priority": 37,
+    "cooldown": 15,
+    "probability": 0.78,
+    "emotion": "bright",
+    "subtitle_duration": 1.167,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/power_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/power_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/power_man_04.ogg"
+    }
+  },
+  {
+    "id": "power_woman_04",
+    "character": "woman",
+    "mr": "बरोबर वेळी मिळालं!",
+    "en": "Perfect timing!",
+    "hi": "सही वक़्त पर मिला!",
+    "trigger": "power",
+    "priority": 37,
+    "cooldown": 15,
+    "probability": 0.78,
+    "emotion": "bright",
+    "subtitle_duration": 1.212,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/power_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/power_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/power_woman_04.ogg"
+    }
+  },
+  {
+    "id": "hit_man_01",
+    "character": "man",
+    "mr": "अरेरे, लक्ष कुठे आहे?",
+    "en": "Oops! Where's my focus?",
+    "hi": "अरे, ध्यान कहाँ है?",
+    "trigger": "hit",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 0.8,
+    "emotion": "anxious",
+    "subtitle_duration": 1.438,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/hit_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/hit_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/hit_man_01.ogg"
+    }
+  },
+  {
+    "id": "hit_woman_01",
+    "character": "woman",
+    "mr": "अरेरे, लक्ष कुठे आहे?",
+    "en": "Oops! Where's my focus?",
+    "hi": "अरे, ध्यान कहाँ है?",
+    "trigger": "hit",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 0.8,
+    "emotion": "anxious",
+    "subtitle_duration": 1.628,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/hit_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/hit_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/hit_woman_01.ogg"
+    }
+  },
+  {
+    "id": "hit_man_02",
+    "character": "man",
+    "mr": "बॅग सांभाळ, डबा सांडेल!",
+    "en": "Careful, lunch could spill!",
+    "hi": "बैग सँभालो, खाना गिर जाएगा!",
+    "trigger": "hit",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 0.8,
+    "emotion": "anxious",
+    "subtitle_duration": 1.546,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/hit_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/hit_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/hit_man_02.ogg"
+    }
+  },
+  {
+    "id": "hit_woman_02",
+    "character": "woman",
+    "mr": "बॅग सांभाळ, डबा सांडेल!",
+    "en": "Careful, lunch could spill!",
+    "hi": "बैग सँभालो, खाना गिर जाएगा!",
+    "trigger": "hit",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 0.8,
+    "emotion": "anxious",
+    "subtitle_duration": 2.001,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/hit_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/hit_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/hit_woman_02.ogg"
+    }
+  },
+  {
+    "id": "hit_man_03",
+    "character": "man",
+    "mr": "माफ करा, लागलं नाही ना?",
+    "en": "Sorry, are you all right?",
+    "hi": "माफ़ कीजिए, लगी तो नहीं?",
+    "trigger": "hit",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 0.8,
+    "emotion": "anxious",
+    "subtitle_duration": 1.457,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/hit_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/hit_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/hit_man_03.ogg"
+    }
+  },
+  {
+    "id": "hit_woman_03",
+    "character": "woman",
+    "mr": "माफ करा, लागलं नाही ना?",
+    "en": "Sorry, are you all right?",
+    "hi": "माफ़ कीजिए, लगी तो नहीं?",
+    "trigger": "hit",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 0.8,
+    "emotion": "anxious",
+    "subtitle_duration": 1.824,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/hit_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/hit_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/hit_woman_03.ogg"
+    }
+  },
+  {
+    "id": "hit_man_04",
+    "character": "man",
+    "mr": "घरचे ओरडणार आता!",
+    "en": "I'll hear about this at home!",
+    "hi": "अब घर पर डाँट पड़ेगी!",
+    "trigger": "hit",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 0.8,
+    "emotion": "anxious",
+    "subtitle_duration": 1.267,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/hit_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/hit_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/hit_man_04.ogg"
+    }
+  },
+  {
+    "id": "hit_woman_04",
+    "character": "woman",
+    "mr": "घरचे ओरडणार आता!",
+    "en": "I'll hear about this at home!",
+    "hi": "अब घर पर डाँट पड़ेगी!",
+    "trigger": "hit",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 0.8,
+    "emotion": "anxious",
+    "subtitle_duration": 1.466,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/hit_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/hit_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/hit_woman_04.ogg"
+    }
+  },
+  {
+    "id": "station_man_01",
+    "character": "man",
+    "mr": "स्टेशन आलं, आता फलाट बघू.",
+    "en": "Here's the station. Check the platform.",
+    "hi": "स्टेशन आ गया, अब प्लेटफ़ॉर्म देखें।",
+    "trigger": "station",
+    "priority": 45,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.815,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/station_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/station_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/station_man_01.ogg"
+    }
+  },
+  {
+    "id": "station_woman_01",
+    "character": "woman",
+    "mr": "स्टेशन आलं, आता फलाट बघू.",
+    "en": "Here's the station. Check the platform.",
+    "hi": "स्टेशन आ गया, अब प्लेटफ़ॉर्म देखें।",
+    "trigger": "station",
+    "priority": 45,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 2.292,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/station_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/station_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/station_woman_01.ogg"
+    }
+  },
+  {
+    "id": "station_man_02",
+    "character": "man",
+    "mr": "तिकीट आहे, पास पण आहे!",
+    "en": "Ticket and pass, both here!",
+    "hi": "टिकट है, पास भी है!",
+    "trigger": "station",
+    "priority": 45,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.429,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/station_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/station_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/station_man_02.ogg"
+    }
+  },
+  {
+    "id": "station_woman_02",
+    "character": "woman",
+    "mr": "तिकीट आहे, पास पण आहे!",
+    "en": "Ticket and pass, both here!",
+    "hi": "टिकट है, पास भी है!",
+    "trigger": "station",
+    "priority": 45,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.796,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/station_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/station_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/station_woman_02.ogg"
+    }
+  },
+  {
+    "id": "station_man_03",
+    "character": "man",
+    "mr": "पिवळी पाटी दिसली एकदाची!",
+    "en": "Finally, that yellow sign!",
+    "hi": "आख़िर पीला बोर्ड दिख गया!",
+    "trigger": "station",
+    "priority": 45,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.541,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/station_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/station_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/station_man_03.ogg"
+    }
+  },
+  {
+    "id": "station_woman_03",
+    "character": "woman",
+    "mr": "पिवळी पाटी दिसली एकदाची!",
+    "en": "Finally, that yellow sign!",
+    "hi": "आख़िर पीला बोर्ड दिख गया!",
+    "trigger": "station",
+    "priority": 45,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.818,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/station_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/station_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/station_woman_03.ogg"
+    }
+  },
+  {
+    "id": "station_man_04",
+    "character": "man",
+    "mr": "जिन्यावरची पाटी वाचू या.",
+    "en": "Let's read the sign above the stairs.",
+    "hi": "सीढ़ियों का बोर्ड पढ़ते हैं।",
+    "trigger": "station",
+    "priority": 45,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.616,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/station_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/station_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/station_man_04.ogg"
+    }
+  },
+  {
+    "id": "station_woman_04",
+    "character": "woman",
+    "mr": "जिन्यावरची पाटी वाचू या.",
+    "en": "Let's read the sign above the stairs.",
+    "hi": "सीढ़ियों का बोर्ड पढ़ते हैं।",
+    "trigger": "station",
+    "priority": 45,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.81,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/station_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/station_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/station_woman_04.ogg"
+    }
+  },
+  {
+    "id": "right_man_01",
+    "character": "man",
+    "mr": "हाच तो जिना!",
+    "en": "These are the stairs!",
+    "hi": "यही सीढ़ियाँ हैं!",
+    "trigger": "right",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 0.931,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/right_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/right_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/right_man_01.ogg"
+    }
+  },
+  {
+    "id": "right_woman_01",
+    "character": "woman",
+    "mr": "हाच तो जिना!",
+    "en": "These are the stairs!",
+    "hi": "यही सीढ़ियाँ हैं!",
+    "trigger": "right",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.04,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/right_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/right_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/right_woman_01.ogg"
+    }
+  },
+  {
+    "id": "right_man_02",
+    "character": "man",
+    "mr": "बरोबर फलाट सापडला!",
+    "en": "Found the right platform!",
+    "hi": "सही प्लेटफ़ॉर्म मिल गया!",
+    "trigger": "right",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.403,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/right_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/right_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/right_man_02.ogg"
+    }
+  },
+  {
+    "id": "right_woman_02",
+    "character": "woman",
+    "mr": "बरोबर फलाट सापडला!",
+    "en": "Found the right platform!",
+    "hi": "सही प्लेटफ़ॉर्म मिल गया!",
+    "trigger": "right",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.698,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/right_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/right_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/right_woman_02.ogg"
+    }
+  },
+  {
+    "id": "right_man_03",
+    "character": "man",
+    "mr": "हिरवा बाण दिसला!",
+    "en": "There's the green arrow!",
+    "hi": "हरा तीर दिख गया!",
+    "trigger": "right",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.017,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/right_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/right_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/right_man_03.ogg"
+    }
+  },
+  {
+    "id": "right_woman_03",
+    "character": "woman",
+    "mr": "हिरवा बाण दिसला!",
+    "en": "There's the green arrow!",
+    "hi": "हरा तीर दिख गया!",
+    "trigger": "right",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.226,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/right_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/right_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/right_woman_03.ogg"
+    }
+  },
+  {
+    "id": "right_man_04",
+    "character": "man",
+    "mr": "आता खाली उतरू या.",
+    "en": "Let's head down now.",
+    "hi": "अब नीचे उतरें।",
+    "trigger": "right",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.232,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/right_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/right_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/right_man_04.ogg"
+    }
+  },
+  {
+    "id": "right_woman_04",
+    "character": "woman",
+    "mr": "आता खाली उतरू या.",
+    "en": "Let's head down now.",
+    "hi": "अब नीचे उतरें।",
+    "trigger": "right",
+    "priority": 48,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.45,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/right_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/right_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/right_woman_04.ogg"
+    }
+  },
+  {
+    "id": "wrong_man_01",
+    "character": "man",
+    "mr": "अरे, दुसऱ्या बाजूला जायचंय!",
+    "en": "Oops, it's the other side!",
+    "hi": "अरे, दूसरी तरफ़ जाना है!",
+    "trigger": "wrong",
+    "priority": 70,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 1.546,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/wrong_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/wrong_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/wrong_man_01.ogg"
+    }
+  },
+  {
+    "id": "wrong_woman_01",
+    "character": "woman",
+    "mr": "अरे, दुसऱ्या बाजूला जायचंय!",
+    "en": "Oops, it's the other side!",
+    "hi": "अरे, दूसरी तरफ़ जाना है!",
+    "trigger": "wrong",
+    "priority": 70,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 1.643,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/wrong_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/wrong_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/wrong_woman_01.ogg"
+    }
+  },
+  {
+    "id": "wrong_man_02",
+    "character": "man",
+    "mr": "थांब, पाटी परत वाच!",
+    "en": "Wait, read that sign again!",
+    "hi": "रुको, बोर्ड फिर से पढ़ो!",
+    "trigger": "wrong",
+    "priority": 70,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 1.433,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/wrong_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/wrong_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/wrong_man_02.ogg"
+    }
+  },
+  {
+    "id": "wrong_woman_02",
+    "character": "woman",
+    "mr": "थांब, पाटी परत वाच!",
+    "en": "Wait, read that sign again!",
+    "hi": "रुको, बोर्ड फिर से पढ़ो!",
+    "trigger": "wrong",
+    "priority": 70,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 1.736,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/wrong_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/wrong_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/wrong_woman_02.ogg"
+    }
+  },
+  {
+    "id": "wrong_man_03",
+    "character": "man",
+    "mr": "चुकीचा जिना! वळावं लागेल.",
+    "en": "Wrong stairs! Time to turn.",
+    "hi": "ग़लत सीढ़ियाँ! मुड़ना होगा।",
+    "trigger": "wrong",
+    "priority": 70,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 2.179,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/wrong_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/wrong_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/wrong_man_03.ogg"
+    }
+  },
+  {
+    "id": "wrong_woman_03",
+    "character": "woman",
+    "mr": "चुकीचा जिना! वळावं लागेल.",
+    "en": "Wrong stairs! Time to turn.",
+    "hi": "ग़लत सीढ़ियाँ! मुड़ना होगा।",
+    "trigger": "wrong",
+    "priority": 70,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 2.149,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/wrong_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/wrong_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/wrong_woman_03.ogg"
+    }
+  },
+  {
+    "id": "wrong_man_04",
+    "character": "man",
+    "mr": "हा फलाट नाही, तो पलीकडचा!",
+    "en": "It's the other platform!",
+    "hi": "ये नहीं, उस तरफ़ वाला प्लेटफ़ॉर्म!",
+    "trigger": "wrong",
+    "priority": 70,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 1.763,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/wrong_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/wrong_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/wrong_man_04.ogg"
+    }
+  },
+  {
+    "id": "wrong_woman_04",
+    "character": "woman",
+    "mr": "हा फलाट नाही, तो पलीकडचा!",
+    "en": "It's the other platform!",
+    "hi": "ये नहीं, उस तरफ़ वाला प्लेटफ़ॉर्म!",
+    "trigger": "wrong",
+    "priority": 70,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "anxious",
+    "subtitle_duration": 2.053,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/wrong_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/wrong_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/wrong_woman_04.ogg"
+    }
+  },
+  {
+    "id": "heard_man_01",
+    "character": "man",
+    "mr": "काय म्हणाले? फलाट बदलला?",
+    "en": "Did they change platforms?",
+    "hi": "क्या कहा? प्लेटफ़ॉर्म बदल गया?",
+    "trigger": "heard",
+    "priority": 41,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.992,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/heard_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/heard_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/heard_man_01.ogg"
+    }
+  },
+  {
+    "id": "heard_woman_01",
+    "character": "woman",
+    "mr": "काय म्हणाले? फलाट बदलला?",
+    "en": "Did they change platforms?",
+    "hi": "क्या कहा? प्लेटफ़ॉर्म बदल गया?",
+    "trigger": "heard",
+    "priority": 41,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.949,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/heard_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/heard_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/heard_woman_01.ogg"
+    }
+  },
+  {
+    "id": "heard_man_02",
+    "character": "man",
+    "mr": "बरं झालं, घोषणा ऐकली!",
+    "en": "Glad I caught that announcement!",
+    "hi": "अच्छा हुआ, घोषणा सुन ली!",
+    "trigger": "heard",
+    "priority": 41,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.454,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/heard_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/heard_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/heard_man_02.ogg"
+    }
+  },
+  {
+    "id": "heard_woman_02",
+    "character": "woman",
+    "mr": "बरं झालं, घोषणा ऐकली!",
+    "en": "Glad I caught that announcement!",
+    "hi": "अच्छा हुआ, घोषणा सुन ली!",
+    "trigger": "heard",
+    "priority": 41,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.835,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/heard_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/heard_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/heard_woman_02.ogg"
+    }
+  },
+  {
+    "id": "heard_man_03",
+    "character": "man",
+    "mr": "पाटीवर पण तेच लिहिलंय.",
+    "en": "The sign says the same thing.",
+    "hi": "बोर्ड पर भी यही लिखा है।",
+    "trigger": "heard",
+    "priority": 41,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.463,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/heard_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/heard_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/heard_man_03.ogg"
+    }
+  },
+  {
+    "id": "heard_woman_03",
+    "character": "woman",
+    "mr": "पाटीवर पण तेच लिहिलंय.",
+    "en": "The sign says the same thing.",
+    "hi": "बोर्ड पर भी यही लिखा है।",
+    "trigger": "heard",
+    "priority": 41,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.619,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/heard_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/heard_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/heard_woman_03.ogg"
+    }
+  },
+  {
+    "id": "heard_man_04",
+    "character": "man",
+    "mr": "घोषणा झाली, लक्ष द्या!",
+    "en": "Listen, there's an announcement!",
+    "hi": "सुनो, घोषणा हुई है!",
+    "trigger": "heard",
+    "priority": 41,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.56,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/heard_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/heard_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/heard_man_04.ogg"
+    }
+  },
+  {
+    "id": "heard_woman_04",
+    "character": "woman",
+    "mr": "घोषणा झाली, लक्ष द्या!",
+    "en": "Listen, there's an announcement!",
+    "hi": "सुनो, घोषणा हुई है!",
+    "trigger": "heard",
+    "priority": 41,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.809,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/heard_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/heard_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/heard_woman_04.ogg"
+    }
+  },
+  {
+    "id": "crowd_man_01",
+    "character": "man",
+    "mr": "आज सगळ्यांची एकच पाळी का?",
+    "en": "Same shift for everyone today?",
+    "hi": "आज सबकी एक ही पाली है क्या?",
+    "trigger": "crowd",
+    "priority": 34,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.701,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/crowd_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/crowd_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/crowd_man_01.ogg"
+    }
+  },
+  {
+    "id": "crowd_woman_01",
+    "character": "woman",
+    "mr": "आज सगळ्यांची एकच पाळी का?",
+    "en": "Same shift for everyone today?",
+    "hi": "आज सबकी एक ही पाली है क्या?",
+    "trigger": "crowd",
+    "priority": 34,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 2.096,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/crowd_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/crowd_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/crowd_woman_01.ogg"
+    }
+  },
+  {
+    "id": "crowd_man_02",
+    "character": "man",
+    "mr": "एवढी रांग कुठे संपते?",
+    "en": "Where does this queue end?",
+    "hi": "इतनी लंबी लाइन कहाँ ख़त्म होगी?",
+    "trigger": "crowd",
+    "priority": 34,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.434,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/crowd_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/crowd_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/crowd_man_02.ogg"
+    }
+  },
+  {
+    "id": "crowd_woman_02",
+    "character": "woman",
+    "mr": "एवढी रांग कुठे संपते?",
+    "en": "Where does this queue end?",
+    "hi": "इतनी लंबी लाइन कहाँ ख़त्म होगी?",
+    "trigger": "crowd",
+    "priority": 34,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.609,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/crowd_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/crowd_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/crowd_woman_02.ogg"
+    }
+  },
+  {
+    "id": "crowd_man_03",
+    "character": "man",
+    "mr": "सगळ्या इमारतीतले लोक इथेच!",
+    "en": "My entire building's here!",
+    "hi": "पूरी इमारत यहीं है!",
+    "trigger": "crowd",
+    "priority": 34,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.838,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/crowd_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/crowd_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/crowd_man_03.ogg"
+    }
+  },
+  {
+    "id": "crowd_woman_03",
+    "character": "woman",
+    "mr": "सगळ्या इमारतीतले लोक इथेच!",
+    "en": "My entire building's here!",
+    "hi": "पूरी इमारत यहीं है!",
+    "trigger": "crowd",
+    "priority": 34,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 2.194,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/crowd_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/crowd_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/crowd_woman_03.ogg"
+    }
+  },
+  {
+    "id": "crowd_man_04",
+    "character": "man",
+    "mr": "जरा जागा द्या हो!",
+    "en": "A little space, please!",
+    "hi": "ज़रा जगह दीजिए!",
+    "trigger": "crowd",
+    "priority": 34,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.082,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/crowd_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/crowd_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/crowd_man_04.ogg"
+    }
+  },
+  {
+    "id": "crowd_woman_04",
+    "character": "woman",
+    "mr": "जरा जागा द्या हो!",
+    "en": "A little space, please!",
+    "hi": "ज़रा जगह दीजिए!",
+    "trigger": "crowd",
+    "priority": 34,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.173,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/crowd_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/crowd_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/crowd_woman_04.ogg"
+    }
+  },
+  {
+    "id": "rain_man_01",
+    "character": "man",
+    "mr": "अरे वा, पावसाला वेळ कळते!",
+    "en": "Rain has perfect timing!",
+    "hi": "वाह, बारिश भी समय जानती है!",
+    "trigger": "rain",
+    "priority": 36,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.685,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/rain_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/rain_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/rain_man_01.ogg"
+    }
+  },
+  {
+    "id": "rain_woman_01",
+    "character": "woman",
+    "mr": "अरे वा, पावसाला वेळ कळते!",
+    "en": "Rain has perfect timing!",
+    "hi": "वाह, बारिश भी समय जानती है!",
+    "trigger": "rain",
+    "priority": 36,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 2.041,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/rain_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/rain_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/rain_woman_01.ogg"
+    }
+  },
+  {
+    "id": "rain_man_02",
+    "character": "man",
+    "mr": "सकाळी तर ऊन होतं!",
+    "en": "It was sunny this morning!",
+    "hi": "सुबह तो धूप थी!",
+    "trigger": "rain",
+    "priority": 36,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.249,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/rain_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/rain_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/rain_man_02.ogg"
+    }
+  },
+  {
+    "id": "rain_woman_02",
+    "character": "woman",
+    "mr": "सकाळी तर ऊन होतं!",
+    "en": "It was sunny this morning!",
+    "hi": "सुबह तो धूप थी!",
+    "trigger": "rain",
+    "priority": 36,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.484,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/rain_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/rain_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/rain_woman_02.ogg"
+    }
+  },
+  {
+    "id": "rain_man_03",
+    "character": "man",
+    "mr": "डबकं टाळ, नवीन बूट आहेत!",
+    "en": "Mind the puddle. New shoes!",
+    "hi": "गड्ढे से बचो, नए जूते हैं!",
+    "trigger": "rain",
+    "priority": 36,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.774,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/rain_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/rain_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/rain_man_03.ogg"
+    }
+  },
+  {
+    "id": "rain_woman_03",
+    "character": "woman",
+    "mr": "डबकं टाळ, नवीन बूट आहेत!",
+    "en": "Mind the puddle. New shoes!",
+    "hi": "गड्ढे से बचो, नए जूते हैं!",
+    "trigger": "rain",
+    "priority": 36,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 2.27,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/rain_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/rain_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/rain_woman_03.ogg"
+    }
+  },
+  {
+    "id": "rain_man_04",
+    "character": "man",
+    "mr": "छत्री उघडू की पाऊस थांबेल?",
+    "en": "Will it stop if I open my umbrella?",
+    "hi": "छाता खोलूँ तो बारिश रुक जाएगी?",
+    "trigger": "rain",
+    "priority": 36,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.67,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/rain_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/rain_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/rain_man_04.ogg"
+    }
+  },
+  {
+    "id": "rain_woman_04",
+    "character": "woman",
+    "mr": "छत्री उघडू की पाऊस थांबेल?",
+    "en": "Will it stop if I open my umbrella?",
+    "hi": "छाता खोलूँ तो बारिश रुक जाएगी?",
+    "trigger": "rain",
+    "priority": 36,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.895,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/rain_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/rain_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/rain_woman_04.ogg"
+    }
+  },
+  {
+    "id": "board_man_01",
+    "character": "man",
+    "mr": "अहाहा, मिळाली लोकल!",
+    "en": "Ah, caught the local!",
+    "hi": "वाह, लोकल मिल गई!",
+    "trigger": "board",
+    "priority": 82,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.323,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/board_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/board_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/board_man_01.ogg"
+    }
+  },
+  {
+    "id": "board_woman_01",
+    "character": "woman",
+    "mr": "अहाहा, मिळाली लोकल!",
+    "en": "Ah, caught the local!",
+    "hi": "वाह, लोकल मिल गई!",
+    "trigger": "board",
+    "priority": 82,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.674,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/board_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/board_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/board_woman_01.ogg"
+    }
+  },
+  {
+    "id": "board_man_02",
+    "character": "man",
+    "mr": "गाडी मिळाली, जीव भांड्यात पडला!",
+    "en": "Made it. What a relief!",
+    "hi": "गाड़ी मिल गई, जान में जान आई!",
+    "trigger": "board",
+    "priority": 82,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.994,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/board_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/board_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/board_man_02.ogg"
+    }
+  },
+  {
+    "id": "board_woman_02",
+    "character": "woman",
+    "mr": "गाडी मिळाली, जीव भांड्यात पडला!",
+    "en": "Made it. What a relief!",
+    "hi": "गाड़ी मिल गई, जान में जान आई!",
+    "trigger": "board",
+    "priority": 82,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 2.559,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/board_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/board_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/board_woman_02.ogg"
+    }
+  },
+  {
+    "id": "board_man_03",
+    "character": "man",
+    "mr": "चला, आता खिडकी शोधू!",
+    "en": "Now for a window seat!",
+    "hi": "अब खिड़की ढूँढते हैं!",
+    "trigger": "board",
+    "priority": 82,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.567,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/board_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/board_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/board_man_03.ogg"
+    }
+  },
+  {
+    "id": "board_woman_03",
+    "character": "woman",
+    "mr": "चला, आता खिडकी शोधू!",
+    "en": "Now for a window seat!",
+    "hi": "अब खिड़की ढूँढते हैं!",
+    "trigger": "board",
+    "priority": 82,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.958,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/board_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/board_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/board_woman_03.ogg"
+    }
+  },
+  {
+    "id": "board_man_04",
+    "character": "man",
+    "mr": "डबा आणि मी, दोघंही आत!",
+    "en": "My lunch and I both made it!",
+    "hi": "मैं और डिब्बा, दोनों अंदर!",
+    "trigger": "board",
+    "priority": 82,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.613,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/board_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/board_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/board_man_04.ogg"
+    }
+  },
+  {
+    "id": "board_woman_04",
+    "character": "woman",
+    "mr": "डबा आणि मी, दोघंही आत!",
+    "en": "My lunch and I both made it!",
+    "hi": "मैं और डिब्बा, दोनों अंदर!",
+    "trigger": "board",
+    "priority": 82,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 2.152,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/board_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/board_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/board_woman_04.ogg"
+    }
+  },
+  {
+    "id": "miss_man_01",
+    "character": "man",
+    "mr": "गेली रे गेली, डोळ्यांसमोर!",
+    "en": "There it goes, right before my eyes!",
+    "hi": "आँखों के सामने निकल गई!",
+    "trigger": "miss",
+    "priority": 83,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "sad",
+    "subtitle_duration": 1.761,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/miss_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/miss_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/miss_man_01.ogg"
+    }
+  },
+  {
+    "id": "miss_woman_01",
+    "character": "woman",
+    "mr": "गेली रे गेली, डोळ्यांसमोर!",
+    "en": "There it goes, right before my eyes!",
+    "hi": "आँखों के सामने निकल गई!",
+    "trigger": "miss",
+    "priority": 83,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "sad",
+    "subtitle_duration": 2.167,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/miss_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/miss_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/miss_woman_01.ogg"
+    }
+  },
+  {
+    "id": "miss_man_02",
+    "character": "man",
+    "mr": "आज परत उशिराची हजेरी!",
+    "en": "Late on the register again!",
+    "hi": "आज फिर देर से हाज़िरी!",
+    "trigger": "miss",
+    "priority": 83,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "sad",
+    "subtitle_duration": 1.782,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/miss_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/miss_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/miss_man_02.ogg"
+    }
+  },
+  {
+    "id": "miss_woman_02",
+    "character": "woman",
+    "mr": "आज परत उशिराची हजेरी!",
+    "en": "Late on the register again!",
+    "hi": "आज फिर देर से हाज़िरी!",
+    "trigger": "miss",
+    "priority": 83,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "sad",
+    "subtitle_duration": 2.14,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/miss_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/miss_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/miss_woman_02.ogg"
+    }
+  },
+  {
+    "id": "miss_man_03",
+    "character": "man",
+    "mr": "पुढच्या गाडीची वाट बघू.",
+    "en": "I'll wait for the next train.",
+    "hi": "अगली गाड़ी का इंतज़ार करते हैं।",
+    "trigger": "miss",
+    "priority": 83,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "sad",
+    "subtitle_duration": 1.502,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/miss_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/miss_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/miss_man_03.ogg"
+    }
+  },
+  {
+    "id": "miss_woman_03",
+    "character": "woman",
+    "mr": "पुढच्या गाडीची वाट बघू.",
+    "en": "I'll wait for the next train.",
+    "hi": "अगली गाड़ी का इंतज़ार करते हैं।",
+    "trigger": "miss",
+    "priority": 83,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "sad",
+    "subtitle_duration": 1.745,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/miss_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/miss_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/miss_woman_03.ogg"
+    }
+  },
+  {
+    "id": "miss_man_04",
+    "character": "man",
+    "mr": "आता साहेबांना काय सांगू?",
+    "en": "What do I tell the boss now?",
+    "hi": "अब साहब को क्या बताऊँ?",
+    "trigger": "miss",
+    "priority": 83,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "sad",
+    "subtitle_duration": 1.595,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/miss_man_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/miss_man_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/miss_man_04.ogg"
+    }
+  },
+  {
+    "id": "miss_woman_04",
+    "character": "woman",
+    "mr": "आता साहेबांना काय सांगू?",
+    "en": "What do I tell the boss now?",
+    "hi": "अब साहब को क्या बताऊँ?",
+    "trigger": "miss",
+    "priority": 83,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "sad",
+    "subtitle_duration": 1.773,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/miss_woman_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/miss_woman_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/miss_woman_04.ogg"
+    }
+  },
+  {
+    "id": "finish_man_01",
+    "character": "man",
+    "mr": "आता आईला कळवायला हवं.",
+    "en": "Better let Mum know.",
+    "hi": "अब माँ को बता दूँ।",
+    "trigger": "finish",
+    "priority": 51,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.443,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/finish_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/finish_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/finish_man_01.ogg"
+    }
+  },
+  {
+    "id": "finish_woman_01",
+    "character": "woman",
+    "mr": "आता आईला कळवायला हवं.",
+    "en": "Better let Mum know.",
+    "hi": "अब माँ को बता दूँ।",
+    "trigger": "finish",
+    "priority": 51,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.649,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/finish_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/finish_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/finish_woman_01.ogg"
+    }
+  },
+  {
+    "id": "finish_man_02",
+    "character": "man",
+    "mr": "आजचा पहिला टप्पा पार!",
+    "en": "First leg done!",
+    "hi": "आज का पहला पड़ाव पूरा!",
+    "trigger": "finish",
+    "priority": 51,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.493,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/finish_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/finish_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/finish_man_02.ogg"
+    }
+  },
+  {
+    "id": "finish_woman_02",
+    "character": "woman",
+    "mr": "आजचा पहिला टप्पा पार!",
+    "en": "First leg done!",
+    "hi": "आज का पहला पड़ाव पूरा!",
+    "trigger": "finish",
+    "priority": 51,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.712,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/finish_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/finish_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/finish_woman_02.ogg"
+    }
+  },
+  {
+    "id": "finish_man_03",
+    "character": "man",
+    "mr": "चला, आता श्वास घेऊ या.",
+    "en": "Time to catch my breath.",
+    "hi": "चलो, अब साँस लें।",
+    "trigger": "finish",
+    "priority": 51,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.574,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/finish_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/finish_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/finish_man_03.ogg"
+    }
+  },
+  {
+    "id": "finish_woman_03",
+    "character": "woman",
+    "mr": "चला, आता श्वास घेऊ या.",
+    "en": "Time to catch my breath.",
+    "hi": "चलो, अब साँस लें।",
+    "trigger": "finish",
+    "priority": 51,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "relieved",
+    "subtitle_duration": 1.922,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/finish_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/finish_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/finish_woman_03.ogg"
+    }
+  },
+  {
+    "id": "record_man_01",
+    "character": "man",
+    "mr": "अरे वा, माझाच विक्रम मोडला!",
+    "en": "I beat my own record!",
+    "hi": "वाह, अपना ही रिकॉर्ड तोड़ दिया!",
+    "trigger": "record",
+    "priority": 59,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.782,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/record_man_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/record_man_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/record_man_01.ogg"
+    }
+  },
+  {
+    "id": "record_woman_01",
+    "character": "woman",
+    "mr": "अरे वा, माझाच विक्रम मोडला!",
+    "en": "I beat my own record!",
+    "hi": "वाह, अपना ही रिकॉर्ड तोड़ दिया!",
+    "trigger": "record",
+    "priority": 59,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 2.145,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/record_woman_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/record_woman_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/record_woman_01.ogg"
+    }
+  },
+  {
+    "id": "record_man_02",
+    "character": "man",
+    "mr": "आजचा स्कोअर घरी दाखवणार!",
+    "en": "I'm showing this score at home!",
+    "hi": "आज का स्कोर घर पर दिखाऊँगा!",
+    "trigger": "record",
+    "priority": 59,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.506,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/record_man_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/record_man_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/record_man_02.ogg"
+    }
+  },
+  {
+    "id": "record_woman_02",
+    "character": "woman",
+    "mr": "आजचा स्कोअर घरी दाखवणार!",
+    "en": "I'm showing this score at home!",
+    "hi": "आज का स्कोर घर पर दिखाऊँगी!",
+    "trigger": "record",
+    "priority": 59,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.752,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/record_woman_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/record_woman_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/record_woman_02.ogg"
+    }
+  },
+  {
+    "id": "record_man_03",
+    "character": "man",
+    "mr": "आपली वेळ सुधारली की!",
+    "en": "Getting better at this!",
+    "hi": "अपना खेल सुधर गया!",
+    "trigger": "record",
+    "priority": 59,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.277,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/record_man_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/record_man_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/record_man_03.ogg"
+    }
+  },
+  {
+    "id": "record_woman_03",
+    "character": "woman",
+    "mr": "आपली वेळ सुधारली की!",
+    "en": "Getting better at this!",
+    "hi": "अपना खेल सुधर गया!",
+    "trigger": "record",
+    "priority": 59,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.511,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/player/record_woman_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/player/record_woman_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/player/record_woman_03.ogg"
+    }
+  },
+  {
+    "id": "boss_boss_01",
+    "character": "boss",
+    "mr": "तुमची खुर्ची आज एकटीच आली का?",
+    "en": "Did your chair come in alone today?",
+    "hi": "आज आपकी कुर्सी अकेली आई है क्या?",
+    "trigger": "boss",
+    "priority": 57,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "stern",
+    "subtitle_duration": 2.162,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/boss/boss_boss_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/boss/boss_boss_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/boss/boss_boss_01.ogg"
+    }
+  },
+  {
+    "id": "boss_boss_02",
+    "character": "boss",
+    "mr": "मीटिंग संपायच्या आत या बरं!",
+    "en": "Get here before the meeting ends!",
+    "hi": "मीटिंग खत्म होने से पहले आ जाइए!",
+    "trigger": "boss",
+    "priority": 57,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "stern",
+    "subtitle_duration": 1.907,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/boss/boss_boss_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/boss/boss_boss_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/boss/boss_boss_02.ogg"
+    }
+  },
+  {
+    "id": "boss_boss_03",
+    "character": "boss",
+    "mr": "तुमच्या चहावर साय आली आहे!",
+    "en": "Your tea's been waiting a while!",
+    "hi": "आपकी चाय पर मलाई आ गई है!",
+    "trigger": "boss",
+    "priority": 57,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "stern",
+    "subtitle_duration": 1.759,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/boss/boss_boss_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/boss/boss_boss_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/boss/boss_boss_03.ogg"
+    }
+  },
+  {
+    "id": "boss_boss_04",
+    "character": "boss",
+    "mr": "हजेरी लावू की शोधमोहीम काढू?",
+    "en": "Mark you present or send a search party?",
+    "hi": "हाज़िरी लगाऊँ या तलाश शुरू करूँ?",
+    "trigger": "boss",
+    "priority": 57,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "stern",
+    "subtitle_duration": 2.062,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/boss/boss_boss_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/boss/boss_boss_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/boss/boss_boss_04.ogg"
+    }
+  },
+  {
+    "id": "boss_boss_05",
+    "character": "boss",
+    "mr": "घड्याळ मुंबईचं आहे ना तुमचं?",
+    "en": "Your watch is on Mumbai time, right?",
+    "hi": "आपकी घड़ी मुंबई के समय पर है ना?",
+    "trigger": "boss",
+    "priority": 57,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "stern",
+    "subtitle_duration": 1.93,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/boss/boss_boss_05.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/boss/boss_boss_05.ogg",
+      "en": "res://assets/audio/voiceovers/en/boss/boss_boss_05.ogg"
+    }
+  },
+  {
+    "id": "boss_boss_06",
+    "character": "boss",
+    "mr": "आज पण रिक्षावाल्याचा दोष का?",
+    "en": "The driver's fault again today?",
+    "hi": "आज भी रिक्शेवाले की ग़लती है क्या?",
+    "trigger": "boss",
+    "priority": 57,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "stern",
+    "subtitle_duration": 2.041,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/boss/boss_boss_06.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/boss/boss_boss_06.ogg",
+      "en": "res://assets/audio/voiceovers/en/boss/boss_boss_06.ogg"
+    }
+  },
+  {
+    "id": "auto_driver_01",
+    "character": "driver",
+    "mr": "स्टेशनपर्यंत सोडतो, बसा!",
+    "en": "Hop in, I'll drop you by the station!",
+    "hi": "बैठिए, स्टेशन तक छोड़ता हूँ!",
+    "trigger": "auto",
+    "priority": 43,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.931,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/auto_driver/auto_driver_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/auto_driver/auto_driver_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/auto_driver/auto_driver_01.ogg"
+    }
+  },
+  {
+    "id": "auto_driver_02",
+    "character": "driver",
+    "mr": "मीटर चालू आहे, काळजी नको!",
+    "en": "Meter's on, don't worry!",
+    "hi": "मीटर चालू है, चिंता मत कीजिए!",
+    "trigger": "auto",
+    "priority": 43,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.821,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/auto_driver/auto_driver_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/auto_driver/auto_driver_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/auto_driver/auto_driver_02.ogg"
+    }
+  },
+  {
+    "id": "auto_driver_03",
+    "character": "driver",
+    "mr": "बॅग आत घ्या, आरामात बसा.",
+    "en": "Keep your bag inside and sit comfortably.",
+    "hi": "बैग अंदर रखिए, आराम से बैठिए।",
+    "trigger": "auto",
+    "priority": 43,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.821,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/auto_driver/auto_driver_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/auto_driver/auto_driver_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/auto_driver/auto_driver_03.ogg"
+    }
+  },
+  {
+    "id": "vendor_vendor_01",
+    "character": "vendor",
+    "mr": "गरम चहा! आलं घातलंय!",
+    "en": "Hot tea with ginger!",
+    "hi": "गरम अदरक वाली चाय!",
+    "trigger": "vendor",
+    "priority": 18,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "energetic",
+    "subtitle_duration": 1.868,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/vendors/vendor_vendor_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/vendors/vendor_vendor_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/vendors/vendor_vendor_01.ogg"
+    }
+  },
+  {
+    "id": "vendor_vendor_02",
+    "character": "vendor",
+    "mr": "वडे आत्ताच तळलेत!",
+    "en": "Freshly fried vadas!",
+    "hi": "अभी गरम वड़े निकले हैं!",
+    "trigger": "vendor",
+    "priority": 18,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "energetic",
+    "subtitle_duration": 1.154,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/vendors/vendor_vendor_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/vendors/vendor_vendor_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/vendors/vendor_vendor_02.ogg"
+    }
+  },
+  {
+    "id": "vendor_vendor_03",
+    "character": "vendor",
+    "mr": "कटिंग घेणार का ताई?",
+    "en": "A cutting chai, sister?",
+    "hi": "दीदी, कटिंग लेंगी?",
+    "trigger": "vendor",
+    "priority": 18,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "energetic",
+    "subtitle_duration": 1.112,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/vendors/vendor_vendor_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/vendors/vendor_vendor_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/vendors/vendor_vendor_03.ogg"
+    }
+  },
+  {
+    "id": "vendor_vendor_04",
+    "character": "vendor",
+    "mr": "चटणी आज झणझणीत आहे!",
+    "en": "Extra spicy chutney today!",
+    "hi": "आज चटनी बड़ी तीखी है!",
+    "trigger": "vendor",
+    "priority": 18,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "energetic",
+    "subtitle_duration": 1.216,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/vendors/vendor_vendor_04.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/vendors/vendor_vendor_04.ogg",
+      "en": "res://assets/audio/voiceovers/en/vendors/vendor_vendor_04.ogg"
+    }
+  },
+  {
+    "id": "ticket_staff_01",
+    "character": "staff",
+    "mr": "तिकीट डावीकडे मिळेल.",
+    "en": "Tickets on the left.",
+    "hi": "टिकट बाईं ओर मिलेगा।",
+    "trigger": "ticket",
+    "priority": 69,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "calm",
+    "subtitle_duration": 1.421,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/ticket_staff_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/ticket_staff_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/ticket_staff_01.ogg"
+    }
+  },
+  {
+    "id": "ticket_staff_02",
+    "character": "staff",
+    "mr": "डाव्या खिडकीवर थांबा.",
+    "en": "Wait at the left window.",
+    "hi": "बाईं खिड़की पर रुकिए।",
+    "trigger": "ticket",
+    "priority": 69,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "calm",
+    "subtitle_duration": 1.669,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/ticket_staff_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/ticket_staff_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/ticket_staff_02.ogg"
+    }
+  },
+  {
+    "id": "guide_narrator_01",
+    "character": "narrator",
+    "mr": "नाण्यांच्या रांगेकडे लक्ष ठेवा.",
+    "en": "Follow the line of coins.",
+    "hi": "सिक्कों की कतार पर ध्यान दें।",
+    "trigger": "guide",
+    "priority": 32,
+    "cooldown": 15,
+    "probability": 0.5,
+    "emotion": "warm",
+    "subtitle_duration": 1.954,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/narrator/guide_narrator_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/narrator/guide_narrator_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/narrator/guide_narrator_01.ogg"
+    }
+  },
+  {
+    "id": "guide_narrator_02",
+    "character": "narrator",
+    "mr": "थोडी ताकद शेवटासाठी ठेवा.",
+    "en": "Save some energy for the finish.",
+    "hi": "थोड़ी ताकत अंत के लिए बचाएँ।",
+    "trigger": "guide",
+    "priority": 32,
+    "cooldown": 15,
+    "probability": 0.5,
+    "emotion": "warm",
+    "subtitle_duration": 1.754,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/narrator/guide_narrator_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/narrator/guide_narrator_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/narrator/guide_narrator_02.ogg"
+    }
+  },
+  {
+    "id": "guide_narrator_03",
+    "character": "narrator",
+    "mr": "हिरवा बाण योग्य वाट दाखवेल.",
+    "en": "The green arrow shows the way.",
+    "hi": "हरा तीर सही रास्ता दिखाएगा।",
+    "trigger": "guide",
+    "priority": 32,
+    "cooldown": 15,
+    "probability": 0.5,
+    "emotion": "warm",
+    "subtitle_duration": 1.717,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/narrator/guide_narrator_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/narrator/guide_narrator_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/narrator/guide_narrator_03.ogg"
+    }
+  },
+  {
+    "id": "approach_announcer_01",
+    "character": "announcer",
+    "mr": "ठाणे लोकल लवकरच येत आहे.",
+    "en": "The Thane local is approaching.",
+    "hi": "ठाणे लोकल शीघ्र आ रही है।",
+    "trigger": "approach",
+    "priority": 86,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 2.136,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/approach_announcer_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/approach_announcer_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/approach_announcer_01.ogg"
+    }
+  },
+  {
+    "id": "arrival_announcer_01",
+    "character": "announcer",
+    "mr": "ठाणे लोकल आली आहे.",
+    "en": "The Thane local has arrived.",
+    "hi": "ठाणे लोकल आ गई है।",
+    "trigger": "arrival",
+    "priority": 87,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.434,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/arrival_announcer_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/arrival_announcer_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/arrival_announcer_01.ogg"
+    }
+  },
+  {
+    "id": "destination_announcer_01",
+    "character": "announcer",
+    "mr": "ही गाडी ठाण्याला जाईल.",
+    "en": "This train goes to Thane.",
+    "hi": "यह गाड़ी ठाणे जाएगी।",
+    "trigger": "destination",
+    "priority": 85,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.405,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/destination_announcer_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/destination_announcer_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/destination_announcer_01.ogg"
+    }
+  },
+  {
+    "id": "platform1_announcer_01",
+    "character": "announcer",
+    "mr": "ठाणे लोकल, फलाट क्रमांक एक.",
+    "en": "Thane local, platform one.",
+    "hi": "ठाणे लोकल, प्लेटफ़ॉर्म नंबर एक।",
+    "trigger": "platform1",
+    "priority": 90,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 2.695,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/platform1_announcer_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/platform1_announcer_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/platform1_announcer_01.ogg"
+    }
+  },
+  {
+    "id": "platform2_announcer_01",
+    "character": "announcer",
+    "mr": "ठाणे लोकल, फलाट क्रमांक दोन.",
+    "en": "Thane local, platform two.",
+    "hi": "ठाणे लोकल, प्लेटफ़ॉर्म नंबर दो।",
+    "trigger": "platform2",
+    "priority": 90,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 2.626,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/platform2_announcer_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/platform2_announcer_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/platform2_announcer_01.ogg"
+    }
+  },
+  {
+    "id": "change1_announcer_01",
+    "character": "announcer",
+    "mr": "फलाट बदलला आहे. आता फलाट क्रमांक एक.",
+    "en": "Platform change. Go to platform one.",
+    "hi": "प्लेटफ़ॉर्म बदला है। अब प्लेटफ़ॉर्म नंबर एक।",
+    "trigger": "change1",
+    "priority": 100,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "urgent",
+    "subtitle_duration": 3.458,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/change1_announcer_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/change1_announcer_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/change1_announcer_01.ogg"
+    }
+  },
+  {
+    "id": "change2_announcer_01",
+    "character": "announcer",
+    "mr": "फलाट बदलला आहे. आता फलाट क्रमांक दोन.",
+    "en": "Platform change. Go to platform two.",
+    "hi": "प्लेटफ़ॉर्म बदला है। अब प्लेटफ़ॉर्म नंबर दो।",
+    "trigger": "change2",
+    "priority": 100,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "urgent",
+    "subtitle_duration": 3.389,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/change2_announcer_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/change2_announcer_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/change2_announcer_01.ogg"
+    }
+  },
+  {
+    "id": "delay_announcer_01",
+    "character": "announcer",
+    "mr": "ठाणे लोकल सहा सेकंद उशिरा येईल.",
+    "en": "The Thane local is six seconds late.",
+    "hi": "ठाणे लोकल छह सेकंड देर से आएगी।",
+    "trigger": "delay",
+    "priority": 90,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 2.923,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/delay_announcer_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/delay_announcer_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/delay_announcer_01.ogg"
+    }
+  },
+  {
+    "id": "close_announcer_01",
+    "character": "announcer",
+    "mr": "गाडीचे दरवाजे बंद होत आहेत.",
+    "en": "Train doors are closing.",
+    "hi": "गाड़ी के दरवाज़े बंद हो रहे हैं।",
+    "trigger": "close",
+    "priority": 96,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "urgent",
+    "subtitle_duration": 2.366,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/close_announcer_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/close_announcer_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/close_announcer_01.ogg"
+    }
+  },
+  {
+    "id": "depart_announcer_01",
+    "character": "announcer",
+    "mr": "ठाणे लोकल सुटत आहे.",
+    "en": "The Thane local is departing.",
+    "hi": "ठाणे लोकल रवाना हो रही है।",
+    "trigger": "depart",
+    "priority": 89,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.667,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/depart_announcer_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/depart_announcer_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/depart_announcer_01.ogg"
+    }
+  },
+  {
+    "id": "next_announcer_01",
+    "character": "announcer",
+    "mr": "पुढील स्थानक घणसोली.",
+    "en": "Next station, Ghansoli.",
+    "hi": "अगला स्टेशन घनसोली।",
+    "trigger": "next",
+    "priority": 82,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.8,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/next_announcer_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/next_announcer_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/next_announcer_01.ogg"
+    }
+  },
+  {
+    "id": "safety_announcer_01",
+    "character": "announcer",
+    "mr": "पिवळ्या रेषेच्या मागे थांबा.",
+    "en": "Stand behind the yellow line.",
+    "hi": "पीली रेखा के पीछे रहें।",
+    "trigger": "safety",
+    "priority": 95,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.858,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/safety_announcer_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/safety_announcer_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/safety_announcer_01.ogg"
+    }
+  },
+  {
+    "id": "safety_announcer_02",
+    "character": "announcer",
+    "mr": "प्रथम प्रवाशांना उतरू द्या.",
+    "en": "Let passengers get off first.",
+    "hi": "पहले यात्रियों को उतरने दें।",
+    "trigger": "safety",
+    "priority": 95,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.934,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/safety_announcer_02.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/safety_announcer_02.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/safety_announcer_02.ogg"
+    }
+  },
+  {
+    "id": "safety_announcer_03",
+    "character": "announcer",
+    "mr": "चालत्या गाडीत चढू नका.",
+    "en": "Never board a moving train.",
+    "hi": "चलती गाड़ी में न चढ़ें।",
+    "trigger": "safety",
+    "priority": 95,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.714,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/safety_announcer_03.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/safety_announcer_03.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/safety_announcer_03.ogg"
+    }
+  },
+  {
+    "id": "last_announcer_01",
+    "character": "announcer",
+    "mr": "ठाणे लोकल लवकरच सुटेल.",
+    "en": "The Thane local will leave shortly.",
+    "hi": "ठाणे लोकल जल्द रवाना होगी।",
+    "trigger": "last",
+    "priority": 92,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "urgent",
+    "subtitle_duration": 1.932,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/last_announcer_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/last_announcer_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/last_announcer_01.ogg"
+    }
+  },
+  {
+    "id": "coach_student_01",
+    "character": "student",
+    "mr": "खिडकी उघडू का काका?",
+    "en": "May I open the window, uncle?",
+    "hi": "खिड़की खोलूँ, अंकल?",
+    "trigger": "coach",
+    "priority": 18,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.425,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/coach_student_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/coach_student_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/coach_student_01.ogg"
+    }
+  },
+  {
+    "id": "coach_reply_senior_01",
+    "character": "senior",
+    "mr": "हो बेटा, वारा येऊ दे.",
+    "en": "Yes, let the breeze in.",
+    "hi": "हाँ बेटा, हवा आने दो।",
+    "trigger": "coach_reply",
+    "priority": 19,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.793,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/coach_reply_senior_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/coach_reply_senior_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/coach_reply_senior_01.ogg"
+    }
+  },
+  {
+    "id": "cross_staff_01",
+    "character": "staff",
+    "mr": "हिरवा दिवा लागेपर्यंत थांबा.",
+    "en": "Wait for the green light.",
+    "hi": "हरी बत्ती तक रुकिए।",
+    "trigger": "cross",
+    "priority": 56,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "calm",
+    "subtitle_duration": 2.026,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/cross_staff_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/cross_staff_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/cross_staff_01.ogg"
+    }
+  },
+  {
+    "id": "chai_vendor_01",
+    "character": "vendor",
+    "mr": "घ्या, तुमची खास कटिंग!",
+    "en": "Here's your special cutting chai!",
+    "hi": "लीजिए, आपकी ख़ास कटिंग!",
+    "trigger": "chai",
+    "priority": 34,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "bright",
+    "subtitle_duration": 1.445,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/vendors/chai_vendor_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/vendors/chai_vendor_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/vendors/chai_vendor_01.ogg"
+    }
+  },
+  {
+    "id": "pav_vendor_01",
+    "character": "vendor",
+    "mr": "वडा गरम आहे, जपून!",
+    "en": "Careful, the vada is hot!",
+    "hi": "वड़ा गरम है, ध्यान से!",
+    "trigger": "pav",
+    "priority": 34,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.289,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/vendors/pav_vendor_01.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/vendors/pav_vendor_01.ogg",
+      "en": "res://assets/audio/voiceovers/en/vendors/pav_vendor_01.ogg"
+    }
+  },
+  {
+    "id": "chat_office",
+    "character": "student",
+    "mr": "आज ऑफिस किती वाजता?",
+    "en": "When do you start work?",
+    "hi": "आज दफ़्तर कितने बजे है?",
+    "trigger": "chat",
+    "priority": 16,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.459,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/chat_office.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/chat_office.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/chat_office.ogg"
+    },
+    "topic": "office"
+  },
+  {
+    "id": "reply_office",
+    "character": "senior",
+    "mr": "साडेनऊला, पण साहेब आधीच आले!",
+    "en": "Nine thirty, but the boss is in already!",
+    "hi": "साढ़े नौ बजे, पर साहब आ गए!",
+    "trigger": "reply",
+    "priority": 17,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 2.395,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/reply_office.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/reply_office.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/reply_office.ogg"
+    },
+    "topic": "office"
+  },
+  {
+    "id": "chat_traffic",
+    "character": "student",
+    "mr": "आज रस्त्यावर इतकी गर्दी का?",
+    "en": "Why so much traffic today?",
+    "hi": "आज इतना ट्रैफ़िक क्यों है?",
+    "trigger": "chat",
+    "priority": 16,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.789,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/chat_traffic.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/chat_traffic.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/chat_traffic.ogg"
+    },
+    "topic": "traffic"
+  },
+  {
+    "id": "reply_traffic",
+    "character": "senior",
+    "mr": "पुढे रस्त्याचं काम चालू आहे.",
+    "en": "Roadworks up ahead.",
+    "hi": "आगे सड़क का काम चल रहा है।",
+    "trigger": "reply",
+    "priority": 17,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.912,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/reply_traffic.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/reply_traffic.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/reply_traffic.ogg"
+    },
+    "topic": "traffic"
+  },
+  {
+    "id": "chat_delay",
+    "character": "student",
+    "mr": "गाडीला अजून किती वेळ?",
+    "en": "How long till the train comes?",
+    "hi": "गाड़ी आने में कितनी देर है?",
+    "trigger": "chat",
+    "priority": 16,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.5,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/chat_delay.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/chat_delay.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/chat_delay.ogg"
+    },
+    "topic": "delay"
+  },
+  {
+    "id": "reply_delay",
+    "character": "senior",
+    "mr": "घोषणा तर झाली, बघू आता.",
+    "en": "They announced it. Let's see.",
+    "hi": "घोषणा हो गई है, देखते हैं।",
+    "trigger": "reply",
+    "priority": 17,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.98,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/reply_delay.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/reply_delay.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/reply_delay.ogg"
+    },
+    "topic": "delay"
+  },
+  {
+    "id": "chat_rain",
+    "character": "student",
+    "mr": "तुमची छत्री उलटी झाली का?",
+    "en": "Did your umbrella flip inside out?",
+    "hi": "आपका छाता उलट गया क्या?",
+    "trigger": "chat",
+    "priority": 16,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.635,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/chat_rain.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/chat_rain.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/chat_rain.ogg"
+    },
+    "topic": "rain"
+  },
+  {
+    "id": "reply_rain",
+    "character": "senior",
+    "mr": "वाऱ्याला पण मजा हवी ना!",
+    "en": "Even the wind wants some fun!",
+    "hi": "हवा को भी मज़े चाहिए!",
+    "trigger": "reply",
+    "priority": 17,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.733,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/reply_rain.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/reply_rain.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/reply_rain.ogg"
+    },
+    "topic": "rain"
+  },
+  {
+    "id": "chat_tea",
+    "character": "student",
+    "mr": "एक कटिंग दोघांत घेऊ या?",
+    "en": "Shall we split a cutting chai?",
+    "hi": "एक कटिंग बाँट लें?",
+    "trigger": "chat",
+    "priority": 16,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.661,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/chat_tea.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/chat_tea.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/chat_tea.ogg"
+    },
+    "topic": "tea"
+  },
+  {
+    "id": "reply_tea",
+    "character": "senior",
+    "mr": "चहा तुझा, वडा माझा!",
+    "en": "You get the tea, I'll get the vada!",
+    "hi": "चाय तुम्हारी, वड़ा मेरा!",
+    "trigger": "reply",
+    "priority": 17,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.683,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/reply_tea.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/reply_tea.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/reply_tea.ogg"
+    },
+    "topic": "tea"
+  },
+  {
+    "id": "chat_weekend",
+    "character": "student",
+    "mr": "रविवारी कुठे जायचं?",
+    "en": "Where shall we go on Sunday?",
+    "hi": "रविवार को कहाँ चलें?",
+    "trigger": "chat",
+    "priority": 16,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.27,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/chat_weekend.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/chat_weekend.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/chat_weekend.ogg"
+    },
+    "topic": "weekend"
+  },
+  {
+    "id": "reply_weekend",
+    "character": "senior",
+    "mr": "समुद्रावर जाऊ, भेळ खाऊ!",
+    "en": "The beach for some bhel!",
+    "hi": "समुद्र किनारे भेल खाएँगे!",
+    "trigger": "reply",
+    "priority": 17,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.959,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/reply_weekend.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/reply_weekend.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/reply_weekend.ogg"
+    },
+    "topic": "weekend"
+  },
+  {
+    "id": "chat_crowd",
+    "character": "student",
+    "mr": "आज डब्यात जागा मिळेल का?",
+    "en": "Think we'll get a seat?",
+    "hi": "आज डिब्बे में जगह मिलेगी?",
+    "trigger": "chat",
+    "priority": 16,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.591,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/chat_crowd.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/chat_crowd.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/chat_crowd.ogg"
+    },
+    "topic": "crowd"
+  },
+  {
+    "id": "reply_crowd",
+    "character": "senior",
+    "mr": "उभं राहायला जागा मिळाली तरी पुरे!",
+    "en": "Standing room would be enough!",
+    "hi": "खड़े होने की जगह ही मिल जाए!",
+    "trigger": "reply",
+    "priority": 17,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 2.308,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/reply_crowd.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/reply_crowd.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/reply_crowd.ogg"
+    },
+    "topic": "crowd"
+  },
+  {
+    "id": "chat_connection",
+    "character": "student",
+    "mr": "काल जोडगाडी मिळाली का?",
+    "en": "Did you make your connection yesterday?",
+    "hi": "कल दूसरी गाड़ी मिली?",
+    "trigger": "chat",
+    "priority": 16,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.37,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/chat_connection.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/chat_connection.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/chat_connection.ogg"
+    },
+    "topic": "connection"
+  },
+  {
+    "id": "reply_connection",
+    "character": "senior",
+    "mr": "एक मिनिट उशीर झाला हो!",
+    "en": "Missed it by a minute!",
+    "hi": "एक मिनट की देर हो गई!",
+    "trigger": "reply",
+    "priority": 17,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.732,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/reply_connection.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/reply_connection.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/reply_connection.ogg"
+    },
+    "topic": "connection"
+  },
+  {
+    "id": "chat_rush",
+    "character": "student",
+    "mr": "सकाळी नाश्ता झाला का?",
+    "en": "Did you have breakfast?",
+    "hi": "सुबह नाश्ता हुआ?",
+    "trigger": "chat",
+    "priority": 16,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.439,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/chat_rush.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/chat_rush.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/chat_rush.ogg"
+    },
+    "topic": "rush"
+  },
+  {
+    "id": "reply_rush",
+    "character": "senior",
+    "mr": "नाश्ता डब्यात, डबा बॅगेत!",
+    "en": "Breakfast's in my bag!",
+    "hi": "नाश्ता डिब्बे में, डिब्बा बैग में!",
+    "trigger": "reply",
+    "priority": 17,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.882,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/reply_rush.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/reply_rush.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/reply_rush.ogg"
+    },
+    "topic": "rush"
+  },
+  {
+    "id": "chat_college",
+    "character": "student",
+    "mr": "आज पहिला तास आहे का?",
+    "en": "Do we have first period today?",
+    "hi": "आज पहला पीरियड है?",
+    "trigger": "chat",
+    "priority": 16,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.426,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/chat_college.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/chat_college.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/chat_college.ogg"
+    },
+    "topic": "college"
+  },
+  {
+    "id": "reply_college",
+    "character": "senior",
+    "mr": "हो, वही आणलीस ना?",
+    "en": "Yes, brought your notebook?",
+    "hi": "हाँ, कॉपी लाए हो ना?",
+    "trigger": "reply",
+    "priority": 17,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.511,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/reply_college.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/reply_college.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/reply_college.ogg"
+    },
+    "topic": "college"
+  },
+  {
+    "id": "chat_pass",
+    "character": "student",
+    "mr": "पास कधी संपतो तुमचा?",
+    "en": "When does your pass expire?",
+    "hi": "आपका पास कब तक है?",
+    "trigger": "chat",
+    "priority": 16,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.598,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/chat_pass.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/chat_pass.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/chat_pass.ogg"
+    },
+    "topic": "pass"
+  },
+  {
+    "id": "reply_pass",
+    "character": "senior",
+    "mr": "अरे देवा, कालच संपला!",
+    "en": "Oh dear, it expired yesterday!",
+    "hi": "अरे, कल ही खत्म हो गया!",
+    "trigger": "reply",
+    "priority": 17,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.796,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/reply_pass.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/reply_pass.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/reply_pass.ogg"
+    },
+    "topic": "pass"
+  },
+  {
+    "id": "chat_seats",
+    "character": "senior",
+    "mr": "माझी पिशवी धरशील का?",
+    "en": "Can you hold my bag?",
+    "hi": "मेरा थैला पकड़ोगे?",
+    "trigger": "chat",
+    "priority": 16,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "curious",
+    "subtitle_duration": 1.725,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/chat_seats.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/chat_seats.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/chat_seats.ogg"
+    },
+    "topic": "seats"
+  },
+  {
+    "id": "reply_seats",
+    "character": "student",
+    "mr": "हो काका, आरामात बसा.",
+    "en": "Of course, uncle. Have a seat.",
+    "hi": "हाँ अंकल, आराम से बैठिए।",
+    "trigger": "reply",
+    "priority": 17,
+    "cooldown": 15,
+    "probability": 1,
+    "emotion": "friendly",
+    "subtitle_duration": 1.684,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/reply_seats.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/reply_seats.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/reply_seats.ogg"
+    },
+    "topic": "seats"
+  },
+  {
+    "id": "at_kopar_khairane",
+    "character": "announcer",
+    "mr": "हे स्थानक कोपरखैरणे.",
+    "en": "This is Kopar Khairane.",
+    "hi": "यह स्टेशन कोपर खैरने है।",
+    "trigger": "station_id",
+    "priority": 84,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.902,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/at_kopar_khairane.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/at_kopar_khairane.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/at_kopar_khairane.ogg"
+    },
+    "station": "kopar_khairane"
+  },
+  {
+    "id": "at_ghansoli",
+    "character": "announcer",
+    "mr": "हे स्थानक घणसोली.",
+    "en": "This is Ghansoli.",
+    "hi": "यह स्टेशन घनसोली है।",
+    "trigger": "station_id",
+    "priority": 84,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.37,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/at_ghansoli.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/at_ghansoli.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/at_ghansoli.ogg"
+    },
+    "station": "ghansoli"
+  },
+  {
+    "id": "at_airoli",
+    "character": "announcer",
+    "mr": "हे स्थानक ऐरोली.",
+    "en": "This is Airoli.",
+    "hi": "यह स्टेशन ऐरोली है।",
+    "trigger": "station_id",
+    "priority": 84,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.313,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/at_airoli.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/at_airoli.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/at_airoli.ogg"
+    },
+    "station": "airoli"
+  },
+  {
+    "id": "at_vashi",
+    "character": "announcer",
+    "mr": "हे स्थानक वाशी.",
+    "en": "This is Vashi.",
+    "hi": "यह स्टेशन वाशी है।",
+    "trigger": "station_id",
+    "priority": 84,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.287,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/at_vashi.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/at_vashi.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/at_vashi.ogg"
+    },
+    "station": "vashi"
+  },
+  {
+    "id": "at_thane",
+    "character": "announcer",
+    "mr": "हे स्थानक ठाणे.",
+    "en": "This is Thane.",
+    "hi": "यह स्टेशन ठाणे है।",
+    "trigger": "station_id",
+    "priority": 84,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.5,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/at_thane.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/at_thane.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/at_thane.ogg"
+    },
+    "station": "thane"
+  },
+  {
+    "id": "at_ghatkopar",
+    "character": "announcer",
+    "mr": "हे स्थानक घाटकोपर.",
+    "en": "This is Ghatkopar.",
+    "hi": "यह स्टेशन घाटकोपर है।",
+    "trigger": "station_id",
+    "priority": 84,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.588,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/at_ghatkopar.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/at_ghatkopar.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/at_ghatkopar.ogg"
+    },
+    "station": "ghatkopar"
+  },
+  {
+    "id": "at_kurla",
+    "character": "announcer",
+    "mr": "हे स्थानक कुर्ला.",
+    "en": "This is Kurla.",
+    "hi": "यह स्टेशन कुर्ला है।",
+    "trigger": "station_id",
+    "priority": 84,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.285,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/at_kurla.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/at_kurla.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/at_kurla.ogg"
+    },
+    "station": "kurla"
+  },
+  {
+    "id": "at_dadar",
+    "character": "announcer",
+    "mr": "हे स्थानक दादर.",
+    "en": "This is Dadar.",
+    "hi": "यह स्टेशन दादर है।",
+    "trigger": "station_id",
+    "priority": 84,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.172,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/at_dadar.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/at_dadar.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/at_dadar.ogg"
+    },
+    "station": "dadar"
+  },
+  {
+    "id": "at_andheri",
+    "character": "announcer",
+    "mr": "हे स्थानक अंधेरी.",
+    "en": "This is Andheri.",
+    "hi": "यह स्टेशन अंधेरी है।",
+    "trigger": "station_id",
+    "priority": 84,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 1.325,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/at_andheri.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/at_andheri.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/at_andheri.ogg"
+    },
+    "station": "andheri"
+  },
+  {
+    "id": "at_csmt",
+    "character": "announcer",
+    "mr": "हे स्थानक छत्रपती शिवाजी महाराज टर्मिनस.",
+    "en": "This is CSMT.",
+    "hi": "यह स्टेशन छत्रपति शिवाजी महाराज टर्मिनस है।",
+    "trigger": "station_id",
+    "priority": 84,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "formal",
+    "subtitle_duration": 3.533,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/announcer/at_csmt.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/announcer/at_csmt.ogg",
+      "en": "res://assets/audio/voiceovers/en/announcer/at_csmt.ogg"
+    },
+    "station": "csmt"
+  },
+  {
+    "id": "staff_tip_0",
+    "character": "staff",
+    "mr": "पावसात फरशी निसरडी आहे.",
+    "en": "Mind the wet floor.",
+    "hi": "बारिश में फ़र्श फिसलन भरा है।",
+    "trigger": "staff_tip",
+    "priority": 33,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "calm",
+    "subtitle_duration": 1.988,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/staff_tip_0.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/staff_tip_0.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/staff_tip_0.ogg"
+    }
+  },
+  {
+    "id": "staff_tip_1",
+    "character": "staff",
+    "mr": "कृपया पुलाचा वापर करा.",
+    "en": "Please use the footbridge.",
+    "hi": "कृपया पुल का उपयोग करें।",
+    "trigger": "staff_tip",
+    "priority": 33,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "calm",
+    "subtitle_duration": 1.895,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/staff_tip_1.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/staff_tip_1.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/staff_tip_1.ogg"
+    }
+  },
+  {
+    "id": "staff_tip_2",
+    "character": "staff",
+    "mr": "आपलं सामान जवळ ठेवा.",
+    "en": "Keep your belongings with you.",
+    "hi": "अपना सामान पास रखें।",
+    "trigger": "staff_tip",
+    "priority": 33,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "calm",
+    "subtitle_duration": 1.801,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/staff_tip_2.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/staff_tip_2.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/staff_tip_2.ogg"
+    }
+  },
+  {
+    "id": "staff_tip_3",
+    "character": "staff",
+    "mr": "रांगेत थांबा, घाई नको.",
+    "en": "Please wait in line.",
+    "hi": "कतार में रुकें, जल्दी न करें।",
+    "trigger": "staff_tip",
+    "priority": 33,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "calm",
+    "subtitle_duration": 2.063,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/staff_tip_3.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/staff_tip_3.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/staff_tip_3.ogg"
+    }
+  },
+  {
+    "id": "staff_tip_4",
+    "character": "staff",
+    "mr": "जिन्यावर उजव्या बाजूला जागा ठेवा.",
+    "en": "Leave room on the right of the stairs.",
+    "hi": "सीढ़ियों पर दाईं तरफ़ जगह छोड़ें।",
+    "trigger": "staff_tip",
+    "priority": 33,
+    "cooldown": 8,
+    "probability": 1,
+    "emotion": "calm",
+    "subtitle_duration": 2.516,
+    "audio": {
+      "mr": "res://assets/audio/voiceovers/mr/commuters/staff_tip_4.ogg",
+      "hi": "res://assets/audio/voiceovers/hi/commuters/staff_tip_4.ogg",
+      "en": "res://assets/audio/voiceovers/en/commuters/staff_tip_4.ogg"
+    }
+  }
+]

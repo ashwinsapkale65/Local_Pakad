@@ -7,11 +7,19 @@ var train
 var sun: DirectionalLight3D
 var world: WorldEnvironment
 var street=[]
-var crowd=[]
+var crowd=preload("res://scripts/managers/crowd.gd").new()
+var traffic=preload("res://scripts/managers/traffic.gd").new()
+var runner_x=0.0
+var wave=""
+var signs=[]
+var trees=[]
+var shops=[]
+var gate_boards=[]
+var weather=preload("res://scripts/managers/weather.gd").new()
+var level=2
 var station: Node3D
 var platform: Node3D
 var low:=false
-var bus
 var elapsed:=0.0
 var last_cell:=-100
 
@@ -43,9 +51,31 @@ func _ready():
 	A.batch(self)
 	A.batch(station)
 	A.batch(platform)
-	bus=A.model(self,"vehicles/bus",Vector3(0,0,-320),PI/2)
-	A.signboard(bus,"  18    VASHI",Vector3(0,2.772,4.022),1.644,.297,"ffbd32")
+	add_child(crowd)
+	crowd.populate()
+	crowd.reset()
+	add_child(traffic)
 	advance(0,0)
+
+func redeploy(plan):
+	# Reassign the existing bays within each district. Crossings retain their signals.
+	var batches={}
+	var rng=RandomNumberGenerator.new()
+	rng.seed=plan.seed_value
+	for j in street.size():
+		var d=(j-1)*16+8
+		street[j].position.z=-d
+		if plan.classic or j in [0,1,6,16,20]: continue
+		var k=plan.segment(d)
+		if not batches.has(k): batches[k]=[]
+		batches[k].append(street[j])
+	for slots in batches.values():
+		for i in range(slots.size()-1,0,-1):
+			var k=rng.randi_range(0,i)
+			var prev=slots[i].position.z
+			slots[i].position.z=slots[k].position.z
+			slots[k].position.z=prev
+	last_cell=-999
 
 func light():
 	world=WorldEnvironment.new()
@@ -89,15 +119,10 @@ func light():
 	sun.shadow_normal_bias=1.1
 	sun.sky_mode=DirectionalLight3D.SKY_MODE_LIGHT_ONLY
 
-func pedestrian(root,p,s,style,moving=false):
-	var actor=A.walker(root,p,PI/8*s if moving else -s*PI*.44,["dev","meera","sahil"][posmod(style,3)])
-	actor.scale=Vector3.ONE*(.84+posmod(style,4)*.028)
-	actor.play("walk" if moving else "idle")
-	actor.phase=style*1.47
-	crowd.append([actor,p.z,moving])
-
 func build_block(root,i):
-	A.block(root,Vector3(0,-.11,0),Vector3(8,.22,16),"536277",false)
+	var asphalt=A.block(root,Vector3(0,-.11,0),Vector3(8,.22,16),"536277",false)
+	asphalt.material_override=weather.road
+	if i in [5,15]: return
 	for s in [-1,1]:
 		A.block(root,Vector3(s*5.894,.022,0),Vector3(3.908,.255,16),"d49b7d",false)
 		A.block(root,Vector3(s*3.758,.007,0),Vector3(.097,.009,16),"ffc744",false)
@@ -112,15 +137,14 @@ func build_block(root,i):
 		for j in range(2):
 			var sty=posmod(i*5+(2 if s<0 else 0)+j*3+(i/3),6)
 			var bay=A.model(root,"environments/bay"+str(sty),Vector3(7.447*s,.15,4-8*j),-s*PI/2)
-			A.signboard(bay,SHOPS[sty],Vector3(0,3.135,.542),6.89,.872)
+			shops.append(A.signboard(bay,SHOPS[sty],Vector3(0,3.135,.542),6.89,.872))
 		var z=5.6 if s==1 else -3.6
-		A.model(root,"environments/palm" if posmod(i+s,4)<=1 else "environments/tree",Vector3(4.671*s,.15,z),i*.84,.86+posmod(3*i+s,5)*.106)
+		trees.append(A.model(root,"environments/palm" if posmod(i+s,4)<=1 else "environments/tree",Vector3(4.671*s,.15,z),i*.84,.86+posmod(3*i+s,5)*.106))
 		if posmod(i+s,3)==1:
 			var market=A.model(root,"props/cart" if s<0 else "props/chai_stall",Vector3(s*5.141,.15,z*.25-2),-s*1.04)
 			if s>0: A.signboard(market,"कटिंग चहा",Vector3(0,.712,.468),1.537,.467)
 		else:
 			A.model(root,"vehicles/bike" if s>0 else "vehicles/scooter",Vector3(s*4.596,.15,z*.25-2),-s*.426)
-		pedestrian(root,Vector3(s*5.814,.163,-z),s,i+s,i%3!=0)
 		if (i+s)%4==2: A.model(root,"props/signal",Vector3(4.241*s,.15,6.67))
 		if (i+s)%3==0: A.model(root,"vehicles/auto",Vector3(4.919*s,.15,-z*.64),-s*.239)
 	if i%2==0: A.model(root,"environments/festival",Vector3(0,0,-2))
@@ -139,8 +163,6 @@ func build_station():
 	for s in [-1,1]:
 		A.signboard(station,"तिकीट    TICKETS",Vector3(s*8.258,2.978,-325.57),6.619,.704)
 		A.signboard(station,"CENTRAL RAILWAY",Vector3(s*7.912,5.6,-325.155),2.061,.391)
-		for i in range(5):
-			pedestrian(station,Vector3(s*(4.717+i*1.39),0,-324.11+i%2),s,i)
 		A.model(station,"environments/tree",Vector3(13.941*s,0,-323))
 		A.model(station,"vehicles/bus",Vector3(10.67*s,0,-316),-s*1.41)
 		for z in range(0,12):
@@ -165,6 +187,24 @@ func build_station():
 	for i in [360,368,376]:
 		A.model(station,"environments/shelter",Vector3(0,4,-i))
 	indicator(station,Vector3(0,8.1,-359))
+	for side in [-1,1]:
+		A.block(station,Vector3(1.182*side,.519,-326.8),Vector3(.233,1.068,.996),"197080")
+		A.block(station,Vector3(1.182*side,1.073,-326.8),Vector3(.241,.079,.84),"18ffb1")
+		for start in [340,377]:
+			for j in 17:
+				var h=height(start+j)
+				A.block(station,Vector3(.63*side,h+.49,-start-j),Vector3(.065,1.16,.071),"254a83")
+				if j<16:
+					var slope=height(start+j+1)-h
+					var bar=A.block(station,Vector3(.63*side,h+1+slope*.5,-start-j-.5),Vector3(.11,.12,1.05),"f19c28")
+					bar.rotation.x=atan(slope)
+		for d in [338,375]:
+			var p=Vector3(2.077*side,height(d)+4.041,-d)
+			A.block(station,p+Vector3(0,0,-.048),Vector3(3.777,.902,.128),"172d51")
+			var label=A.signboard(station,"",p+Vector3(0,0,.041),3.55,.799)
+			gate_boards.append([label,side])
+	A.block(station,Vector3(-2.28,.013,-318.7),Vector3(1.94,.032,1.638),"149e98",false)
+	A.signboard(station,"PASS    /    TICKETS",Vector3(0,4.215,-325.043),5.93,.681,"163453")
 	platform=A.group(self)
 	A.block(platform,Vector3(0,-.624,-453),Vector3(8.177,1.247,120),"dcbfa1")
 	for s in [-1,1]:
@@ -177,7 +217,6 @@ func build_station():
 			A.model(platform,"environments/tree" if j%2 else "environments/palm",Vector3(s*(11+j%3),-1,-d),j,1.384)
 			if j%3==0 and s<0:
 				A.model(platform,"props/bench",Vector3(-3.56,0,-d),PI/2)
-			if s<0: pedestrian(platform,Vector3(s*3.249,0,-d-2),s,j)
 		A.block(platform,Vector3(s*6,-1.555,-453),Vector3(4,.56,120),"514256")
 		for q in [-1,1]:
 			A.block(platform,Vector3(s*6+q*.884,-1.191,-453),Vector3(.107,.163,120),"8797a2")
@@ -192,31 +231,53 @@ func build_station():
 	for i in [413,421,429,437,445,453,477,485]:
 		A.model(platform,"environments/shelter",Vector3(0,0,-i))
 		if i%16==13: indicator(platform,Vector3(0,4.09,-i))
-	for i in [401,462,489]:
+	for i in [401,452,489]:
 		A.block(platform,Vector3(-3.411,1.546,-i),Vector3(.132,3.156,.151),"322945")
 		A.block(platform,Vector3(-3.411,2.571,-i),Vector3(3.221,1.281,.159),"ffbe21")
 		A.signboard(platform,"कोपरखैरणे\nKOPAR KHAIRANE",Vector3(-3.411,2.571,.099-i),2.926,.622,"151631")
 	train=Train.instantiate()
 	platform.add_child(train)
+	train.changed.connect(func(_state): crowd.last=-999)
+	show_platform(2)
+
+func show_platform(pf):
+	for sign_text in signs:
+		sign_text.text="%s    %s    •    PF  %d"%[train.schedule.display,train.schedule.destination,pf]
+	for board in gate_boards:
+		var n=2 if board[1]>0 else 1
+		board[0].text=("PF %d   THANE"%n if pf==n else "PF %d"%n)
+		board[0].modulate=Color("2dffbe" if pf==n else "d8dde8")
 
 func indicator(parent,p):
 	A.block(parent,p,Vector3(5.401,.863,.16),"152030")
-	A.signboard(parent,"09:15    THANE    •    PF  2",p+Vector3(0,0,.099),5.06,.696,"ffae25")
+	signs.append(A.signboard(parent,"09:15    THANE    •    PF  2",p+Vector3(0,0,.099),5.06,.696,"ffae25"))
 	for s in [-1,1]:
 		A.block(parent,p+Vector3(s*2,.689,0),Vector3(.053,.64,.053),"343240")
 		A.block(parent,p+Vector3(s*3.265,0,0),Vector3(.855,.883,.161),"1650b5")
-		A.signboard(parent,"2",p+Vector3(s*3.265,0,.099),.76,1.12)
+		A.signboard(parent,"2" if s>0 else "1",p+Vector3(s*3.265,0,.099),.76,1.12)
 
 func quality(basic):
-	low=basic
+	level=(0 if basic else 2) if typeof(basic)==TYPE_BOOL else int(basic)
+	crowd.quality=level
+	crowd.last=-999
+	low=level==0
+	basic=low
 	last_cell=-100
 	sun.shadow_enabled=not basic
-	get_viewport().msaa_3d=Viewport.MSAA_DISABLED if basic else Viewport.MSAA_2X
+	sun.directional_shadow_max_distance=43 if level==2 else 24
+	get_viewport().msaa_3d=Viewport.MSAA_DISABLED if level<2 else Viewport.MSAA_2X
 
 func advance(d,dt):
 	elapsed+=dt
-	bus.position.x=clampf((d-277.0)*.86,-23,23)
-	bus.visible=d>249 and d<312
+	if level>0:
+		for tree in trees:
+			if not tree.is_visible_in_tree(): continue
+			tree.rotation.z=(.019+.021*weather.intensity)*sin(elapsed*1.82+tree.position.z*.415)
+		for sign_node in shops:
+			if not sign_node.is_visible_in_tree(): continue
+			var glow=.5+.5*sin(2*elapsed+sign_node.global_position.z*.38)
+			sign_node.modulate=Color("ffdf77").lerp(Color("fffde6"),glow)
+	traffic.update(d,dt)
 	var cell=floori(d/4)
 	if cell!=last_cell:
 		last_cell=cell
@@ -225,11 +286,8 @@ func advance(d,dt):
 			block.visible=gap> -20 and gap<(58 if low else 89)
 		station.visible=d>231 and d<419
 		platform.visible=d>308
-		for item in crowd:
-			item[0].visible=absf(item[0].global_position.z+d)<(21 if low else 37)
-	for item in crowd:
-		var actor=item[0]
-		if not actor.visible: continue
-		if item[2]: actor.position.z=item[1]+sin(elapsed*.71+item[1])*1.24
-		actor.pose(dt)
+	if d>=train.schedule.approach_m: train.called=true
 	train.advance(dt)
+	wave="exiting_train" if train.phase=="passengers_exiting" else ("boarding_train" if train.phase=="boarding" and train.timer<train.schedule.passenger_seconds else "")
+	if wave=="boarding_train" and train.timer<=dt or wave=="" and train.phase=="boarding" and train.timer-dt<train.schedule.passenger_seconds: crowd.last=-999
+	crowd.update(d,dt,runner_x,wave)

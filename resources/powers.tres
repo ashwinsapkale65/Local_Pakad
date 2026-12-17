@@ -1,0 +1,6 @@
+[gd_resource type="Resource" script_class="" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/gameplay/powers.gd" id="1"]
+[resource]
+script = ExtResource("1")
+duration = {"chai":1.5, "pav":4.0, "focus":4.6, "time":1.4, "ride":1.187, "smart":8.0, "umbrella":16.0}
+cooldown = {"chai":2.0, "pav":6.0, "focus":6.5, "time":2.0, "ride":8.0, "smart":9.0, "umbrella":17.0}

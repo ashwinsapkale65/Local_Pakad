@@ -1,0 +1,2018 @@
+{
+ "home_mother_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "672ea8faa227c0bc8413d2ae72c91be85873c1a9ab6762c99fa8ef18f4237c33",
+  "sha256": "422ed469a32ed21d309865e153853be983981bcda0ff05170fe7f446e1fe72b1",
+  "seconds": 2.865,
+  "path": "res://assets/audio/voiceovers/en/mother/home_mother_01.ogg",
+  "bytes": 21297
+ },
+ "home_mother_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c26e48ec016b6d11e13d9badcbd75264261a5a1c4cee8c6478760dcfa7df8e75",
+  "sha256": "493542defb796e80fafd2c7f26dbc52cc50cfea476f21a4af36b40828fd34500",
+  "seconds": 1.817,
+  "path": "res://assets/audio/voiceovers/en/mother/home_mother_02.ogg",
+  "bytes": 14873
+ },
+ "home_mother_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "1821b720b1b0cec3c1252df9603464172fe57f65431011ac347478345d401715",
+  "sha256": "8b0d0bb8aa6eb1c7e4d29707050219f901906014143030344143f6fbd4e647b1",
+  "seconds": 2.145,
+  "path": "res://assets/audio/voiceovers/en/mother/home_mother_03.ogg",
+  "bytes": 16451
+ },
+ "home_mother_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "45df524495ac6e53639a36530b98fce622db7535ca7e8e9b5b095271757a5c7b",
+  "sha256": "1ff03f6bf854a5a6601f9a18ccfcccd883857b38d6b3d221544a9664d2a04f0d",
+  "seconds": 1.994,
+  "path": "res://assets/audio/voiceovers/en/mother/home_mother_04.ogg",
+  "bytes": 15834
+ },
+ "home_mother_05": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a570ab6c0071fe587157d0a2c056d19effc9bef9f204dd8d8c13943e0a69af29",
+  "sha256": "34fb5ccf848cb1d0f55c2b9c1e64c261672f81cb55b5cb94c7f960ba2b230f1f",
+  "seconds": 1.615,
+  "path": "res://assets/audio/voiceovers/en/mother/home_mother_05.ogg",
+  "bytes": 13853
+ },
+ "leave_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "96313dcac206f3b25028465ebbf42147ce2619611b3dd4e421ae6c5f246ce823",
+  "sha256": "7d1ce2d4f98653c7113c9090182b4e6dd9ae1fd3d16048ec607e7749693e5a34",
+  "seconds": 1.378,
+  "path": "res://assets/audio/voiceovers/en/player/leave_man_01.ogg",
+  "bytes": 13550
+ },
+ "leave_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "99f0efef8d5b41219456dfa663a20ac862ae1f5f0f9e18841ce72a782bda4a9f",
+  "sha256": "f9628ac0f2465c21fcc51887ea3486b92a686c0be9a146ab2b45df9e1804efd2",
+  "seconds": 1.319,
+  "path": "res://assets/audio/voiceovers/en/player/leave_woman_01.ogg",
+  "bytes": 12494
+ },
+ "leave_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "80310f768448dbca83cd640d76f2c5aef0839c288fa6c2c4c72ba6f422b0fcee",
+  "sha256": "5e44be5cb7e94f641dcd834516d5bf8f0f18817c70621478cb715ad369db350d",
+  "seconds": 1.321,
+  "path": "res://assets/audio/voiceovers/en/player/leave_man_02.ogg",
+  "bytes": 13504
+ },
+ "leave_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "39cdb6346c3c14702502dbe3df061f5bae681390bb6f388f02c47e2818148717",
+  "sha256": "aa55fd12876f5265798cd41e96ec7dfaccfb0f70f2d6a1b04a36bc2f2b71db91",
+  "seconds": 1.208,
+  "path": "res://assets/audio/voiceovers/en/player/leave_woman_02.ogg",
+  "bytes": 11707
+ },
+ "leave_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "74024133e02ac3a860176da2695bf86971280c9d36511f6befb31e0e2a72d6ae",
+  "sha256": "ac95c43c8b37d1f0772d50801afcfffaab43051600f8299965b48b8e068c3215",
+  "seconds": 1.554,
+  "path": "res://assets/audio/voiceovers/en/player/leave_man_03.ogg",
+  "bytes": 13105
+ },
+ "leave_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "97a9dcfe3f41dc1c7f8fb5cb6eaef118dbcdb2f545d604158406c9c8395843c5",
+  "sha256": "9f4186e1fb0cd7c99de00e718c4a4f6e76a798ae25af9a94d7a14c2250eb7098",
+  "seconds": 1.33,
+  "path": "res://assets/audio/voiceovers/en/player/leave_woman_03.ogg",
+  "bytes": 12086
+ },
+ "leave_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "5b9ed80cc6f4c9eb552210d702b7541289f98111172f5b2e468b9f8993cf1974",
+  "sha256": "620a6ae8e6542addc197928dba003d37141ab68a513121af3b7663277d90313a",
+  "seconds": 1.091,
+  "path": "res://assets/audio/voiceovers/en/player/leave_man_04.ogg",
+  "bytes": 11133
+ },
+ "leave_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "ef5d17901d682cc54f9532ec96a8cce92523b4ba8cbaf61002ad045efa68e771",
+  "sha256": "ea9b11e302d9818a4731740a8e7cbe8529aff69198dc3d20336d77d4f4adaf31",
+  "seconds": 1.124,
+  "path": "res://assets/audio/voiceovers/en/player/leave_woman_04.ogg",
+  "bytes": 10898
+ },
+ "leave_man_05": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "5c04e12532cf5611c47423d6eaf56b6db047c789308d26c6c6f885886d0379a0",
+  "sha256": "53785f1e9e8860f1377ae26014f9952a42d7cf1c65f4ddb9e3690a6ab6cd19db",
+  "seconds": 1.156,
+  "path": "res://assets/audio/voiceovers/en/player/leave_man_05.ogg",
+  "bytes": 11614
+ },
+ "leave_woman_05": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a055742a71e06ddeef2c8bb78f4d910103630a98da8828964c4e1e82b560f888",
+  "sha256": "013545d98c0180c7944ca8f240cb8755f592dc2fa22c78c03d1265eb555abc39",
+  "seconds": 0.924,
+  "path": "res://assets/audio/voiceovers/en/player/leave_woman_05.ogg",
+  "bytes": 9927
+ },
+ "start_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a783c02d9c5db5ef708c2f976ce921d622cc3db906a507da387a0ff9e5d6994d",
+  "sha256": "c662788810ae19b6ac3e75e7b706f186eec4ecec36602ef4dd7532d0ae6c0340",
+  "seconds": 1.411,
+  "path": "res://assets/audio/voiceovers/en/player/start_man_01.ogg",
+  "bytes": 13422
+ },
+ "start_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f51a7d97e778b65e1a4249fe3f20f182bc187b615add54c8f759e680aab7acba",
+  "sha256": "f3946d3819ed5e3e3e51fecf5426dafa2e401a148407cfdcbd0d86d4c509a7a1",
+  "seconds": 1.37,
+  "path": "res://assets/audio/voiceovers/en/player/start_woman_01.ogg",
+  "bytes": 12718
+ },
+ "start_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c58cc9ef4d56a93bcc522682a708791f53746b5b6f20f0328b6b816d9a6f18a8",
+  "sha256": "6886064dc80620bb85726b25df77fc148ce12cefdd69b25c91b2c62fa7240552",
+  "seconds": 1.375,
+  "path": "res://assets/audio/voiceovers/en/player/start_man_02.ogg",
+  "bytes": 13244
+ },
+ "start_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "8ccfd6d80292f9622440789823083ef0a39cf19ea1573f4c5eb7beeffe1e9dd6",
+  "sha256": "a4fae19cdaaf188915e351490137e4f0f0f53892109db4bd5d8924e2c9c4e6ec",
+  "seconds": 1.409,
+  "path": "res://assets/audio/voiceovers/en/player/start_woman_02.ogg",
+  "bytes": 13038
+ },
+ "start_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "5b030c26542aee867e6cece2e318f9b0d166eba83b0aa1904fd4e5c026552ec0",
+  "sha256": "48af8f0fc25564ae64ffaed68430e16d99a058f7a846dc9b231798687999188f",
+  "seconds": 0.836,
+  "path": "res://assets/audio/voiceovers/en/player/start_man_03.ogg",
+  "bytes": 9919
+ },
+ "start_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "d3cfe95ec41977c5f35da5dd992b4d89e601ae980a8c55828939d26c691c66de",
+  "sha256": "dfcfb0d240d6d90a84438d877ee0227e7fdc68643d6dbaa2acffe309ea803916",
+  "seconds": 0.857,
+  "path": "res://assets/audio/voiceovers/en/player/start_woman_03.ogg",
+  "bytes": 9230
+ },
+ "start_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "44994228a72823955d0ea587734254a1f40ae87d7431df15403a75bba88dd4b5",
+  "sha256": "488d69b5bfd4cdc1e027dc8ea8652e4f1a912264b0e761cbf9070d1a4c8b7788",
+  "seconds": 1.689,
+  "path": "res://assets/audio/voiceovers/en/player/start_man_04.ogg",
+  "bytes": 15216
+ },
+ "start_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "05f32ec3c473da954c4b610c2f881d70b8f346f091d7ed3908fffc91405f698f",
+  "sha256": "7cb02a17467f5270a527d3a1c6ac26da457cd6ccdf5d4c10f563eadd7ac27d84",
+  "seconds": 1.562,
+  "path": "res://assets/audio/voiceovers/en/player/start_woman_04.ogg",
+  "bytes": 13660
+ },
+ "late_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "397f325b9a75b1cd78c10437507c67f1bf2cd767b2604f4e6b161cf83a660e13",
+  "sha256": "059f897a02b3615210052b7aeac43da0611c2912c7af8c861ec3088723b480d0",
+  "seconds": 1.36,
+  "path": "res://assets/audio/voiceovers/en/player/late_man_01.ogg",
+  "bytes": 12928
+ },
+ "late_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "cf0f34a69268548b8320a71c181452eb4e2d763cefa0a39dedb68760d4099fdf",
+  "sha256": "ee59c572dff0376f1a89bc436d8c745c75854a8692203785be482996e975ddc2",
+  "seconds": 1.266,
+  "path": "res://assets/audio/voiceovers/en/player/late_woman_01.ogg",
+  "bytes": 11922
+ },
+ "late_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "3f932beca77728febb39393ec867d8a185568d918b0bf0e13a547b88db6aae31",
+  "sha256": "36e834a52d0d3c655a8413ae2c4dd58c07d231f8d0cde013d4049d726be65c4d",
+  "seconds": 1.474,
+  "path": "res://assets/audio/voiceovers/en/player/late_man_02.ogg",
+  "bytes": 14022
+ },
+ "late_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "ce3c0ba7fab72d82910a4e5ce0b14748192b804baced95f1e650f4137a3542cb",
+  "sha256": "96549415f291f93ffb2bde16dbcd9a7c8d66692af75d5b46f9e45a4847d8c091",
+  "seconds": 1.742,
+  "path": "res://assets/audio/voiceovers/en/player/late_woman_02.ogg",
+  "bytes": 15268
+ },
+ "late_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "8148f8372eb3b53551a5b59916d95437f6c68270b4dd5dd3a0053d1f33ac12fd",
+  "sha256": "d069e59016c8d8776d3d9e763ac9251d2dcd31a8d2b23ffbb239da4cfdc0b61e",
+  "seconds": 1.247,
+  "path": "res://assets/audio/voiceovers/en/player/late_man_03.ogg",
+  "bytes": 12283
+ },
+ "late_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "106a2b940790d25d4b6e85c9159ad2bc0af652bd69cc15325b5e2b2ccb0b4b1d",
+  "sha256": "53ccc133812eb730bd27e28a30eec28579012c4c47a18d09bd76a1ab87c79792",
+  "seconds": 1.268,
+  "path": "res://assets/audio/voiceovers/en/player/late_woman_03.ogg",
+  "bytes": 12377
+ },
+ "late_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c7dc6b2800e7945ad203b419df8674a9aa2922d0b1a51ad9db6023c0ecbd59b8",
+  "sha256": "28d05517a03f8990ca187eb5a3a5cde7d479c4a830529e4a9f50b637f7c00de2",
+  "seconds": 1.422,
+  "path": "res://assets/audio/voiceovers/en/player/late_man_04.ogg",
+  "bytes": 12916
+ },
+ "late_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "560214e705f7ff7cfdd459d2b73d9987a1bd026d4acfd1c75aca98c5439cf85e",
+  "sha256": "68739d85bcc51ebeec1c08868672ea9492ca9fb9ae991474a711f570993a6074",
+  "seconds": 1.432,
+  "path": "res://assets/audio/voiceovers/en/player/late_woman_04.ogg",
+  "bytes": 12628
+ },
+ "sprint_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a90adeeebf432712c1c2b5584c1e108b8842cf19c023cbc21d49b64dd7b0759b",
+  "sha256": "9958fd95eb7b1637554b7596ad062a1e068e38203f71b67b8927a63c25433f29",
+  "seconds": 1.418,
+  "path": "res://assets/audio/voiceovers/en/player/sprint_man_01.ogg",
+  "bytes": 14310
+ },
+ "sprint_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "40113e9f6f9dd80abf8399f3139bff228ac3b8811d11165244b314f9d2f5795b",
+  "sha256": "35c77a19be419518a52a8b0c0c3fbaf4698d3f4495aea788fba3cacdead910e2",
+  "seconds": 1.262,
+  "path": "res://assets/audio/voiceovers/en/player/sprint_woman_01.ogg",
+  "bytes": 12051
+ },
+ "sprint_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c792f44e7aead99d84e33c30e444368b56c3e6509e00f90a9ca3365810ec73dc",
+  "sha256": "b1210b268b20b43791bc40443e6f24b2062b0c89473a331fe1fac314bf2bb927",
+  "seconds": 1.033,
+  "path": "res://assets/audio/voiceovers/en/player/sprint_man_02.ogg",
+  "bytes": 11573
+ },
+ "sprint_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9cd4d8234eb4818dea6b6fa0c7ef1d574545c1428bb46d7cda91ba6907117998",
+  "sha256": "96d42e19b61bd2b576c0ba5b7aaca0bcfb4e1e25001fef85a56322a5af23e7f3",
+  "seconds": 1.048,
+  "path": "res://assets/audio/voiceovers/en/player/sprint_woman_02.ogg",
+  "bytes": 10973
+ },
+ "sprint_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "aff04a6ec007f7221f2bca07860b1979928abf1cb397c8627f8274403843e0ed",
+  "sha256": "f921bcbce96f350da1488e7fc6ba3c533aeb245d446dffe12bd22fe3b524eb99",
+  "seconds": 0.775,
+  "path": "res://assets/audio/voiceovers/en/player/sprint_man_03.ogg",
+  "bytes": 8749
+ },
+ "sprint_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "3bfdbc3e9e96b82a6ee1c77b78ada293c9b5ee3ffac072a25a2e8e5614bfba52",
+  "sha256": "fbb3b80a89083fb838b064cee944536f5cdbdfd0e55d97b167033d0eb51d4d35",
+  "seconds": 0.798,
+  "path": "res://assets/audio/voiceovers/en/player/sprint_woman_03.ogg",
+  "bytes": 8749
+ },
+ "sprint_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f5c31f4d83465d44db36b2f561dedb2134f422eea0567f975d153ae12052a414",
+  "sha256": "d7b7377a881e422e90786d6ccf62b35e92fba2d730d289e65a3296816e40a496",
+  "seconds": 1.392,
+  "path": "res://assets/audio/voiceovers/en/player/sprint_man_04.ogg",
+  "bytes": 14580
+ },
+ "sprint_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "89d654d5774a4afcc04b9c07beb105b52dd104593c54029d93d4e3ec092edfef",
+  "sha256": "7b051ecbcf65ea7246c48bb7de11a0dfcf7eafe6874f55418fdac6db8f66649d",
+  "seconds": 1.34,
+  "path": "res://assets/audio/voiceovers/en/player/sprint_woman_04.ogg",
+  "bytes": 12269
+ },
+ "tired_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f21f75e8612ece96515607138434e892c4bebc83c9bbb224b5c299b87811438e",
+  "sha256": "41f7c73ded5045930a20473f8fef1d31139122791c25443f08d97d588ea23946",
+  "seconds": 1.23,
+  "path": "res://assets/audio/voiceovers/en/player/tired_man_01.ogg",
+  "bytes": 12903
+ },
+ "tired_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "731f20c8cdff8a46421c589ec3a03759c57c3129e648a37eacee80699368e5c3",
+  "sha256": "4511eea3e1b811e20b0703f0de31ea92cb44ac4fc6aaf64cb070b7a30fcf3464",
+  "seconds": 1.424,
+  "path": "res://assets/audio/voiceovers/en/player/tired_woman_01.ogg",
+  "bytes": 12557
+ },
+ "tired_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "d0adf6c3925300935cc56196e32e5301a7adf9843629ec1170f499af706cffa9",
+  "sha256": "e333b029689044a287248339dd0c005c698f6c8a2ec311117d23b6de9cab4f3a",
+  "seconds": 1.524,
+  "path": "res://assets/audio/voiceovers/en/player/tired_man_02.ogg",
+  "bytes": 14879
+ },
+ "tired_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "97e1afa189fa4cb8baf771615afbc37c5396be7ab842b2c6d5e1f2bcb754a8c6",
+  "sha256": "2099ef1992d283515d6b9d39c981930b4b1bbddff67ddf9aabd08dc894bc59e3",
+  "seconds": 1.499,
+  "path": "res://assets/audio/voiceovers/en/player/tired_woman_02.ogg",
+  "bytes": 13801
+ },
+ "tired_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9d77a38257f4fb5bf0d936989e259c1c9d28e65386456fdadcea9df83e4f69e7",
+  "sha256": "902bed67af48973f3958c2a57149b529ed01392c9ee568513797830614ab254d",
+  "seconds": 1.567,
+  "path": "res://assets/audio/voiceovers/en/player/tired_man_03.ogg",
+  "bytes": 13332
+ },
+ "tired_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "ad858cc7ee789a1c3764bf623e219b9d92c9c1dcf076a72d64deabec1a3f4cd7",
+  "sha256": "87743e8c93992a0db885c2c5c434fd68634e3173a84395c26b13f8cc165e1e17",
+  "seconds": 1.417,
+  "path": "res://assets/audio/voiceovers/en/player/tired_woman_03.ogg",
+  "bytes": 12310
+ },
+ "tired_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "fcd5cd2618a96b4d0629cb059012210acf0c1b796929f5195605cac496408268",
+  "sha256": "42b8128bb367d13e59348970bb19bc8385be2c089ec39c078dc2f8cc4669ec4a",
+  "seconds": 1.334,
+  "path": "res://assets/audio/voiceovers/en/player/tired_man_04.ogg",
+  "bytes": 12503
+ },
+ "tired_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "216e0e0835d12228f976fb2229dd13838c3e2084247008182ed07878a9a282aa",
+  "sha256": "2c5ce03ee062069fdac7af70cd7188092eaa8174cf28563384c2acb808231de0",
+  "seconds": 1.24,
+  "path": "res://assets/audio/voiceovers/en/player/tired_woman_04.ogg",
+  "bytes": 12055
+ },
+ "coin_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "033cbd9ba2f9e178b450c2627589441ea2509c6a38fce296283d6e889e7a66a1",
+  "sha256": "01ad4ab22f4f4b01b3fe2c79922b3c6578f2a8bcb2aa6275efcbcbc3b04d1db8",
+  "seconds": 1.148,
+  "path": "res://assets/audio/voiceovers/en/player/coin_man_01.ogg",
+  "bytes": 12159
+ },
+ "coin_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "46044dd25be23e45c4834c91eb510b3b3e138f5304fc4eaa9fe2f5656d0aa477",
+  "sha256": "7dc33f6fbc5c8208506192884a465bb01d48bb091d61ceeb623c959e5326ea78",
+  "seconds": 1.147,
+  "path": "res://assets/audio/voiceovers/en/player/coin_woman_01.ogg",
+  "bytes": 11672
+ },
+ "coin_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b32e4b1a4a32ff4ed7643f47ca7ce0e8fcbcffa7a876737504e58026ed5bbc7d",
+  "sha256": "650bae654aa3a62e3eb6b547b67192f7eac74747de435112443972951e222275",
+  "seconds": 1.23,
+  "path": "res://assets/audio/voiceovers/en/player/coin_man_02.ogg",
+  "bytes": 11858
+ },
+ "coin_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "accd925e0ac40681a942c185fc1bec38f3026ab0d8f97ed20f90fcd8a20f6f9a",
+  "sha256": "ce80296ce3e5dbe1145bd99b349ec7d5e35b136399c9a9bd4f93e507af78f8e8",
+  "seconds": 1.165,
+  "path": "res://assets/audio/voiceovers/en/player/coin_woman_02.ogg",
+  "bytes": 11110
+ },
+ "coin_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "85e48807c107a9940796044a105c24632f970626b06c17a1774a80a134b92c4e",
+  "sha256": "91575f350c1cfe63f6af9d2e6dd2536b29b58f42036382ba7554f092e25629a2",
+  "seconds": 1.062,
+  "path": "res://assets/audio/voiceovers/en/player/coin_man_03.ogg",
+  "bytes": 11057
+ },
+ "coin_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "3518f1a9ed9b12e8396c2a0ca65f21ed754418d11bb78566f85fc916e6cead21",
+  "sha256": "819210bf9d24f511d88b1e3e93731748668b1ceb52006b1b8e3c6f5c2e1ea2ba",
+  "seconds": 1.055,
+  "path": "res://assets/audio/voiceovers/en/player/coin_woman_03.ogg",
+  "bytes": 10891
+ },
+ "coin_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "09b9e28b2947eb8507ae1384ecf6b7b63d57dc1dfaa57f2fef8a864b88bd28f8",
+  "sha256": "044005c01b27f3d65831155fe6ec7da6411714459abf625428679a5bc17042a7",
+  "seconds": 1.113,
+  "path": "res://assets/audio/voiceovers/en/player/coin_man_04.ogg",
+  "bytes": 12286
+ },
+ "coin_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "5d1834b1d018b7756547cfe0d49afe1dfa067007008ddcc6062b1e2fd45ebd22",
+  "sha256": "592313c74cbc4c4effda3b8cc23669ae80424ed06b052333fc8f0d7ccfb031ad",
+  "seconds": 1.202,
+  "path": "res://assets/audio/voiceovers/en/player/coin_woman_04.ogg",
+  "bytes": 11481
+ },
+ "power_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "360d4a2b8e7a390032f552ff9e0a22e3b51f12fe44c7979a7de18159182f25b3",
+  "sha256": "c0151e4bf476e4b70597a7d352e559dcebead324cf30afb8547d7851436f27b2",
+  "seconds": 1.088,
+  "path": "res://assets/audio/voiceovers/en/player/power_man_01.ogg",
+  "bytes": 10752
+ },
+ "power_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e81ffd16b4c4e9e24d24f686b5459aaf954cce0475dcb941b968dea62f48f8bb",
+  "sha256": "de8221965479f62d6df6dc125e41e6c0f5383eac7af1b6fd63831e74e5b309df",
+  "seconds": 1.098,
+  "path": "res://assets/audio/voiceovers/en/player/power_woman_01.ogg",
+  "bytes": 10246
+ },
+ "power_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "33a7c0c471987f2d4179f5f363293d4e090307e774609a5c2057f211e2da1887",
+  "sha256": "ff8d81294e23351520ac8155e70e912645087294a97467beb0dd408b2e31279d",
+  "seconds": 0.914,
+  "path": "res://assets/audio/voiceovers/en/player/power_man_02.ogg",
+  "bytes": 9966
+ },
+ "power_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "2e3bc2715d81ec585ceb1fcf7a145cb501f6b432fcd17a38ce9b6020a90b41d7",
+  "sha256": "ee8c5d8286d9f1856d617b928e60c86370e3e4eccaf001e058ace670026f2ee6",
+  "seconds": 0.913,
+  "path": "res://assets/audio/voiceovers/en/player/power_woman_02.ogg",
+  "bytes": 9599
+ },
+ "power_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6bd6dd11ebd06238f55b2d5da8ec6e5b1daf853d0d0dc8a64466c10374c2c49c",
+  "sha256": "aeb7d7e1f647bf4b44c12d053f3db3c89167cd937519515e1dcedf5f095e7dd3",
+  "seconds": 0.939,
+  "path": "res://assets/audio/voiceovers/en/player/power_man_03.ogg",
+  "bytes": 10171
+ },
+ "power_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4e99abb51d32fef236c1d6af4ac9b0fa5dd10539e6eda9affa1dd21845a6667f",
+  "sha256": "ee79fd5d29564a8b2a485e13d4eb6dac53ec288790db6c691b5e527999bdd9ae",
+  "seconds": 1.032,
+  "path": "res://assets/audio/voiceovers/en/player/power_woman_03.ogg",
+  "bytes": 10311
+ },
+ "power_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6b598e494951d0b554fc2b08f085afbd2135e2fbb7fe201ba288c339d7c3a25b",
+  "sha256": "6d114a70e7c9045f0318257794cce1f255924e4613569d4e61e7149dd7c78296",
+  "seconds": 0.769,
+  "path": "res://assets/audio/voiceovers/en/player/power_man_04.ogg",
+  "bytes": 9427
+ },
+ "power_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e8de84d0e9e1af436bc4494d01463e652f6878f3378df34fa71de26198373d31",
+  "sha256": "5a475ad10c1fe667140de4b330d8183f297d0c52050be4ebb92fe1fdcc37b432",
+  "seconds": 0.859,
+  "path": "res://assets/audio/voiceovers/en/player/power_woman_04.ogg",
+  "bytes": 9591
+ },
+ "hit_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "df55a9497f84edda24b3ecaeddc52d0576d41203cab913ddee981c8c4a56d9e1",
+  "sha256": "6abe84e4e4634ab5f761c9904d193e5ee83b93dc81bf1401e01735295e0069a5",
+  "seconds": 1.596,
+  "path": "res://assets/audio/voiceovers/en/player/hit_man_01.ogg",
+  "bytes": 14152
+ },
+ "hit_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "7d73df4c726f09ce2365f0393b0683ac0d9824cb5459e27eb85c212720a99ac7",
+  "sha256": "251894bad549e040d1887a2966f6a03ab4509979cff35299a32b6edb416069be",
+  "seconds": 1.533,
+  "path": "res://assets/audio/voiceovers/en/player/hit_woman_01.ogg",
+  "bytes": 13354
+ },
+ "hit_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "61ccc555a88c3646db656687d880c9b3147c7d5b4d46a275f22d529460545446",
+  "sha256": "8f79a8194cfeb5c093f6949a30cb5413dd6946fd4dcd29ebfac943df5e840898",
+  "seconds": 1.242,
+  "path": "res://assets/audio/voiceovers/en/player/hit_man_02.ogg",
+  "bytes": 12504
+ },
+ "hit_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "7a4e849ec343a5721f521b2bd62ce0e1b2df54bc6b1d7210a65e0488e1b88fc5",
+  "sha256": "98727aa5d906e771363df4a8d1236ea56d430e8053ff32b09902df91669b7054",
+  "seconds": 1.196,
+  "path": "res://assets/audio/voiceovers/en/player/hit_woman_02.ogg",
+  "bytes": 12032
+ },
+ "hit_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "cc7c29fa0c09af1dd3dc76ea31141854920123d6b97a4d793060ced159e65b54",
+  "sha256": "b140a2b2270a68b7cf51dae3575aad0951bdcec6b84b39b02e0070802476eebb",
+  "seconds": 0.989,
+  "path": "res://assets/audio/voiceovers/en/player/hit_man_03.ogg",
+  "bytes": 9688
+ },
+ "hit_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "13d5d8db87e59d4abdccd523d81dbf8cc6b6f3a3b322494f154bc92802916809",
+  "sha256": "a824ba28634edf161f346f4ab53f4035ab934fe25b9bd14a3a17087c0a16a3c4",
+  "seconds": 0.946,
+  "path": "res://assets/audio/voiceovers/en/player/hit_woman_03.ogg",
+  "bytes": 9585
+ },
+ "hit_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "544b10d61614f7551d025323881fe2a8f52b06de36674fa7dc4caf6e4434a8fd",
+  "sha256": "70d0d7ca4f7c3613474d1ec1ba241d248a248af97ed6780e758c752e14615703",
+  "seconds": 1.416,
+  "path": "res://assets/audio/voiceovers/en/player/hit_man_04.ogg",
+  "bytes": 12860
+ },
+ "hit_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "d9ff5e7c3bf5ce32ecedb7fd2b607e65f8281791e2467839916a569710120c79",
+  "sha256": "7d2349a19e2dc12f54ccb870b178b3282357776e7cf458673f533d5337929ddb",
+  "seconds": 1.138,
+  "path": "res://assets/audio/voiceovers/en/player/hit_woman_04.ogg",
+  "bytes": 11134
+ },
+ "station_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "60af977267d0e904a1cabef7c49e937128033e2778dbd451e203e767d1528753",
+  "sha256": "633d5ccb74b68290ad13924b24aed3a97ecfc44870878f90a72536036cfd2e58",
+  "seconds": 2.175,
+  "path": "res://assets/audio/voiceovers/en/player/station_man_01.ogg",
+  "bytes": 18396
+ },
+ "station_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6c89bd6a92c23b3e56684b77d96b5ce6312b2dd5f76627054298d4c7bc813960",
+  "sha256": "152245590d6765bacadcad3794c08b33aac9bbf4fb2e9f91def115604b1d54f5",
+  "seconds": 2.034,
+  "path": "res://assets/audio/voiceovers/en/player/station_woman_01.ogg",
+  "bytes": 17426
+ },
+ "station_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "5519907c37038878d6cd211e57bf1e12d208b075155408450818d65e353ccb45",
+  "sha256": "ac39763b5b9402f3826fdc80afbfca12fbc60f850d4c2055f65a0b26cbd79ebf",
+  "seconds": 1.416,
+  "path": "res://assets/audio/voiceovers/en/player/station_man_02.ogg",
+  "bytes": 14341
+ },
+ "station_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "444954ca85bac2fd89a93184d42d51d2c2177abb7ae2a48c25189b41e41f6864",
+  "sha256": "bb29a72d9f4d15093f2a067c13d7fe6407bd47f92366beadb49d08b526371e72",
+  "seconds": 1.296,
+  "path": "res://assets/audio/voiceovers/en/player/station_woman_02.ogg",
+  "bytes": 12276
+ },
+ "station_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "abd890c8bdcfc11858e829927c9a7a1b484f942e42a18b956cb25a6cbd43f5b3",
+  "sha256": "8e0d58b4276ab9196c3652e1de7784557cb5e1c8b0ec07e4ddb3f5dcb223ebc7",
+  "seconds": 1.181,
+  "path": "res://assets/audio/voiceovers/en/player/station_man_03.ogg",
+  "bytes": 12258
+ },
+ "station_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a7c10740716551f7f815e27ae0f06267ca524dee486129db022b1fb75975391b",
+  "sha256": "f3fbd71f51a78b11adf4299645600511d91e28a3ebda650f25a37d508c69f398",
+  "seconds": 1.156,
+  "path": "res://assets/audio/voiceovers/en/player/station_woman_03.ogg",
+  "bytes": 10955
+ },
+ "station_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a478a8b49e84e48c6b3293e409a104ab43efc1375de0427c90ecbda40fb62f1f",
+  "sha256": "9b16cbb88635b85ce48677e1032270fb9f07d37defe00ce51ec3883b5d9a788b",
+  "seconds": 1.705,
+  "path": "res://assets/audio/voiceovers/en/player/station_man_04.ogg",
+  "bytes": 16638
+ },
+ "station_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9e6dc79ff39cb084a8d5c9c2b6fd9438c85ac68f07bdca4a9a506f77e2edc529",
+  "sha256": "dcf9c4f268f4e81360c334f68bbd07248aa9c86ec3c46fecbf7dfba90dcd2691",
+  "seconds": 1.543,
+  "path": "res://assets/audio/voiceovers/en/player/station_woman_04.ogg",
+  "bytes": 14284
+ },
+ "right_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "1fcf40ae76ef2b1cd1bc8795f9126832337a00d908587cea3487301b99691374",
+  "sha256": "0cb38bffe66568539a1c05a4389e94d8bf79467bbec93b678eb11e983e8d3771",
+  "seconds": 1.208,
+  "path": "res://assets/audio/voiceovers/en/player/right_man_01.ogg",
+  "bytes": 11332
+ },
+ "right_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "80db0d919005cf639cfcaf87c4eb6e2d294745a7d1835542b028a9c7d19120db",
+  "sha256": "b17b4d73f94f648bcdb127d8969244b61b19cd427d96d75281e8021484f03694",
+  "seconds": 1.205,
+  "path": "res://assets/audio/voiceovers/en/player/right_woman_01.ogg",
+  "bytes": 11740
+ },
+ "right_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "51048aaf9751969e242eb919d6daea4fb8ea73a99829e97fbd22343e67b8bd04",
+  "sha256": "19f876f3475fcf9eeeada3794013b7c24e93fcee884a9c485e92a7a73fd94b67",
+  "seconds": 1.024,
+  "path": "res://assets/audio/voiceovers/en/player/right_man_02.ogg",
+  "bytes": 10452
+ },
+ "right_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c63957e35bcf7b623777bed2bcc4b662430e567d03e74193c732200a13049cb4",
+  "sha256": "e54b93befb4dcbba5457e7e9cfdad68aeece1998d2c24197f01aa58161100b39",
+  "seconds": 1.048,
+  "path": "res://assets/audio/voiceovers/en/player/right_woman_02.ogg",
+  "bytes": 9872
+ },
+ "right_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "7d3f96cfe23aceb0af1679db84f023530540a789da93054acea33b938b83b152",
+  "sha256": "be0aec4c943b6e3e12c92df81732aaaddb7223ab75f25ba9f22d13825174054b",
+  "seconds": 0.837,
+  "path": "res://assets/audio/voiceovers/en/player/right_man_03.ogg",
+  "bytes": 9391
+ },
+ "right_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "2ddecbf4cef1116ac76e83a2e15ced822c5796bef2579eab06358c3c12c54b03",
+  "sha256": "5ac590357b46d08d41378b5d8e4d8af7f9e8025d3150b395f2c192dd1cacd5e4",
+  "seconds": 1.028,
+  "path": "res://assets/audio/voiceovers/en/player/right_woman_03.ogg",
+  "bytes": 10150
+ },
+ "right_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a424e8c7463635e86a1974bfbca69a24def34c143600488a1f25ac205ae0e7b7",
+  "sha256": "e07a0f8b4cfd37cb633220b1a26f7d1006e1b139ab2229252d568cbaa0d797fd",
+  "seconds": 0.969,
+  "path": "res://assets/audio/voiceovers/en/player/right_man_04.ogg",
+  "bytes": 10898
+ },
+ "right_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6de70090255ba8dc724b0035f4148b0e48b3727caa3fe0990e290924955447a8",
+  "sha256": "fc94b8e1d37c9ec368e73deac7a96758786f4e3d5bb527ae423bd82116e7631c",
+  "seconds": 0.989,
+  "path": "res://assets/audio/voiceovers/en/player/right_woman_04.ogg",
+  "bytes": 10201
+ },
+ "wrong_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f07b8b88efb89d12e67abf7af9804722a7012902f055048f4fa6f46f0e483a1f",
+  "sha256": "fc2584064c94dd6693595567b871ef74d1aea87423ac3655fbdd1e362bfe22df",
+  "seconds": 1.207,
+  "path": "res://assets/audio/voiceovers/en/player/wrong_man_01.ogg",
+  "bytes": 12617
+ },
+ "wrong_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "885cfd5b80f8e8ffe381c1c4910975274bdc71ea9f3b311a5cd1ed11295d6ece",
+  "sha256": "bf63a2c5ac37b9f3d55c74343e860a4438445037ae9be5fa25c5ecd6e7578b07",
+  "seconds": 1.154,
+  "path": "res://assets/audio/voiceovers/en/player/wrong_woman_01.ogg",
+  "bytes": 11657
+ },
+ "wrong_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6d008293df53c0d226fab42148b75ec09d6c9cceae3b78e032d34fa3bbcd1bf7",
+  "sha256": "52eb24f8494c1f7611c084f4796b14df2ea9fffaabac3feaaadc367e77c30264",
+  "seconds": 1.238,
+  "path": "res://assets/audio/voiceovers/en/player/wrong_man_02.ogg",
+  "bytes": 12903
+ },
+ "wrong_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "520196899d849da9539a886f99f6149d1b8eebb876f226a136ac2a98f9b653ab",
+  "sha256": "df77b63b492fed44a37140169cda13a47b3adfed7b080373cb94a5b9cf3b6a28",
+  "seconds": 1.235,
+  "path": "res://assets/audio/voiceovers/en/player/wrong_woman_02.ogg",
+  "bytes": 11828
+ },
+ "wrong_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "846058ac2bcb6e4be0fbaf65d084a4413a6e8d601b37559060e8343335b92ad0",
+  "sha256": "d69234584d68efc9df34c86a5c6b96a3a6df54d1fa4b6e286582bc338be055a1",
+  "seconds": 1.521,
+  "path": "res://assets/audio/voiceovers/en/player/wrong_man_03.ogg",
+  "bytes": 15284
+ },
+ "wrong_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "66717cc95d9069b3a7a25aa062645232e9a249e6b892460de62f52dc1ede54dd",
+  "sha256": "7fea86775dc2bf44a30502207811cd82805dc372756cab0586669e76dd919854",
+  "seconds": 1.389,
+  "path": "res://assets/audio/voiceovers/en/player/wrong_woman_03.ogg",
+  "bytes": 13244
+ },
+ "wrong_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "07932e2932baf049a62a68ffb57b70ced89bd10ddc4d6c8ec0e340325ed44c7d",
+  "sha256": "b4a7344b56794d2993bb1cac7f12eeb53bca8c4a76f62667e0a84b759f60dcd6",
+  "seconds": 1.08,
+  "path": "res://assets/audio/voiceovers/en/player/wrong_man_04.ogg",
+  "bytes": 10938
+ },
+ "wrong_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "8d612a3e8fd98534eed996ffb44c5d00029399a8b1199e02e0e1bb16d1926a84",
+  "sha256": "64d6036099c38b0974dc5ca10526524cc63b7be0084fcaf21e0bf1633feb4d30",
+  "seconds": 1.061,
+  "path": "res://assets/audio/voiceovers/en/player/wrong_woman_04.ogg",
+  "bytes": 10196
+ },
+ "heard_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c30e1395d86976a52913275c34ac485b95c2b0a038feba0eed57709dc0209a22",
+  "sha256": "6337b2975d587d5b2c68e8f430e01174dfbb35c70e7fe2b85a29bb5ed374c73f",
+  "seconds": 1.3,
+  "path": "res://assets/audio/voiceovers/en/player/heard_man_01.ogg",
+  "bytes": 12515
+ },
+ "heard_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6ecc476fc842baf34d63b46cb9c942cb1ffb9f33e538dbe9eb9e98eab877b40f",
+  "sha256": "dc600fb4882c7dccf8af272b593487b2ecbe1502ca3b4968e248fcafa8f0ad7d",
+  "seconds": 1.201,
+  "path": "res://assets/audio/voiceovers/en/player/heard_woman_01.ogg",
+  "bytes": 11917
+ },
+ "heard_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "3cae5172f14530ace1b3b56d4f26854ac2165fb2d22ffadca16243f8933553e3",
+  "sha256": "9167fcd1b7ca53e6be43a56d9bc4a1de2d80ca976203321f4d89c5068b09a9bf",
+  "seconds": 1.317,
+  "path": "res://assets/audio/voiceovers/en/player/heard_man_02.ogg",
+  "bytes": 13627
+ },
+ "heard_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "ae92b7ad998ecc64837514abd0d17440c58ca1868ce0856b664edfcc28982842",
+  "sha256": "ff17830ef5a048fe3bb2a9d080670c32d0e68b45b6f31f69b33dcce0e1ec74f7",
+  "seconds": 1.409,
+  "path": "res://assets/audio/voiceovers/en/player/heard_woman_02.ogg",
+  "bytes": 13071
+ },
+ "heard_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b901c63609f68f905a65f051ba89a162e1be707b5bbe0f3633469d5e49f0356b",
+  "sha256": "c8abb178200def3a9590e350bda51c09e3edf37abfc52c01569da2ef74ba3229",
+  "seconds": 1.392,
+  "path": "res://assets/audio/voiceovers/en/player/heard_man_03.ogg",
+  "bytes": 14434
+ },
+ "heard_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "fe15752ef061b75a6e6eac0e9163c4a907624aab8408469a2ea5be9aeb4626f0",
+  "sha256": "40d5d9587693f47322fe2d543ef29c5ed1ce82259ba94aa25fa1ea7e4a998e8c",
+  "seconds": 1.253,
+  "path": "res://assets/audio/voiceovers/en/player/heard_woman_03.ogg",
+  "bytes": 12124
+ },
+ "heard_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9af8874c9b8724cb67ca9f4377797b05cdf0cc5a2bcb934cc1931fd6b2021955",
+  "sha256": "ac551c5b62b681aee6f730df6846ae820dc110bdfd0c16f200d61185e006252f",
+  "seconds": 1.286,
+  "path": "res://assets/audio/voiceovers/en/player/heard_man_04.ogg",
+  "bytes": 13724
+ },
+ "heard_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "787cf2a3e4a221814122e14e76b7631563ea0541a7b082cc37d129c7b0127faf",
+  "sha256": "2dd9ffe0c185955272ed292126d5c0edab0ec1e64ca329530e127f66158a5d68",
+  "seconds": 1.26,
+  "path": "res://assets/audio/voiceovers/en/player/heard_woman_04.ogg",
+  "bytes": 12127
+ },
+ "crowd_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "273078a8be0b1faff0ccdfd9bc2442b4e6b962f1535f737e7a46d5eab0a760a4",
+  "sha256": "64640f3496727f8626113cbb44e9eba913934533138c2758a0bfd83c23d9d6f5",
+  "seconds": 1.393,
+  "path": "res://assets/audio/voiceovers/en/player/crowd_man_01.ogg",
+  "bytes": 12662
+ },
+ "crowd_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "3783fab89fbd957f2915d38d62de46581b52e0745569cd555e5e2382f6c87ed0",
+  "sha256": "6ff03a3fb50733b7ea1ccef296390ba3c8cc5d61e33f36f9b02cb2a4b2370e22",
+  "seconds": 1.353,
+  "path": "res://assets/audio/voiceovers/en/player/crowd_woman_01.ogg",
+  "bytes": 12453
+ },
+ "crowd_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "d4fa488c03fe01e1e64d9d08fdb1a0051f2ad4ff915a73b00491aabe86b6a036",
+  "sha256": "c11bc03e64808517735373db978dea22e0912e5d1d0edcce0f875fa1937bed03",
+  "seconds": 0.925,
+  "path": "res://assets/audio/voiceovers/en/player/crowd_man_02.ogg",
+  "bytes": 10528
+ },
+ "crowd_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "cb4945c52b0626d65837f49e567ee0f8863819edfa591d4b4ac8af0e3666bdea",
+  "sha256": "078c33285123d92aa39573bee267275e2c47fe487f40dcebf7f7563aac7322d3",
+  "seconds": 1.052,
+  "path": "res://assets/audio/voiceovers/en/player/crowd_woman_02.ogg",
+  "bytes": 10541
+ },
+ "crowd_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "814c6c4d7a8583f00f3fa06f03355200bf8451758c4f77ea9ef50bee5883f8fd",
+  "sha256": "78eec2d4a5815294b088f82b25f9a915170ab8dc5c4bc98f49659256104d15b5",
+  "seconds": 1.393,
+  "path": "res://assets/audio/voiceovers/en/player/crowd_man_03.ogg",
+  "bytes": 13349
+ },
+ "crowd_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a1a92ebe04661a255581e0c936e91dd8e824402b54e8a50f336a9bee3ca49a55",
+  "sha256": "33d8cdc2013e3b066085d07b61951c92a823adad2779aeaacff7d80d3bce7e36",
+  "seconds": 1.398,
+  "path": "res://assets/audio/voiceovers/en/player/crowd_woman_03.ogg",
+  "bytes": 12879
+ },
+ "crowd_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "52bdfa6673b055f0de1438534dc920c9e2c3c44d2aeef4d90541392950fdc06c",
+  "sha256": "a13043e4d7a2a823459f8906cc427ab4dd5fdc413fde2dcfef4d559720e26acf",
+  "seconds": 1.184,
+  "path": "res://assets/audio/voiceovers/en/player/crowd_man_04.ogg",
+  "bytes": 11858
+ },
+ "crowd_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b2bdccd93e1951ef3db75da1cd1d111630b39bde24c8fb19f9fb259e5bae4fd1",
+  "sha256": "aa2c29e4c63ed64c8a0ed79bf892ac1d6218c5b65a00557455bf5a148056f284",
+  "seconds": 1.037,
+  "path": "res://assets/audio/voiceovers/en/player/crowd_woman_04.ogg",
+  "bytes": 10680
+ },
+ "rain_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "aa733ba41443f7c50509d263569d464bca16ae2c9d9fe1f2717084582b7660c9",
+  "sha256": "6c3e190ba30a5cf3240f87695ac5655c936c0723726ce3e24604c5b0b47e257c",
+  "seconds": 1.174,
+  "path": "res://assets/audio/voiceovers/en/player/rain_man_01.ogg",
+  "bytes": 12501
+ },
+ "rain_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a8bbd14213b96265b9e7562b7c8c8284897a097b02715bf6555ac086eddd5802",
+  "sha256": "6147c016cad6f9a85d58d5939aa06558a705d6066068eded51fc8b1768545a78",
+  "seconds": 1.153,
+  "path": "res://assets/audio/voiceovers/en/player/rain_woman_01.ogg",
+  "bytes": 11492
+ },
+ "rain_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a9efb232699b27e133c2386f3095b11900544e732df951fab885f048f567e664",
+  "sha256": "9aa276b1322e07ac5032643b9bc12046b12479a4c9c6955f57b66e1d4c522ecf",
+  "seconds": 1.188,
+  "path": "res://assets/audio/voiceovers/en/player/rain_man_02.ogg",
+  "bytes": 11668
+ },
+ "rain_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "66f3f297643535f83ea9c7a44f4cae770e3f63e125dda3f9751afaaafb213742",
+  "sha256": "1ddef8a6750d5a7bbb058143c07e1bf426ab792d619460b50c74b2b557b39c3d",
+  "seconds": 1.23,
+  "path": "res://assets/audio/voiceovers/en/player/rain_woman_02.ogg",
+  "bytes": 11574
+ },
+ "rain_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "479a2d4b63748db936d66cdb336e966bc93050d3a2ed72aeba7c9e6bcd8ac133",
+  "sha256": "aefbdccad40bdbb13d5e26189cabba1e6b96fc51aa03e6a6baf751e83768260c",
+  "seconds": 1.845,
+  "path": "res://assets/audio/voiceovers/en/player/rain_man_03.ogg",
+  "bytes": 15516
+ },
+ "rain_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "296e593d78dff3ccf44d8ef3b4b693c1a1039070c9688462b23d58c62570544b",
+  "sha256": "cb1f3614f48c25175c424a776e8da8d6b6ec23f49125d8ff00c3dcc468f1e301",
+  "seconds": 1.579,
+  "path": "res://assets/audio/voiceovers/en/player/rain_woman_03.ogg",
+  "bytes": 13196
+ },
+ "rain_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4899b5f00d86480e3c180ea2d91c37b421965e118d5d078cf9d1c9727609ca80",
+  "sha256": "61c4c870408fce0f2c6264e701026ef3c39ebafd28fda14c285cf5a1b26a7c18",
+  "seconds": 1.889,
+  "path": "res://assets/audio/voiceovers/en/player/rain_man_04.ogg",
+  "bytes": 16159
+ },
+ "rain_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "8625ece1f3303abd2f1e83dacf30035edbfbae5c006fe5d70683be660c723cca",
+  "sha256": "b888b3667adb219ee848f8425b3642a058e1357ff9906d16f0bb39faec657a8e",
+  "seconds": 1.791,
+  "path": "res://assets/audio/voiceovers/en/player/rain_woman_04.ogg",
+  "bytes": 15436
+ },
+ "board_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "90f915bc56f73291e84faf0d2f4c6f6f425b2e1cb6d5b5651026fba70c71bc9f",
+  "sha256": "51ba7278631311ae394075a8a2a97ab747d2ee26089ff1156ab7cbcb38631c3a",
+  "seconds": 0.881,
+  "path": "res://assets/audio/voiceovers/en/player/board_man_01.ogg",
+  "bytes": 9691
+ },
+ "board_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "cb58eb62bd3b5c5b916c216fd6a37ea7344a9f6437f3b00455190cbb4436527d",
+  "sha256": "93b4ad0980efff61b019b4827539cd2e9ff93afc2fb58fe5c64e65f92140e638",
+  "seconds": 0.924,
+  "path": "res://assets/audio/voiceovers/en/player/board_woman_01.ogg",
+  "bytes": 9685
+ },
+ "board_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "57853081072239b72880668b37d0423b5def7d22e269bbee168aabc2680f4b96",
+  "sha256": "bf4f7ef483b70854355a5c9a76a5f610015b4b46c78cc673a4bd073ba573c36b",
+  "seconds": 1.122,
+  "path": "res://assets/audio/voiceovers/en/player/board_man_02.ogg",
+  "bytes": 11806
+ },
+ "board_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f79655e6f3d555101252cf294c9883437b6c956e47dce124ecad93274d5683d3",
+  "sha256": "dcbb1bb26cfff65045caf9a082acb8bacbe2abad39a6b81eab5adc292f11abce",
+  "seconds": 1.138,
+  "path": "res://assets/audio/voiceovers/en/player/board_woman_02.ogg",
+  "bytes": 10872
+ },
+ "board_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a4799e64cbe45bb9807b98353ad27253d3492a37c6e73c3b483f56c670b6d7bb",
+  "sha256": "a2cea647b126c5ec50b7909f0aae6d829c37fd5026a4d22262f849c1c0c40488",
+  "seconds": 1.099,
+  "path": "res://assets/audio/voiceovers/en/player/board_man_03.ogg",
+  "bytes": 11159
+ },
+ "board_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "7b088e24b83877717ed94749554ed802b0638f7128314f7405f1398643b54f34",
+  "sha256": "5278d12b8915344622ab1028900be2a5f69fe7b3e654c5a6e5fd0e28ab0f06d1",
+  "seconds": 1.143,
+  "path": "res://assets/audio/voiceovers/en/player/board_woman_03.ogg",
+  "bytes": 10878
+ },
+ "board_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "8b96719f46ae003a56e01f65b38abed9c41a2cf02b6ea1dfc52f4eaa5727706b",
+  "sha256": "2a578f83b2bdb7eaca71e87b7a017d27401fcd95b9408430e5c5fe2275093cec",
+  "seconds": 1.438,
+  "path": "res://assets/audio/voiceovers/en/player/board_man_04.ogg",
+  "bytes": 14910
+ },
+ "board_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6ef0b9791fde23070170039bc46a473db4f1b3489400ce686f35f82c16a43832",
+  "sha256": "5c374d46a294bf8688642b86480925776079236ad024a446d5fc413264d02a9b",
+  "seconds": 1.457,
+  "path": "res://assets/audio/voiceovers/en/player/board_woman_04.ogg",
+  "bytes": 13228
+ },
+ "miss_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "936d363b5470294e0bc5de978a7a0db37e0147c6fd0c1c9cf427bf03ac357c01",
+  "sha256": "7e0895c395ff7700b8a6297f1d90b7e725991d60ace533865786615560b073dd",
+  "seconds": 2.243,
+  "path": "res://assets/audio/voiceovers/en/player/miss_man_01.ogg",
+  "bytes": 18501
+ },
+ "miss_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b81ba4dee0ed1f9062030141b3fb766466a94109c06d3691b25835661e651b5d",
+  "sha256": "ea4989af1f3daebfd78832f462b7380164bf47427dc148403afbf391a7997ab0",
+  "seconds": 1.817,
+  "path": "res://assets/audio/voiceovers/en/player/miss_woman_01.ogg",
+  "bytes": 15136
+ },
+ "miss_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a1462690821e5f33c69a186d7d6de6ef4457120df56e52a84767bb8919de1c0e",
+  "sha256": "32c86c63eb7d427d98a59aa4bc938809741bd1c2244a3d7acb2a9ac5344b6e5d",
+  "seconds": 1.566,
+  "path": "res://assets/audio/voiceovers/en/player/miss_man_02.ogg",
+  "bytes": 14999
+ },
+ "miss_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "7ded6cedf25fc19ab86a037b2011940108cd0ac9b82979f28f7e12fc6c645612",
+  "sha256": "38767a06293d2c20b670b03e6223ffdd2698d804eb79d4505da1ce92e20660fc",
+  "seconds": 1.401,
+  "path": "res://assets/audio/voiceovers/en/player/miss_woman_02.ogg",
+  "bytes": 12972
+ },
+ "miss_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e0fa5d71ad6b32f40b4434a061e5505baa71d08e34efcfdd3ef10dc245a7430c",
+  "sha256": "6c062b76cd24e9130e5e730b4c89bcbffd04dd374af192db4bd00413ddbf8ffc",
+  "seconds": 1.315,
+  "path": "res://assets/audio/voiceovers/en/player/miss_man_03.ogg",
+  "bytes": 13230
+ },
+ "miss_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c75c0f1d4015ef00108824eaf48d70da28e1b00e9ed19bf8002bfab4ade89dbc",
+  "sha256": "ed3f9575d5c3edd7f0cdea9cc9fc62860502e5f93df7fb151844d566dc1bd7c1",
+  "seconds": 1.292,
+  "path": "res://assets/audio/voiceovers/en/player/miss_woman_03.ogg",
+  "bytes": 11835
+ },
+ "miss_man_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "56c70d24cb537d93ad0070b2ddbcb30cb07fef24f87236f44693cdfb2ce3bd66",
+  "sha256": "96d4a61be4eca236192e8ee3fc97ee67fb4c9b3138b365624f710c27bc5bbfdf",
+  "seconds": 1.193,
+  "path": "res://assets/audio/voiceovers/en/player/miss_man_04.ogg",
+  "bytes": 12147
+ },
+ "miss_woman_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9beec0dbd44056d345ae3932e8116715ad1b34d50bc9e422d721af7eddb4ccb4",
+  "sha256": "16c3a52218302d083bf1b6f466345ba782ac9c5ff91e968d00c1b1da78ad7bf2",
+  "seconds": 1.21,
+  "path": "res://assets/audio/voiceovers/en/player/miss_woman_04.ogg",
+  "bytes": 11402
+ },
+ "finish_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b0c9bc3a19e16087e650859592fffcad195881b354692583c1daa38700fa4c62",
+  "sha256": "f7f0abf355bf13739cf374ba6e824d40eea1bba455943bb4631bb318bb9f12a6",
+  "seconds": 0.869,
+  "path": "res://assets/audio/voiceovers/en/player/finish_man_01.ogg",
+  "bytes": 10040
+ },
+ "finish_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "64c69978676f0fd7ac53e4b5fd94ca28e7d5951e8c1b6e520cdeb36539406c5b",
+  "sha256": "f5c616741afdbb482944c46caf611eb20b0d1997e1bbfb21b9854c72cef15c37",
+  "seconds": 0.895,
+  "path": "res://assets/audio/voiceovers/en/player/finish_woman_01.ogg",
+  "bytes": 9223
+ },
+ "finish_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f1e2a3a7c43e4095d2f28b58af0c4cab2d0080b4d68d1c4403b75d0e6c4ae00b",
+  "sha256": "a483f8a62a6c949e0eaf58aa6a2df72b74e920602c29fd86a36ee130f8ebebdf",
+  "seconds": 0.856,
+  "path": "res://assets/audio/voiceovers/en/player/finish_man_02.ogg",
+  "bytes": 10003
+ },
+ "finish_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "207a36cb81a048aa4a2455e6f3b9bb14ad5e8268a309eb66a884f5c58c80c44f",
+  "sha256": "f28c359343baba9b0e114d1ff20f51490f707b29ac4d59199a24222b4d74cc58",
+  "seconds": 0.902,
+  "path": "res://assets/audio/voiceovers/en/player/finish_woman_02.ogg",
+  "bytes": 9480
+ },
+ "finish_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "cb89fb4d880ed6408158867f41fbd11248dafd201777f07ded545c5e59e5c9ca",
+  "sha256": "6e97f5cc462600dbc937af45000942389b6d89a2210ea61fa8c1812ea2623a01",
+  "seconds": 1.231,
+  "path": "res://assets/audio/voiceovers/en/player/finish_man_03.ogg",
+  "bytes": 13121
+ },
+ "finish_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "cd47fb83689f7a315a9b5d8c6208a5865810fc40b72407ce8e36267881453cf7",
+  "sha256": "e655c7e246e1de90ced9ca49d44c64eabe9928ad8b274ed95bed7fb2eda1116e",
+  "seconds": 1.272,
+  "path": "res://assets/audio/voiceovers/en/player/finish_woman_03.ogg",
+  "bytes": 12043
+ },
+ "record_man_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "bf569c94e86e179fc42b801a8fbfac53431cce998770e68a317abcd8f6f53a9e",
+  "sha256": "f63536bf881f3fb9d4f5cd925618a90615b1950ae27ede83b63f848782a09a12",
+  "seconds": 1.204,
+  "path": "res://assets/audio/voiceovers/en/player/record_man_01.ogg",
+  "bytes": 11490
+ },
+ "record_woman_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "cafd07d97981461ecf09661336ae4bc65b0e50838b7f131ad3a948c9bcd2c1a1",
+  "sha256": "40d8ce56e44e87016d54658ad51010b9485597f7060fe91e6612cbf7b605d4fd",
+  "seconds": 1.091,
+  "path": "res://assets/audio/voiceovers/en/player/record_woman_01.ogg",
+  "bytes": 10936
+ },
+ "record_man_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6f49a9a666713c1bc16320e4a3433f9ddbbc170bb9cff8f087faab2016159206",
+  "sha256": "42f8287a0643542b841814fbd2e14c77681bd4e4cbac200f1c3d94527730dfed",
+  "seconds": 1.306,
+  "path": "res://assets/audio/voiceovers/en/player/record_man_02.ogg",
+  "bytes": 12373
+ },
+ "record_woman_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "414f8276ebf3d26cd17a24e5094b60bc0a08bed0d6fd8d079f6b06cefeed23c0",
+  "sha256": "b5c512ff6ec3237185382bb26e017070a22a684d7cd3675093327298e2d55886",
+  "seconds": 1.42,
+  "path": "res://assets/audio/voiceovers/en/player/record_woman_02.ogg",
+  "bytes": 12851
+ },
+ "record_man_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9b28e42d11373bc7f121bb63b249a739245b8c35dd5e498a0ce25b16d354b3b7",
+  "sha256": "84e78ef10069500e5dbd2addcd0e360170015f9d7c890b0e9ed39d2d2f71ffd4",
+  "seconds": 1.009,
+  "path": "res://assets/audio/voiceovers/en/player/record_man_03.ogg",
+  "bytes": 11428
+ },
+ "record_woman_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "3c79662e5063d607648d07b8780e2efd21a855afdd7c9b0a46792e1988dd6678",
+  "sha256": "86d911b45a81266a912ec02389ee6e79db56a00474a6a87f4effd0fcbb9b6473",
+  "seconds": 0.994,
+  "path": "res://assets/audio/voiceovers/en/player/record_woman_03.ogg",
+  "bytes": 10200
+ },
+ "boss_boss_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4dd0a3def48641af6fa42b79bccdf15e26b74de8f6376380c10d29c6c1cc6513",
+  "sha256": "c4e279c9047f445bcd0aa5b521d09f565fd75dc6b18619fe593efb0cd295204b",
+  "seconds": 1.604,
+  "path": "res://assets/audio/voiceovers/en/boss/boss_boss_01.ogg",
+  "bytes": 13159
+ },
+ "boss_boss_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "d937efe186b24da3a8ae79a57a033a106ebae0765c9628c2e19fb43e65588326",
+  "sha256": "b61b42b62261243f1cab9aa8974a6869f41d208e83a92857a46e65b47bd1d71b",
+  "seconds": 1.634,
+  "path": "res://assets/audio/voiceovers/en/boss/boss_boss_02.ogg",
+  "bytes": 13294
+ },
+ "boss_boss_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "65947cd59cd5d8023090b17549b0a1b66261322c005292c7991ca32346ec0a05",
+  "sha256": "42c50cc4c78212bbdd9a75d735767e7342e50c21dff0b9b5f46b1b84a60246e7",
+  "seconds": 1.524,
+  "path": "res://assets/audio/voiceovers/en/boss/boss_boss_03.ogg",
+  "bytes": 12609
+ },
+ "boss_boss_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a1cefd5b353e7e3d89aa6361532a5ffc830aa3ee89fe1791b79ccac2751eb0a6",
+  "sha256": "d08bc632ad0739d4447dca3a5c99a0af4d4f3e7892b3735e3e45cb031a565b39",
+  "seconds": 2.099,
+  "path": "res://assets/audio/voiceovers/en/boss/boss_boss_04.ogg",
+  "bytes": 16898
+ },
+ "boss_boss_05": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "7db53a5cc71b19390016ef5b316612653d58141d853f0aef2c5c7c9ea9721ed1",
+  "sha256": "b465c967937bbf51b623209577d532b9a6a05c9c6094804be877eba5d5aa133e",
+  "seconds": 1.835,
+  "path": "res://assets/audio/voiceovers/en/boss/boss_boss_05.ogg",
+  "bytes": 14267
+ },
+ "boss_boss_06": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "ba5fcb8f988a5cee37989cae318512d19bcaf98b58f231f0f4558bc84e85d519",
+  "sha256": "6945b26392702d391245013510bd5a9bd57dc23cec9eded4a7acb94b027af871",
+  "seconds": 1.504,
+  "path": "res://assets/audio/voiceovers/en/boss/boss_boss_06.ogg",
+  "bytes": 12596
+ },
+ "auto_driver_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f9e134da273cdd0725cbc6a7693e3b7f62eb71b7c4c1755f46c69e2cf0856de8",
+  "sha256": "2976872506c40c2a4a6face995369cd7ce8d9cee470418ae0338a772758b75f7",
+  "seconds": 2.204,
+  "path": "res://assets/audio/voiceovers/en/auto_driver/auto_driver_01.ogg",
+  "bytes": 17858
+ },
+ "auto_driver_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4060936aed7af63875fe340adcec3c79fd2747b103e3b19aa8a15b2cc8816fee",
+  "sha256": "99e8496923668dbd494a13a11ee47e0ddc89a341512d37da500bef6c28856928",
+  "seconds": 1.063,
+  "path": "res://assets/audio/voiceovers/en/auto_driver/auto_driver_02.ogg",
+  "bytes": 10397
+ },
+ "auto_driver_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4230c5697aa5a26d72a3761c1e696ac9aae9bbe4d9c147cf9823fb1b5cd530ea",
+  "sha256": "cbd77ecb89cebc1ebe9d780917c947bb5a83757f0958e21edc31ea96b4061588",
+  "seconds": 2.151,
+  "path": "res://assets/audio/voiceovers/en/auto_driver/auto_driver_03.ogg",
+  "bytes": 19436
+ },
+ "vendor_vendor_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "3a477f7b356de9a64d52a1f867b30f88bca860c35a05b79497cc2a1d56756817",
+  "sha256": "a35f9de28ff711243936615ad6c3624dc218c375948ea069dd09bffdd66ac9e8",
+  "seconds": 0.943,
+  "path": "res://assets/audio/voiceovers/en/vendors/vendor_vendor_01.ogg",
+  "bytes": 9970
+ },
+ "vendor_vendor_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "cc8e2f3e1bae4248142d29bc0154c747e0ccc4e742579b82c3bcadd4a8c28a0a",
+  "sha256": "5d416d976ff56560d0f99f6593d59ad653a5780c59c3a4d21f7aed3bb76c2405",
+  "seconds": 0.96,
+  "path": "res://assets/audio/voiceovers/en/vendors/vendor_vendor_02.ogg",
+  "bytes": 9877
+ },
+ "vendor_vendor_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "683a59239e8e072bbd1477ea6bbfe7c1ce2acd55ff233cc9811301cef0b69d38",
+  "sha256": "4556896ac5429ece258920a84529f027d7c64d4c8d0bfa8c0b87520960a9b3bd",
+  "seconds": 0.952,
+  "path": "res://assets/audio/voiceovers/en/vendors/vendor_vendor_03.ogg",
+  "bytes": 10411
+ },
+ "vendor_vendor_04": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a827ac962ca82a6e87b6d55d99acc9ddac311edb63aca5609e5631889b7ceb57",
+  "sha256": "e964b3d372eccdebc7bdfe5bdc788fbbd1d6b50730f101bf4b4df6a07bfb01db",
+  "seconds": 1.46,
+  "path": "res://assets/audio/voiceovers/en/vendors/vendor_vendor_04.ogg",
+  "bytes": 14797
+ },
+ "ticket_staff_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "aa5c826685b47fc113d77ab43219eb645db553eea075c9d121e4b639ffeed567",
+  "sha256": "2b8423c0aad67dca2c7cb5b02d0938c1a3de6f61c0de7734639e0eee8ac99a0e",
+  "seconds": 0.896,
+  "path": "res://assets/audio/voiceovers/en/commuters/ticket_staff_01.ogg",
+  "bytes": 9618
+ },
+ "ticket_staff_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9724edc00b81902082daf2b910a4b6ad6796dd2d8fcdb2c8508cea9835f79fc7",
+  "sha256": "5851cea30fcd211f9766a4e093863a6d3ba3730a2039da1e5cde62688d36e880",
+  "seconds": 1.084,
+  "path": "res://assets/audio/voiceovers/en/commuters/ticket_staff_02.ogg",
+  "bytes": 10702
+ },
+ "guide_narrator_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4ce74535e50a52bd9e1daa9a7fa938cc9a3ce18112a9c09a027cfe760aeb75e8",
+  "sha256": "a685a7d149b5b53770a6011cf3bd4126d9ca5999f48551212be4c84349d64ac7",
+  "seconds": 1.488,
+  "path": "res://assets/audio/voiceovers/en/narrator/guide_narrator_01.ogg",
+  "bytes": 13124
+ },
+ "guide_narrator_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9c9dde08ed0573c05773532e4a9af6b101c27e6e46d26c1e82315d2c59da0b9a",
+  "sha256": "dd5a1908b4f6edab68d1f546b6bbcb5109057436b7c99c7d0f0abae671eee858",
+  "seconds": 1.453,
+  "path": "res://assets/audio/voiceovers/en/narrator/guide_narrator_02.ogg",
+  "bytes": 13971
+ },
+ "guide_narrator_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "3731807ee59271a9b43d667c46fb9267f0ea621323c7a3a4a885ba95b5e7049b",
+  "sha256": "a1a35c31e143259a78fcf10a3684480d5cee1a63a3c8e727e5f347f669d9fbaf",
+  "seconds": 1.456,
+  "path": "res://assets/audio/voiceovers/en/narrator/guide_narrator_03.ogg",
+  "bytes": 14092
+ },
+ "approach_announcer_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f25954ad35ac8137fe2a91190ac04ad44e7c72b8c1605ea6be0fdd170c716ec4",
+  "sha256": "9f153081a87da59bb380f63905900ccb0818c73210af487415b1800011c36c33",
+  "seconds": 1.515,
+  "path": "res://assets/audio/voiceovers/en/announcer/approach_announcer_01.ogg",
+  "bytes": 13670
+ },
+ "arrival_announcer_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "79f52726f090d159202ecd73f5a5e19f3a73aa6b720f4b94b58efc0a67395bd0",
+  "sha256": "536dd26ab49018054b292b625d6733cb2cd1c228cd658eafe61c7928782e2012",
+  "seconds": 1.33,
+  "path": "res://assets/audio/voiceovers/en/announcer/arrival_announcer_01.ogg",
+  "bytes": 12359
+ },
+ "destination_announcer_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "60aa1d76025673decc97d8fd492a74cead7f742ea13c5c8ba5b8b0d256de71b3",
+  "sha256": "ecafaedc595bce3b73433330868b4e1ecde94b3a99be938ee8bc6fee2cca49fd",
+  "seconds": 1.463,
+  "path": "res://assets/audio/voiceovers/en/announcer/destination_announcer_01.ogg",
+  "bytes": 13567
+ },
+ "platform1_announcer_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "02ca2e2c39178fd9af9e6ef94b4cc439e78cf148533d2b35f604e8dd622f24cf",
+  "sha256": "bf5b54241082bc9606f6f3172ea6dfb70d904d7f982744479a742d77e8edc412",
+  "seconds": 1.437,
+  "path": "res://assets/audio/voiceovers/en/announcer/platform1_announcer_01.ogg",
+  "bytes": 12521
+ },
+ "platform2_announcer_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6007dedc208a66e90ff9e0d9cb3b88401080c516c8f8e801692469d20500b39b",
+  "sha256": "81e40a583f867ad567f6b6fcf92a6c560ea05954ffb9b61ac181fdf0e2a4aee4",
+  "seconds": 1.439,
+  "path": "res://assets/audio/voiceovers/en/announcer/platform2_announcer_01.ogg",
+  "bytes": 12728
+ },
+ "change1_announcer_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b4a2b688c058194bf1fdc7e1dbed8d583c95b0fb4162bf91d1a3eeb269627d10",
+  "sha256": "1b0620814dcdd7c50f52a9c179e98e47e36eedbb11e6de8c8951c9e1ae3d4d80",
+  "seconds": 2.54,
+  "path": "res://assets/audio/voiceovers/en/announcer/change1_announcer_01.ogg",
+  "bytes": 19052
+ },
+ "change2_announcer_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f986ed80e7c314de4f403117be3fa9e3ae224fdc2642ac7512babc95aaf647ff",
+  "sha256": "5de9f39bd5d4f5d596c713d2c4c64f834313615c95d7e09a5067fc0a469ba07d",
+  "seconds": 2.564,
+  "path": "res://assets/audio/voiceovers/en/announcer/change2_announcer_01.ogg",
+  "bytes": 20486
+ },
+ "delay_announcer_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "26217fe23116b7f8feb8cfd1b2334398a5042aadc6d371d486b62c565d0bb0c5",
+  "sha256": "06d807c5148559b996be19b614e4a352aff804a85716cca2078eec59a7d82132",
+  "seconds": 1.862,
+  "path": "res://assets/audio/voiceovers/en/announcer/delay_announcer_01.ogg",
+  "bytes": 16339
+ },
+ "close_announcer_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "d90d0c2850c3349988bd300942e4935a1d3abfb3365031c233da190c21bd0b6a",
+  "sha256": "b876261f1ea33500541799ed12a5900744a8de10353ae0c08d07a1ef04a7cad2",
+  "seconds": 1.142,
+  "path": "res://assets/audio/voiceovers/en/announcer/close_announcer_01.ogg",
+  "bytes": 11391
+ },
+ "depart_announcer_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "0e6951aa2fadcfb66398fc8fd41077e9f71e549a4d5cf6de78e13cde4661610f",
+  "sha256": "cb312beab7c2355f296bcf3bc789f3245dab1e770e988c45216b8b6acf36abe0",
+  "seconds": 1.69,
+  "path": "res://assets/audio/voiceovers/en/announcer/depart_announcer_01.ogg",
+  "bytes": 14775
+ },
+ "next_announcer_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "3d73381e5ca181b921e389f914ef4217e38b48e0426009a76e99c0e59f16379a",
+  "sha256": "d96d0dd80ec2acf64042addfc7a6221525e9a2d1eb56684f30ece79b802ce154",
+  "seconds": 1.306,
+  "path": "res://assets/audio/voiceovers/en/announcer/next_announcer_01.ogg",
+  "bytes": 12452
+ },
+ "safety_announcer_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "321947d7e25afff02b03899164dd9be2aeb929148d720b9518c9b0d7a47cf06d",
+  "sha256": "5155da24224c891bb9e69e06ee0a98e29ca17d96136ce55541521f9f8fa64c64",
+  "seconds": 1.497,
+  "path": "res://assets/audio/voiceovers/en/announcer/safety_announcer_01.ogg",
+  "bytes": 12415
+ },
+ "safety_announcer_02": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "05eb9cd64a20def228dc9d6faf732282686e1097ccec82dd1d11b4b5337a8038",
+  "sha256": "344d851621d4305d60a788df3ea1eaddfbaeaa6c7448fbaa537d5659045a473a",
+  "seconds": 1.64,
+  "path": "res://assets/audio/voiceovers/en/announcer/safety_announcer_02.ogg",
+  "bytes": 14856
+ },
+ "safety_announcer_03": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b0ff3b7147efe74007f906d6961756285b19e620b26bb4681bc14d429288c82a",
+  "sha256": "ae1790358fe0a8d8150bdabb09144a426e17dd67a5edcd1ce60d09e33a9d9e8c",
+  "seconds": 1.282,
+  "path": "res://assets/audio/voiceovers/en/announcer/safety_announcer_03.ogg",
+  "bytes": 11400
+ },
+ "last_announcer_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "388faa780dafaebb8a6834b9b94717929bcd00f00a2ccf3aa6ac2a3b028e855e",
+  "sha256": "9a331e45bddad995901d28bf77981531a861e2ea10863c86c505f06ece3c0364",
+  "seconds": 1.621,
+  "path": "res://assets/audio/voiceovers/en/announcer/last_announcer_01.ogg",
+  "bytes": 13407
+ },
+ "coach_student_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "d218da9076a65e1871adea37106645a8c6082068903bfc437ab59a0072a87532",
+  "sha256": "8a0e7658e490713573b8e5573f048332da3fe0bda6c5a629e33c01a6c4f90803",
+  "seconds": 1.322,
+  "path": "res://assets/audio/voiceovers/en/commuters/coach_student_01.ogg",
+  "bytes": 12638
+ },
+ "coach_reply_senior_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "97d5f0d9e846f2d0710dbee4f1da8e0a42409d7d1e39aa55de9a760a5eb76924",
+  "sha256": "10cb049b9d3caf584ef0da1f758dfb41a59c95f9fb87125231d4a8530f26f009",
+  "seconds": 1.155,
+  "path": "res://assets/audio/voiceovers/en/commuters/coach_reply_senior_01.ogg",
+  "bytes": 11198
+ },
+ "cross_staff_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c0c6289c92cbba087c63496031e720fdc18856b22f3c243d93d6e86825fcdf44",
+  "sha256": "7c24f3d5d76b2eac32be4771f54f72bbfeae1adf8b2726c1814387fa70aca23c",
+  "seconds": 1.037,
+  "path": "res://assets/audio/voiceovers/en/commuters/cross_staff_01.ogg",
+  "bytes": 10127
+ },
+ "chai_vendor_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "3484fec8bc09db2784710f1b970aba84e0e256bb04a708399ca81b940c20f700",
+  "sha256": "b37f90ddfd287241fd391bbde9f180ced3affceafeec78516c089947344a8b6a",
+  "seconds": 1.578,
+  "path": "res://assets/audio/voiceovers/en/vendors/chai_vendor_01.ogg",
+  "bytes": 14188
+ },
+ "pav_vendor_01": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b92392d049294d3ac5e402ef0517dc9e4b0afeca727254a683a9270b67ed1746",
+  "sha256": "4e12e739b2594d39c2f345a5042a91890a36b88ff9c37e3119286d27849c1c03",
+  "seconds": 1.117,
+  "path": "res://assets/audio/voiceovers/en/vendors/pav_vendor_01.ogg",
+  "bytes": 10899
+ },
+ "chat_office": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "db5caba3b9088be9536d90e5a8978a007e593807be47aa9cfaeaa2e677ec210e",
+  "sha256": "d79982f441d7d9dc76aa0d075b8b548394fac9aa13a342d0dd7b9b90c7ac8380",
+  "seconds": 1.06,
+  "path": "res://assets/audio/voiceovers/en/commuters/chat_office.ogg",
+  "bytes": 11172
+ },
+ "reply_office": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "3b5ad07fce99690ea0185ced7c05a82ca36083af5e8ff9d59ac806c152713deb",
+  "sha256": "51473a9d9ae0deebf56adcb9d5a9ab07d530f1345078eaf7f3da383fafc9a67c",
+  "seconds": 2.046,
+  "path": "res://assets/audio/voiceovers/en/commuters/reply_office.ogg",
+  "bytes": 17110
+ },
+ "chat_traffic": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "5f7d2a22e8e3c68488bc871a2bc14881a110659fe17c32f645df098a5920ef1c",
+  "sha256": "0499a971fd1b7b8bf67810820889f3bb365b8ab3f7a071804d336e6d630925fd",
+  "seconds": 1.251,
+  "path": "res://assets/audio/voiceovers/en/commuters/chat_traffic.ogg",
+  "bytes": 13112
+ },
+ "reply_traffic": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "106c4929d3f7dba99ebee2321dc3272707902b035742354a08b753190d285d2f",
+  "sha256": "98c59716efad6367cb6200f18d9c6184f859b88db11b4763a3c7475b3453848a",
+  "seconds": 1.092,
+  "path": "res://assets/audio/voiceovers/en/commuters/reply_traffic.ogg",
+  "bytes": 10726
+ },
+ "chat_delay": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a2f299b75fef7960fd71792528047edcab7cca570a12bf8c44042262fdd9e21d",
+  "sha256": "e0025110f7df1e2606486efa0b59448c98f6672c055767e3e117b75b10cfb617",
+  "seconds": 1.268,
+  "path": "res://assets/audio/voiceovers/en/commuters/chat_delay.ogg",
+  "bytes": 12648
+ },
+ "reply_delay": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "72d40d37411a8a9cb97636602469b1762d46a61da0a83f2d85d613e65bcd4e00",
+  "sha256": "6b7a185270dfd830fbd92d64b47e11d4d70aa63385e7106bf1d50c67ad5919dd",
+  "seconds": 1.634,
+  "path": "res://assets/audio/voiceovers/en/commuters/reply_delay.ogg",
+  "bytes": 14704
+ },
+ "chat_rain": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9f080e0997e8c37c0cfde3e5f65ac7306aef4418a9e67d0b4e4705c0812f4720",
+  "sha256": "f564a9d6193611185880049098e7430cbdfe7f549c4d21198b076096018a1569",
+  "seconds": 1.559,
+  "path": "res://assets/audio/voiceovers/en/commuters/chat_rain.ogg",
+  "bytes": 14809
+ },
+ "reply_rain": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "abdbc3469c9925a465422edfe4af1f78ea4854eee0f64c94558e82fc971e3e7f",
+  "sha256": "7191e40cc85e36a869e35114e4daec8da665d551c625b7a77299742fa973b1dd",
+  "seconds": 1.544,
+  "path": "res://assets/audio/voiceovers/en/commuters/reply_rain.ogg",
+  "bytes": 12807
+ },
+ "chat_tea": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "bc3b6107030d2b438aa8b37136a0e6412c56085d9508a689271db6ce9bbc8827",
+  "sha256": "cf3bcb0d5a7294cf26bb54842e1eb54ac18e182723b80fa6ea178721ff2b72b7",
+  "seconds": 1.268,
+  "path": "res://assets/audio/voiceovers/en/commuters/chat_tea.ogg",
+  "bytes": 13216
+ },
+ "reply_tea": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b0cf1a77909ac80cd42603f2b7065c56b74c5578c174851e9219d60a4217d6c7",
+  "sha256": "9cd3a2e7e85df9bc8a7e5343a12c6b5d44eee20a491e984dfe7f49e61ba81177",
+  "seconds": 1.807,
+  "path": "res://assets/audio/voiceovers/en/commuters/reply_tea.ogg",
+  "bytes": 15117
+ },
+ "chat_weekend": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "221ff526dc0f2de5bd974715cf5b6cf8edceb318676423cf9fe08e74488e9883",
+  "sha256": "37a4f1b8a5bb2ace63f6512a33cb5cc64aa2125561af77ba363aafb6bdb9e073",
+  "seconds": 1.357,
+  "path": "res://assets/audio/voiceovers/en/commuters/chat_weekend.ogg",
+  "bytes": 13119
+ },
+ "reply_weekend": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a22a4f279c37d9581b2035398d00264608302fbb7207ee97d9f3ec7fc7a3d4a9",
+  "sha256": "f2c39340f4bd2e581f5f017e7bf8e5616672f13c2b12047b9c78f6fabf3791f4",
+  "seconds": 1.456,
+  "path": "res://assets/audio/voiceovers/en/commuters/reply_weekend.ogg",
+  "bytes": 12970
+ },
+ "chat_crowd": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "618b534c9f8de50e615ab5644ed31d6879aa06c0a6a33a245bddafd18b2d8060",
+  "sha256": "880bb2a453709cffb535f071cef4977381900f935a65a247bf41e158d3ba90d7",
+  "seconds": 0.935,
+  "path": "res://assets/audio/voiceovers/en/commuters/chat_crowd.ogg",
+  "bytes": 10200
+ },
+ "reply_crowd": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a7407a96a9106fe478c56f13e92b6d8a0f5efc0c73a5e34542d0498587d301cf",
+  "sha256": "0cc431a6568a47bf3259a8adcd533526db99d6fc97c186a5ab0e352372d55070",
+  "seconds": 1.255,
+  "path": "res://assets/audio/voiceovers/en/commuters/reply_crowd.ogg",
+  "bytes": 11506
+ },
+ "chat_connection": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "5256278f9cf4b29334663353937627e918dd888fcd2848f14bbeb62dfdfaa114",
+  "sha256": "4291fa20fe520e7f5d5485e03d98bcc4fc080773f2f0c14d18cd2c1449603e2f",
+  "seconds": 1.613,
+  "path": "res://assets/audio/voiceovers/en/commuters/chat_connection.ogg",
+  "bytes": 15676
+ },
+ "reply_connection": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "eceba57e57bdda5aa91c19343bd243272aff4fcbf6ca544109c0f38dcd52d953",
+  "sha256": "d9dff3166389f272d88c30675e3c824408b6cbd3b238c4d33bfc11633b0db39a",
+  "seconds": 1.117,
+  "path": "res://assets/audio/voiceovers/en/commuters/reply_connection.ogg",
+  "bytes": 11472
+ },
+ "chat_rush": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f83ea9c439c320523bb1f963785c171dbd7cc25f72f5b135ee9af9232020a105",
+  "sha256": "2eb91744fec35a5a4127a3c332033a13212b4f90777e569934c146b7e203e93a",
+  "seconds": 0.914,
+  "path": "res://assets/audio/voiceovers/en/commuters/chat_rush.ogg",
+  "bytes": 10485
+ },
+ "reply_rush": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "1d4cbdcb7fcadf3a28568445aac67f4ee0d2b99575239a4ede2c7e310e440c6a",
+  "sha256": "a6b58e32b0269bc52607b8c66202ffdb609bae1a7761569e73df1df650e929cd",
+  "seconds": 1.368,
+  "path": "res://assets/audio/voiceovers/en/commuters/reply_rush.ogg",
+  "bytes": 13445
+ },
+ "chat_college": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c77b10a6a166bec982ca917144bb5cb7dbe0612aad81b11f4dc6b480ad9edc55",
+  "sha256": "442c39f65ffcdffaf150069b7681e10a72b9030d03910a52e37fc0e555beb2d8",
+  "seconds": 1.322,
+  "path": "res://assets/audio/voiceovers/en/commuters/chat_college.ogg",
+  "bytes": 13316
+ },
+ "reply_college": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c02e80be6ddd12c6d0711a5bc4b39b6eebea07e3d5932ff62ed08c6d48e0c905",
+  "sha256": "a6430f3268d9c333c011aec5d1d578cfa3abd3c6aaa8179350e13520eea6d63d",
+  "seconds": 1.544,
+  "path": "res://assets/audio/voiceovers/en/commuters/reply_college.ogg",
+  "bytes": 13330
+ },
+ "chat_pass": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a28517328870d05422cc036c54c014708fa2dbc87797dbf8a236a8fe335637c3",
+  "sha256": "1038f9e714cb7d9130cace77808230de08c1f9a926d51039b0148b84bd11882a",
+  "seconds": 1.34,
+  "path": "res://assets/audio/voiceovers/en/commuters/chat_pass.ogg",
+  "bytes": 13268
+ },
+ "reply_pass": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e4d43e3ffd1e9575293e0f773ae36e34c91add759e0f4ffbe2208245a8ffac7a",
+  "sha256": "b97184a9613c204c4d732b1c345953ca85a05b9ff930d5822244df26bb21dc6d",
+  "seconds": 1.682,
+  "path": "res://assets/audio/voiceovers/en/commuters/reply_pass.ogg",
+  "bytes": 14917
+ },
+ "chat_seats": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e0f1f510b113b7a070db435c766d27ceae0e7469d94f0cb879b653ecf607e1b2",
+  "sha256": "aa5ab94eefe8392930cd2115292ff65e03cfda38185f1fcc5f6204f49816c692",
+  "seconds": 1.255,
+  "path": "res://assets/audio/voiceovers/en/commuters/chat_seats.ogg",
+  "bytes": 11542
+ },
+ "reply_seats": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "df3d82d7b3fe88dcf805c2c02c4c571320556692344dc784bad97a70bda130e0",
+  "sha256": "6c21817a2bcd76fea78d843bcedd7f9373a6c992804cba8723bb4a76a18e8f2a",
+  "seconds": 1.247,
+  "path": "res://assets/audio/voiceovers/en/commuters/reply_seats.ogg",
+  "bytes": 12606
+ },
+ "at_kopar_khairane": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4b11e708ae485e5c579aaf92bdfe84e6381429435ec4905ef0834cc92881ea40",
+  "sha256": "e3e5916614cbd57d356f18e67f9f0faf9acf33867ace7ca56dc49725f72f094e",
+  "seconds": 1.318,
+  "path": "res://assets/audio/voiceovers/en/announcer/at_kopar_khairane.ogg",
+  "bytes": 11946
+ },
+ "at_ghansoli": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "76996d751907477349e4b3a1324aeb3623a0648b9af7965676ddf58e10f0314c",
+  "sha256": "734c0948cfbeb17e284988b8b13398bfd2ba53441b2d27ae71233ae28d98c660",
+  "seconds": 1.052,
+  "path": "res://assets/audio/voiceovers/en/announcer/at_ghansoli.ogg",
+  "bytes": 11099
+ },
+ "at_airoli": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "159e03cb9f992e3d1518045d107ff2972d084f891c588b248d7265a70538dd72",
+  "sha256": "26802d83548092da936f1b5134cbabbcd6fcf5f5eaf826c59f4931b03033970a",
+  "seconds": 1.004,
+  "path": "res://assets/audio/voiceovers/en/announcer/at_airoli.ogg",
+  "bytes": 9969
+ },
+ "at_vashi": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6c500c6f7de16284b0108da8681767c5281bd0a4af21242802af4936aaf70fa4",
+  "sha256": "0d06befcbddd7ae5818429dbad2783c0faa1c7456275ad00a7015addbbefe160",
+  "seconds": 0.871,
+  "path": "res://assets/audio/voiceovers/en/announcer/at_vashi.ogg",
+  "bytes": 9566
+ },
+ "at_thane": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b02929fbdb30b5b8c2d04afc507adbd77070a358584bdf2640120d101e90a224",
+  "sha256": "a81aa5a9fce84159a2667760b8b355ea8f9ba018bc9e56ad75ff3f2ee0b11eaf",
+  "seconds": 0.859,
+  "path": "res://assets/audio/voiceovers/en/announcer/at_thane.ogg",
+  "bytes": 9544
+ },
+ "at_ghatkopar": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "dd0413d75e9e3e12dc31c4f8e11727529f44a33108ce581a784cd0f411c496b8",
+  "sha256": "c5467bb94243a64ea7a93167fc36b9527f31528c5d46807c6316639ae3af9d5a",
+  "seconds": 0.968,
+  "path": "res://assets/audio/voiceovers/en/announcer/at_ghatkopar.ogg",
+  "bytes": 10485
+ },
+ "at_kurla": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "17e9c1bb10328b3e308a305605d1b3dce19c23d148ff603126baab5e4aefa130",
+  "sha256": "25906cf24508e6ba7f463dd4b24aaf270cc1bee08bdf0e7a8892e1063ff8a2d7",
+  "seconds": 0.786,
+  "path": "res://assets/audio/voiceovers/en/announcer/at_kurla.ogg",
+  "bytes": 8874
+ },
+ "at_dadar": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "47d647aa1fd970d6c01f1962fb81b44b6e23abade9e6dc85d3543808530edcd7",
+  "sha256": "c982513ee463f4090f9e0dd9669a6921697a1ea974a23a277561851a83ad1f61",
+  "seconds": 0.822,
+  "path": "res://assets/audio/voiceovers/en/announcer/at_dadar.ogg",
+  "bytes": 9108
+ },
+ "at_andheri": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "79d876a07c21351c0f048285293bebb8ed647f465e455eef335fda7cc60eb10c",
+  "sha256": "b99c8cb7948bb5a15f2f852b550b7fdaff76de90e7113c0cbbaa49d99c913ea2",
+  "seconds": 0.943,
+  "path": "res://assets/audio/voiceovers/en/announcer/at_andheri.ogg",
+  "bytes": 9794
+ },
+ "at_csmt": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6e22d68dc609a4c846225304ce2320c77f51b185d7ebf43749a9a2c26fce2d9f",
+  "sha256": "30d0b65f86f141d18c746e31757dcd7ed43ab2f180ca556c3072a176aad9fc4d",
+  "seconds": 1.235,
+  "path": "res://assets/audio/voiceovers/en/announcer/at_csmt.ogg",
+  "bytes": 11686
+ },
+ "staff_tip_0": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "818679e644bca44735f63c855543fa4d944d164a8e42843bf3511d8fa669b25b",
+  "sha256": "8ccc0af65c249d753cd647435c2ebd6861abf338ea7d732eb3c1b3e267e3c618",
+  "seconds": 1.014,
+  "path": "res://assets/audio/voiceovers/en/commuters/staff_tip_0.ogg",
+  "bytes": 9678
+ },
+ "staff_tip_1": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "ec6d2ba7c385c81b926ddfb33ebbace6f4f19be7271a79425212ce00c38dcad8",
+  "sha256": "8d5906781fb1defbf48ac39d691d8c8de3b82aada8df1fe7002c5ef3b956140c",
+  "seconds": 1.12,
+  "path": "res://assets/audio/voiceovers/en/commuters/staff_tip_1.ogg",
+  "bytes": 10890
+ },
+ "staff_tip_2": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "3185621478dd136ec91d678f528877029f6c6d8b983149e03e480e5c8583cf9a",
+  "sha256": "51cc193d3a6d5b1fb50d9c968b08c08aa69c5202a50bf2d6667e08558f6230ff",
+  "seconds": 1.338,
+  "path": "res://assets/audio/voiceovers/en/commuters/staff_tip_2.ogg",
+  "bytes": 11925
+ },
+ "staff_tip_3": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "7694eb18fcdd78b2f418db1fb9b7497f81cbfc06a5e4bed8af97944cfa79aa02",
+  "sha256": "1404a68b266282d91624335771d4660ca098879f5199418bd6135d571bfe2405",
+  "seconds": 0.988,
+  "path": "res://assets/audio/voiceovers/en/commuters/staff_tip_3.ogg",
+  "bytes": 9671
+ },
+ "staff_tip_4": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "667f49772159846d5988d34f53dbda4440c5e371de7b0dff2e24136405b9168f",
+  "sha256": "043337b4d15f9e0831ab6bec6872fcf394ddec15a60b23fbbe2e528f92f3d4ab",
+  "seconds": 1.532,
+  "path": "res://assets/audio/voiceovers/en/commuters/staff_tip_4.ogg",
+  "bytes": 13489
+ }
+}

@@ -49,20 +49,33 @@ func play():
 	capture=DisplayServer.get_name()!="headless"
 	game=Game.instantiate()
 	root.add_child(game)
+	game.hud.profile.read_only=true
 	game.set_process(false)
 	game.hud.set_process(false)
 	game.audio.enabled=false
 	frame(.06)
 	for i in 3: await process_frame
 	await snap("menu")
+	game.hud.activate("modes")
+	await snap("modes")
+	game.hud.activate("mode2")
+	check(game.mode_id==2 and game.city.weather.intensity>0,"mode selection")
+	game.hud.activate("rank")
+	game.hud.activate("mode0")
+	check(game.selection==1,"Office difficulty preserved")
+	game.hud.activate("mode2")
+	check(game.selection==2,"Monsoon difficulty preserved")
+	game.hud.activate("mode0")
+	game.hud.activate("back")
 	game.hud.activate("settings")
 	await snap("settings")
 	game.hud.activate("gfx")
 	check(not game.city.sun.shadow_enabled,"low quality")
 	game.hud.activate("gfx")
+	game.hud.activate("gfx")
 	game.hud.activate("lang")
 	game.hud.say("train")
-	check(game.hud.speech=="There's our local!","English")
+	check(game.hud.speech in ["There's our local!","Think I'll get a window seat?"],"English")
 	game.hud.activate("lang")
 	game.hud.activate("fov")
 	check(game.cam.base_fov==75,"adjust FOV")
@@ -85,6 +98,7 @@ func play():
 	await process_frame
 	frame(1.0)
 	check(game.mode=="paused" and game.rush.remaining==60,"pause")
+	check(game.touches.is_empty() and not game.held,"pause clears input")
 	await snap("pause")
 	keypress(KEY_P)
 	await process_frame
@@ -122,12 +136,7 @@ func play():
 	var seen_ride=false
 	for i in 2100:
 		var r=game.rush
-		for row in Rush.ROWS:
-			if r.distance>row[0]+4: continue
-			if r.lane<row[4]: game.command("right")
-			if r.lane>row[4]: game.command("left")
-			break
-		if r.distance>448: game.command("right")
+		preload("res://tests/driver.gd").steer(game)
 		if not jumptest and r.distance>26:
 			game.command("jump")
 			jumptest=true
@@ -149,7 +158,7 @@ func play():
 		if i==65: check(game.city.train.can_board(),"stationary during celebration")
 	check(game.mode=="won" and game.city.train.speed>0 and game.city.train.openness==0,"departure after boarding")
 	game.hud.activate("play")
-	check(game.rush.score==0 and game.city.train.can_board(),"replay reset")
+	check(game.rush.score==0 and not game.city.train.can_board(),"replay reset")
 	for i in 1950:
 		frame(.03333)
 		if game.mode=="late": break
@@ -157,6 +166,9 @@ func play():
 	check(game.mode=="late" and game.rush.hits>0,"timeout")
 	for i in 35: frame(.044)
 	await snap("late")
+	game.hud.activate("records")
+	await snap("records")
+	game.hud.activate("back")
 	game.hud.activate("play")
 	check(game.mode=="run" and game.rush.remaining==60,"timeout retry")
 	game.hud.activate("home")

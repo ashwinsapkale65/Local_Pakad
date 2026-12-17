@@ -11,9 +11,18 @@ const CORAL=Color("fa5036")
 const PANEL=Color("0e2044ee")
 const LIGHT=Color("bcd8ed")
 const DARK=Color("0d183f")
-const SPECIALS={"chai":"CUTTING CHAI","pav":"VADA PAV","ride":"AUTO RIDE","focus":"FOCUS MODE","time":"+5 SEC"}
+const SPECIALS={"umbrella":"UMBRELLA","smart":"SMART COMMUTER","chai":"CUTTING CHAI","pav":"VADA PAV","ride":"AUTO RIDE","focus":"FOCUS MODE","time":"+5 SEC"}
 var game
-var cfg=ConfigFile.new()
+const Director=preload("res://scripts/managers/difficulty.gd")
+var profile=preload("res://scripts/managers/save.gd").new()
+var dialogue=preload("res://scripts/managers/dialogue.gd").new()
+var popup=""
+var audio_page=0
+var new_best=false
+var ending_line=""
+var record_line=""
+var context_seen={}
+var save_issue=false
 var best=0
 var wallet=0
 var language=0
@@ -38,32 +47,67 @@ var test_mode=false
 func setup(owner_game,audio):
 	game=owner_game
 	sound=audio
-	lines=JSON.parse_string(FileAccess.get_file_as_string("res://resources/dialogue.json"))
+	lines=dialogue.lines
 	test_mode="--test" in OS.get_cmdline_user_args()
-	if not test_mode: cfg.load("user://local.cfg")
-	best=cfg.get_value("run","best",0)
-	wallet=cfg.get_value("run","wallet",0)
-	language=cfg.get_value("pref","language",0)
-	fov_idx=cfg.get_value("pref","fov",1)
-	sound.enabled=cfg.get_value("pref","audio",true)
-	game.city.quality(cfg.get_value("pref","low",false))
+	profile.read_only=test_mode
+	if not test_mode: profile.read()
+	var p=profile.data
+	game.mode_id=p.mode
+	best=p.best[p.mode]
+	wallet=p.wallet
+	language=p.language
+	fov_idx=p.fov
+	sound.enabled=p.audio
+	sound.voice.language=p.speech_lang
+	sound.voice.captions=p.caption_lang
+	sound.voice.text_size=p.caption_size
+	sound.voice.visible_text=p.captions
+	sound.voice.quiet=p.quiet
+	sound.voice.muted_chat=p.mute_chat
+	sound.volumes=p.volumes
+	game.city.quality(p.quality)
+	game.city.weather.detail=p.effects
+	game.selection=p.ranks[p.mode]
+	game.forced_weather=p.weather
+	game.forced_flow=p.flow
+	game.preview=p.preview
+	game.completed=p.completed
+	game.history=p.history
+	game.cam.reduced=p.reduced
 	game.cam.base_fov=[64,69,75][fov_idx]
 
 func save():
-	if test_mode: return
-	cfg.set_value("run","best",best)
-	cfg.set_value("run","wallet",wallet)
-	cfg.set_value("pref","language",language)
-	cfg.set_value("pref","low",game.city.low)
-	cfg.set_value("pref","fov",fov_idx)
-	cfg.set_value("pref","audio",sound.enabled)
-	cfg.save("user://local.cfg")
+	var p=profile.data
+	p.mode=game.mode_id
+	p.preview=game.preview
+	p.language=language
+	p.quality=game.city.level
+	p.effects=game.city.weather.detail
+	p.fov=fov_idx
+	p.audio=sound.enabled
+	p.speech_lang=sound.voice.language
+	p.caption_lang=sound.voice.captions
+	p.caption_size=sound.voice.text_size
+	p.captions=sound.voice.visible_text
+	p.quiet=sound.voice.quiet
+	p.mute_chat=sound.voice.muted_chat
+	p.volumes=sound.volumes
+	p.rank=game.selection
+	p.ranks[p.mode]=game.selection
+	p.flow=game.forced_flow
+	p.weather=game.forced_weather
+	p.reduced=game.cam.reduced
+	save_issue=not profile.write()
 
 func say(key,seconds=2.05):
-	speech=lines[key][language]
-	duration=seconds
+	var value=dialogue.choose(key,language,ui_time,key in ["start","train","board","bridge"])
+	if value!="":
+		speech=value
+		duration=seconds
 
 func begin(play):
+	context_seen.clear()
+	popup=""
 	settings=false
 	target=""
 	sparks.clear()
@@ -83,27 +127,41 @@ func collect(kind):
 		burst(22,TEAL)
 
 func burst(n,c):
+	n=mini(n,[6,12,22][game.city.level])
 	var p=game.cam.unproject_position(game.hero.global_position+Vector3.UP)
 	for i in n:
 		var a=TAU*i/n
 		sparks.append([p,Vector2(cos(a),sin(a))*randf_range(150,372),.421,c,0])
 
 func finish(won):
-	wallet+=game.rush.coins
-	best=maxi(best,game.rush.score)
+	new_best=profile.record(game.rush,won,game.mode_id)
+	game.completed=profile.data.completed
+	wallet=profile.data.wallet
+	best=profile.data.best[game.mode_id]
+	ending_line=dialogue.choose("won" if won else "late",language,ui_time,true)
+	record_line=dialogue.choose("record",language,ui_time,true) if new_best else ""
 	save()
 	if won:
-		for i in 126:
+		for i in [43,82,126][game.city.level]:
 			sparks.append([Vector2(randf_range(0,720),randf_range(-560,-10)),Vector2(randf_range(-137,137),randf_range(140,460)),3.61,[SUN,TEAL,CORAL,Color("fffbed"),Color("ad64ff")][i%5],1])
 
 func _process(delta):
 	if not game: return
-	ui_time+=delta
+	if game.mode!="paused": ui_time+=delta
 	if game.mode!="paused":
 		duration-=delta
-		if duration<=0: toast=""
+		if duration<=0:
+			toast=""
+			if game.mode=="run":
+				var r=game.rush
+				for tag in ["urgent","tired","rain","crowd"]:
+					if context_seen.has(tag): continue
+					if (tag=="urgent" and r.remaining<=10) or (tag=="tired" and r.stamina<18) or (tag=="rain" and r.wet) or (tag=="crowd" and r.plan.flow==2 and r.distance>64):
+						context_seen[tag]=true
+						say(tag)
+						break
 		tint=maxf(0,tint-delta)
-		if game.mode=="run" and game.rush.state in ["run","sprint"] and game.rush.ride==0 and not game.city.low:
+		if game.mode=="run" and game.rush.state in ["run","jog","sprint"] and game.rush.ride==0 and not game.city.low:
 			dust_time-=delta
 			if dust_time<=0:
 				dust_time=.048
@@ -119,8 +177,9 @@ func _process(delta):
 
 func _input(ev):
 	if not game: return
-	if ev is InputEventKey and ev.pressed and settings:
+	if ev is InputEventKey and ev.pressed and (settings or popup!=""):
 		if ev.keycode==KEY_ESCAPE:
+			popup=""
 			settings=false
 			save()
 		get_viewport().set_input_as_handled()
@@ -130,7 +189,7 @@ func _input(ev):
 	if ev.pressed:
 		for key in buttons:
 			if buttons[key].has_point(ev.position):
-				if target=="": 
+				if target=="":
 					target=key
 					pressed_id=id
 					if key=="sprint": game.held=true
@@ -146,15 +205,49 @@ func _input(ev):
 
 func activate(k):
 	sound.play_effect("tap")
+	if k.begins_with("volume"):
+		var channel=int(k.right(1))
+		sound.volumes[channel]=(int(sound.volumes[channel]/20)*20+20)%120
+	elif k in ["mode0","mode1","mode2"]:
+		if game.mode!="menu": game.reset("menu")
+		game.mode_id=int(k.right(1))
+		game.selection=profile.data.ranks[game.mode_id]
+		best=profile.data.best[game.mode_id]
+		popup="modes"
+		game.preview_weather()
 	match k:
-		"play": game.reset()
+		"modes","records": popup=k
+		"rank": game.selection=(game.selection+1)%4
+		"display": audio_page=0
+		"audio_page": audio_page=1
+		"voice_page": audio_page=2
+		"speech_lang": sound.voice.language=(sound.voice.language+1)%3
+		"caption_lang": sound.voice.captions=(sound.voice.captions+1)%3
+		"caption_size": sound.voice.text_size=(sound.voice.text_size+1)%3
+		"captions": sound.voice.visible_text=not sound.voice.visible_text
+		"quiet": sound.voice.quiet=not sound.voice.quiet
+		"mute_chat": sound.voice.muted_chat=not sound.voice.muted_chat
+		"intros": profile.data.intros=not profile.data.intros
+		"skip": game.reset()
+		"motion": game.cam.reduced=not game.cam.reduced
+		"flow":
+			game.forced_flow=(game.forced_flow+2)%6-1
+			game.preview_weather()
+		"fx": game.city.weather.detail=(game.city.weather.detail+1)%3
+		"weather":
+			game.forced_weather=(game.forced_weather+2)%7-1
+			game.preview_weather()
+		"play": game.start_journey()
 		"home": game.reset("menu")
 		"pause": game.pause_game()
 		"next": game.choose(1)
 		"prev": game.choose(-1)
 		"settings": settings=true
-		"back": settings=false
-		"gfx": game.city.quality(not game.city.low)
+		"back":
+			settings=false
+			audio_page=0
+			popup=""
+		"gfx": game.city.quality((game.city.level+1)%3)
 		"sound": sound.enabled=not sound.enabled
 		"lang": language=1-language
 		"fov":
@@ -258,6 +351,7 @@ func logo(y):
 	draw_set_transform(Vector2.ZERO)
 
 func menu():
+	buttons.records=Rect2(27,26,183,77)
 	pill(27,31,183,60,PANEL,30)
 	icon("cup",62,60,1,SUN)
 	text_at("BEST",125,49,19,LIGHT)
@@ -273,12 +367,13 @@ func menu():
 	pill(261,934,198,51,PANEL,26)
 	text_at(preview_names[game.preview],360,959,31)
 	action_btn("play","PLAY",1012,410)
-	text_at("KOPAR KHAIRANE",360,1171,37,MILK,8)
-	text_at("OFFICE RUSH",360,1211,28,SUN,6)
+	chip("modes",Director.MODES[game.mode_id].to_upper()+"    ›",118,1155,484,68,INK,TEAL,34)
+	text_at("KOPAR KHAIRANE   •   "+Director.NAMES[game.selection].to_upper(),360,1250,22,MILK,5)
+
 
 func run_ui():
 	var r=game.rush
-	if r.sprint or r.ride>0 or r.boost>0:
+	if not game.cam.reduced and (r.sprint or r.ride>0 or r.boost>0):
 		for i in 22:
 			var p=Vector2(360,518)
 			var n=Vector2.from_angle(i*2.399)
@@ -288,9 +383,9 @@ func run_ui():
 	if tint>0: draw_rect(Rect2(0,0,720,1280),Color(1,.16,.04,tint))
 	pill(24,28,315,107,PANEL,30)
 	icon("train",68,71,1.12,SUN)
-	text_at("THANE",168,64,38)
+	text_at(game.city.train.schedule.destination,168,64,38,MILK,0,INK,FACE,128)
 	pill(240,46,77,39,TEAL,12)
-	text_at("PF 2",279,65,24,INK)
+	text_at("PF %d"%r.station.platform,279,65,24,INK)
 	text_at("%d m LEFT"%ceili(r.END-r.distance),111,108,25,LIGHT)
 	pill(196,103,119,9,Color("3d567b"),5)
 	pill(196,103,maxf(9,119*r.distance/r.END),9,SUN,5)
@@ -300,14 +395,38 @@ func run_ui():
 	text_at(str(r.coins),496,105,30,SUN)
 	round_btn("pause",655,72,36)
 	pill(258,151,204,74,INK,37,4,SUN if r.remaining>10 else CORAL)
+	text_at(game.city.train.schedule.display+"  LOCAL",579,188,24,MILK,6)
+	if r.plan.events.active.get("id","")=="last":
+		draw_arc(Vector2(360,187),105,0,TAU,48,Color(1,.22,.04,.55+.4*sin(ui_time*8)),6,true)
 	var t=ceili(r.remaining)
 	text_at("%02d:%02d"%[t/60,t%60],360,187,52,MILK if t>10 else Color("ff785f"))
-	if duration>0:
-		if speech!="":
+	if r.stats.combo>=2:
+		pill(30,160,178,51,PANEL,22)
+		text_at("%d COMBO   x%d"%[r.stats.combo,r.stats.multiplier],119,185,23,TEAL)
+	for k in r.powers.active:
+		if r.powers.on(k):
+			var n=0
+			for key in r.powers.duration:
+				if key==k: break
+				if r.powers.on(key): n+=1
+			pill(29,1093-55*n,276,47,PANEL,22)
+			text_at("%s    %.1f"%[SPECIALS[k],r.powers.active[k]],167,1116-55*n,24,SUN)
+	if r.distance>5 and r.distance<44: text_at("40 COINS   +300",178,1129,24,SUN,6)
+	if duration>0 and not showing_caption():
+		if speech!="" and (sound.voice.visible_text or not r.plan.events.active.is_empty()):
 			pill(85,249,550,62,PANEL,31)
 			text_at(speech,360,280,34,MILK,0,INK,Art.font(),520)
 		if toast!="": text_at(toast,360,349,41,SUN,8)
-	if r.distance>446 and r.lane!=1: text_at("RIGHT LANE   >>",360,1037,39,TEAL,7)
+	var nav=r.station.navigation_lane(r.distance)
+	var hint="LEFT LANE   <<" if nav==-1 else "RIGHT LANE   >>"
+	if r.station.request=="valid": hint="PASS VERIFIED"
+	elif nav==-1 and not r.station.paid and r.station.forgotten: hint="TICKET   •   WAIT ON LEFT"
+	elif r.station.request=="wrong": hint="WRONG PLATFORM   •   "+hint
+	elif r.station.request=="wait": hint="WAIT FOR OPEN DOORS"
+	elif nav!=9 and r.distance<393: hint="PF %d   •   "%r.station.platform+hint
+	elif nav==9 or r.lane==nav: hint=""
+	if r.traffic_hold: hint="WAIT   •   RED SIGNAL"
+	if hint!="": text_at(hint,360,1034,36,TEAL,7)
 	pill(27,1164,385,76,PANEL,38)
 	icon("bolt",72,1203,.983,SUN)
 	pill(107,1190,273,26,Color("405373"),13)
@@ -320,51 +439,185 @@ func run_ui():
 	icon("bolt",605,1127,1.464,INK)
 	text_at("SPRINT",607,1186,29,INK)
 
+func chip(key,title,x,y,w,h=64,fill=TEAL,fg=INK,fs=29):
+	buttons[key]=Rect2(x,y,w,h)
+	pill(x,y+4,w,h,DARK,24)
+	pill(x,y,w,h,MILK if target==key else fill,24)
+	text_at(title,x+w*.5,y+h*.5,fs,fg,0,INK,FACE,w-24)
+
+func mode_panel():
+	buttons.clear()
+	draw_rect(Rect2(0,0,720,1280),Color("071534aa"))
+	pill(41,157,638,966,INK,47,4,MILK)
+	text_at("CHOOSE YOUR RUN",360,241,52,SUN)
+	var detail=["Beat the clock to Thane","More commuters and surprise events","Wet roads and umbrella pickups"]
+	for j in 3:
+		var y=314+161*j
+		var selected=game.mode_id==j
+		buttons["mode"+str(j)]=Rect2(80,y,560,143)
+		pill(80,y,560,143,TEAL if selected else Color("284569"),27)
+		text_at(Director.MODES[j].to_upper(),360,y+34,36,INK if selected else MILK)
+		text_at(detail[j],360,y+78,25,INK if selected else LIGHT)
+		text_at("BEST    %d"%profile.data.best[j],360,y+111,24,INK if selected else SUN)
+	text_at("DIFFICULTY",360,838,24,LIGHT)
+	chip("rank",Director.NAMES[game.selection]+"   ›",122,863,476,70)
+	chip("records","RECORDS",83,993,251,74,Color("344f77"),MILK)
+	chip("back","DONE",359,993,272,74,SUN)
+
+func records_panel():
+	buttons.clear()
+	draw_rect(Rect2(0,0,720,1280),Color("071534aa"))
+	pill(50,174,620,924,INK,44,4,MILK)
+	text_at("MY RECORDS",360,254,62,SUN)
+	var v=profile.data
+	var names=["Journeys","Caught","Missed","Best time","Best combo","Coins"]
+	var values=[v.completed,v.caught,v.missed,"%.1fs"%v.fastest if v.fastest>0 else "–",v.combo,v.wallet]
+	for i in 6:
+		var x=216+288*(i%2)
+		var y=363+119*(i/2)
+		text_at(names[i],x,y,27,LIGHT)
+		text_at(str(values[i]),x,y+44,47,TEAL)
+	for j in 3:
+		text_at(Director.MODES[j],282,757+j*63,28)
+		text_at(str(v.best[j]),544,757+j*63,32,SUN)
+	chip("back","DONE",184,953,352,78,SUN)
+
+func settings_panel():
+	pill(41,129,638,1011,INK,46,4,MILK)
+	text_at(["SETTINGS","VOLUMES","VOICES"][audio_page],360,204,59,SUN)
+	var w=game.city.weather
+	var rows=[
+		["gfx","Graphics",["Low","Medium","High"][game.city.level]],
+		["lang","Dialogue",["मराठी","English"][language]],
+		["fov","Field of view",["64°","69°","75°"][fov_idx]],
+		["motion","Camera","Steady" if game.cam.reduced else "Dynamic"],
+		["flow","Crowds","Auto" if game.forced_flow<0 else game.city.crowd.data.flows[game.forced_flow][0]],
+		["weather","Weather","Auto" if game.forced_weather<0 else w.NAMES[game.forced_weather]],
+		["fx","Rain detail",["Low","Medium","High"][w.detail]],
+		["sound","Audio","On" if sound.enabled else "Off"]]
+	if audio_page==1:
+		rows=[]
+		var names=["Master","Music","Effects","Station PA","Ambience","Characters","Conversations"]
+		for i in [0,1,5,3,6,4,2]:
+			rows.append(["volume"+str(i),names[i],str(sound.volumes[i])+"%"])
+		text_at("Tap a level to change it in 20% steps.",360,892,26,LIGHT)
+	if audio_page==2:
+		var voice=sound.voice
+		var languages=["मराठी","English","हिन्दी"]
+		rows=[
+			["speech_lang","Speech",languages[voice.language]],
+			["caption_lang","Subtitle text",languages[voice.captions]],
+			["captions","Subtitles","On" if voice.visible_text else "Off"],
+			["caption_size","Text size",["Small","Medium","Large"][voice.text_size]],
+			["quiet","Dialogue","Less often" if voice.quiet else "Normal"],
+			["mute_chat","Conversations","Muted" if voice.muted_chat else "On"],
+			["intros","Home scene","Play" if profile.data.intros else "Skip"]]
+		text_at("Voice clips play offline.",360,890,27,LIGHT)
+	for j in rows.size():
+		var item=rows[j]
+		var y=321+j*82
+		buttons[item[0]]=Rect2(73,y-36,574,72)
+		text_at(item[1],216,y,32,MILK,0,INK,FACE,284)
+		pill(365,y-30,263,60,TEAL,24)
+		text_at(item[2],496,y,32,INK,0,INK,Art.font(),234)
+	for j in 3:
+		chip(["display","audio_page","voice_page"][j],["DISPLAY","VOLUMES","VOICES"][j],72+j*195,952,185,58,TEAL if audio_page==j else Color("344f77"),INK if audio_page==j else MILK,25)
+	chip("back","DONE",226,1033,268,68,SUN)
+
 func modal():
 	buttons.clear()
 	draw_rect(Rect2(0,0,720,1280),Color("071534a8"))
-	pill(62,267,596,736,INK,51,5,MILK)
-	text_at("SETTINGS" if settings else "PAUSED",360,357,68,SUN)
 	if settings:
-		var opts=[["sound","Sound","ON" if sound.enabled else "OFF"],["gfx","Graphics","LOW" if game.city.low else "HIGH"],["lang","Dialogue",["मराठी","English"][language]],["fov","Field of view",["64°","69°","75°"][fov_idx]]]
-		for j in 4:
-			var item=opts[j]
-			var y=471+j*86
-			buttons[item[0]]=Rect2(93,y-39,533,78)
-			text_at(item[1],232,y,34)
-			pill(373,y-32,223,64,TEAL,27)
-			text_at(item[2],484,y,34,INK,0,INK,Art.font())
-		action_btn("back","DONE",844)
-	else:
-		text_at("Swipe or use the arrow keys",360,463,34)
-		text_at("Left / Right     Change lanes",360,545,30,LIGHT)
-		text_at("Up     Jump       Down     Slide",360,603,30,LIGHT)
-		text_at("Hold Shift or SPRINT to boost",360,661,30,LIGHT)
-		text_at("Board on the right at Platform 2",360,735,30,TEAL)
-		action_btn("pause","RESUME",816)
-		round_btn("home",118,945,34)
+		settings_panel()
+		return
+	pill(62,267,596,736,INK,51,5,MILK)
+	text_at("PAUSED",360,357,68,SUN)
+	text_at("Swipe or use the arrow keys",360,463,34)
+	text_at("Left / Right     Change lanes",360,541,30,LIGHT)
+	text_at("Up     Jump       Down     Slide",360,601,30,LIGHT)
+	text_at("Hold Shift or SPRINT to boost",360,661,30,LIGHT)
+	text_at("PF 1 on the left   •   PF 2 on the right",360,735,28,TEAL)
+	action_btn("pause","RESUME",816)
+	round_btn("home",118,945,34)
 
 func results():
 	var won=game.passed
 	if game.age<(.98 if won else .74): return
-	text_at("CAUGHT IT!" if won else "MISSED IT!",360,169,95,SUN if won else Color("ff7454"),14)
-	pill(66,244,588,72,PANEL,30)
-	text_at(lines["won" if won else "late"][language],360,281,38,MILK,0,INK,Art.font(),557)
-	pill(62,795,596,407,INK,44)
-	pill(67,789,586,399,MILK,41)
-	pill(67,789,586,68,TEAL if won else SUN,33)
-	text_at("THANE     /     PLATFORM 2",360,823,32,INK)
-	for i in 22: draw_line(Vector2(98+i*24,996),Vector2(110+i*24,996),Color("91a3b4"),3)
-	for i in 3:
-		var x=186+174*i
-		text_at(["SCORE","COINS","TIME"][i],x,898,26,Color("416280"))
-		text_at([str(game.rush.score),"+%d"%game.rush.coins,"%.1fs"%game.rush.remaining][i],x,946,46,INK)
-	action_btn("play","REPLAY" if won else "RETRY",1035,355)
-	round_btn("home",141,1089,35)
+	var r=game.rush
+	var a=r.stats
+	draw_set_transform(Vector2(0,-90*(1-smoothstep(.74,1.27,game.age))))
+	text_at("CAUGHT IT!" if won else "MISSED IT!",360,106,84,SUN if won else Color("ff7454"),13)
+	pill(56,171,608,67,PANEL,31)
+	text_at(ending_line,360,205,36,MILK,0,INK,Art.font(),557)
+	text_at(a.rating.to_upper(),360,283,39,TEAL,8)
+	if new_best: text_at(record_line,360,343,30,SUN,6,INK,Art.font(),600)
+	draw_set_transform(Vector2.ZERO)
+	var offset=151*(1-smoothstep(.83,1.33,game.age))
+	draw_set_transform(Vector2(0,offset))
+	pill(38,691,644,555,INK,38)
+	pill(43,687,634,548,MILK,35)
+	pill(43,687,634,62,TEAL if won else SUN,31)
+	text_at("%s   /   PF %d       •       BEST %d"%[game.city.train.schedule.destination,r.station.platform,best],360,718,30,INK,0,INK,FACE,570)
+	var labels=["SCORE","TIME TAKEN","LEFT","COINS","MAX COMBO","AVOIDED","ACCURACY","ROUTE","STAMINA"]
+	var values=[str(r.score),"%.1fs"%r.journey_time,"%.1fs"%r.remaining,"+%d"%r.coins,str(a.maximum),str(a.avoided),str(a.accuracy)+"%",str(a.efficiency)+"%",str(roundi(r.stamina))+"%"]
+	for j in 9:
+		var x=161+(j%3)*199
+		var y=778+76*(j/3)
+		text_at(labels[j],x,y,20,Color("496882"))
+		text_at(values[j],x,y+32,36,INK)
+	var names=[]
+	for e in r.plan.events.selected:
+		if e.id in r.plan.events.encountered: names.append(e.name)
+	text_at("  •  ".join(names) if names else "No disruptions",360,1001,22,Color("45648b"),0,INK,FACE,590)
+	text_at("SEED  %d     /     %s"%( [r.plan.seed_value,Director.MODES[game.mode_id].to_upper()] ),360,1038,20,INK)
+	chip("home","HOME",64,1071,142,56,Color("294766"),MILK,24)
+	chip("records","RECORDS",217,1071,211,56,Color("294766"),MILK,24)
+	chip("modes","CHANGE MODE",439,1071,216,56,Color("294766"),MILK,23)
+	chip("play","REPLAY" if won else "RETRY",133,1140,454,73,SUN,INK,40)
+	draw_set_transform(Vector2.ZERO)
+
+func showing_caption():
+	return sound.voice.visible_text and not sound.voice.current.is_empty()
+
+func subtitles():
+	var v=sound.voice
+	var line=v.current
+	var lang=v.LANG[v.captions]
+	var who=v.cast[line.character]
+	var label=who.name[lang]
+	if line.character in ["man","woman"]: label=preview_names[game.preview].capitalize()
+	if line.trigger=="boss": label="☎  "+label if Art.FONT.has_char(9742) else label
+	var size=[27,32,38][v.text_size]
+	var font=Art.font()
+	var words=line.get(lang,line.mr).split(" ")
+	var wrapped=[]
+	var part=""
+	for word in words:
+		var longer=(part+" "+word).strip_edges()
+		if part!="" and font.get_string_size(longer,HORIZONTAL_ALIGNMENT_LEFT,-1,size).x>548:
+			wrapped.append(part)
+			part=word
+		else: part=longer
+	wrapped.append(part)
+	var h=59+wrapped.size()*(size+9)
+	var y=255 if game.mode=="run" else (1063-h if game.mode=="intro" else 404)
+	var accent=Color(who.subtitle.colour)
+	pill(57,y,606,h,Color("081930f2"),23,2,Color("344d71"))
+	pill(72,y+16,6,h-32,accent,3)
+	if who.subtitle.show_name: text_at(label,360,y+26,24,accent,0,INK,font,540)
+	for j in wrapped.size():
+		text_at(wrapped[j],360,y+53+(size+9)*(.5+j),size,MILK,0,INK,font,549)
+
+func intro_panel():
+	pill(184,82,352,66,INK,33)
+	text_at("KOPAR KHAIRANE",360,115,33,SUN)
+	text_at("सकाळची लगबग",360,193,49,MILK,6,INK,Art.font())
+	chip("skip","SKIP   ›",481,1150,185,64,PANEL,MILK)
 
 func _draw():
 	if not game: return
 	buttons.clear()
+	if game.rush and game.mode in ["run","menu"]: game.city.weather.rain_draw(self,ui_time,game.rush.distance,game.city.level)
 	for fx in sparks:
 		var c=fx[3]
 		c.a=clampf(fx[2]*4,0,1)
@@ -377,7 +630,12 @@ func _draw():
 			draw_set_transform(Vector2.ZERO)
 	match game.mode:
 		"menu": menu()
+		"intro": intro_panel()
 		"run": run_ui()
 		"paused": modal()
 		_: results()
+	if game.mode not in ["paused","menu"] and showing_caption(): subtitles()
 	if settings: modal()
+	elif popup=="modes": mode_panel()
+	elif popup=="records": records_panel()
+	if save_issue: text_at("Save unavailable",360,106,30,CORAL,5)

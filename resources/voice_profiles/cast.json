@@ -1,0 +1,501 @@
+{
+  "man": {
+    "id": "man",
+    "name": {
+      "mr": "प्रवासी",
+      "hi": "यात्री",
+      "en": "Office commuter"
+    },
+    "folder": "player",
+    "language": "mr",
+    "voice_id": {
+      "mr": "male",
+      "hi": "male",
+      "en": 3
+    },
+    "rate": 1.14,
+    "pitch": 1,
+    "style": "bright",
+    "volume": 0.93,
+    "subtitle": {
+      "show_name": true,
+      "colour": "4df5d3"
+    },
+    "files": [
+      "leave_man_01",
+      "leave_man_02",
+      "leave_man_03",
+      "leave_man_04",
+      "leave_man_05",
+      "start_man_01",
+      "start_man_02",
+      "start_man_03",
+      "start_man_04",
+      "late_man_01",
+      "late_man_02",
+      "late_man_03",
+      "late_man_04",
+      "sprint_man_01",
+      "sprint_man_02",
+      "sprint_man_03",
+      "sprint_man_04",
+      "tired_man_01",
+      "tired_man_02",
+      "tired_man_03",
+      "tired_man_04",
+      "coin_man_01",
+      "coin_man_02",
+      "coin_man_03",
+      "coin_man_04",
+      "power_man_01",
+      "power_man_02",
+      "power_man_03",
+      "power_man_04",
+      "hit_man_01",
+      "hit_man_02",
+      "hit_man_03",
+      "hit_man_04",
+      "station_man_01",
+      "station_man_02",
+      "station_man_03",
+      "station_man_04",
+      "right_man_01",
+      "right_man_02",
+      "right_man_03",
+      "right_man_04",
+      "wrong_man_01",
+      "wrong_man_02",
+      "wrong_man_03",
+      "wrong_man_04",
+      "heard_man_01",
+      "heard_man_02",
+      "heard_man_03",
+      "heard_man_04",
+      "crowd_man_01",
+      "crowd_man_02",
+      "crowd_man_03",
+      "crowd_man_04",
+      "rain_man_01",
+      "rain_man_02",
+      "rain_man_03",
+      "rain_man_04",
+      "board_man_01",
+      "board_man_02",
+      "board_man_03",
+      "board_man_04",
+      "miss_man_01",
+      "miss_man_02",
+      "miss_man_03",
+      "miss_man_04",
+      "finish_man_01",
+      "finish_man_02",
+      "finish_man_03",
+      "record_man_01",
+      "record_man_02",
+      "record_man_03"
+    ]
+  },
+  "woman": {
+    "id": "woman",
+    "name": {
+      "mr": "प्रवासी",
+      "hi": "यात्री",
+      "en": "Office commuter"
+    },
+    "folder": "player",
+    "language": "mr",
+    "voice_id": {
+      "mr": "female",
+      "hi": "female",
+      "en": 4
+    },
+    "rate": 1.14,
+    "pitch": 1.03,
+    "style": "bright",
+    "volume": 0.93,
+    "subtitle": {
+      "show_name": true,
+      "colour": "4df5d3"
+    },
+    "files": [
+      "leave_woman_01",
+      "leave_woman_02",
+      "leave_woman_03",
+      "leave_woman_04",
+      "leave_woman_05",
+      "start_woman_01",
+      "start_woman_02",
+      "start_woman_03",
+      "start_woman_04",
+      "late_woman_01",
+      "late_woman_02",
+      "late_woman_03",
+      "late_woman_04",
+      "sprint_woman_01",
+      "sprint_woman_02",
+      "sprint_woman_03",
+      "sprint_woman_04",
+      "tired_woman_01",
+      "tired_woman_02",
+      "tired_woman_03",
+      "tired_woman_04",
+      "coin_woman_01",
+      "coin_woman_02",
+      "coin_woman_03",
+      "coin_woman_04",
+      "power_woman_01",
+      "power_woman_02",
+      "power_woman_03",
+      "power_woman_04",
+      "hit_woman_01",
+      "hit_woman_02",
+      "hit_woman_03",
+      "hit_woman_04",
+      "station_woman_01",
+      "station_woman_02",
+      "station_woman_03",
+      "station_woman_04",
+      "right_woman_01",
+      "right_woman_02",
+      "right_woman_03",
+      "right_woman_04",
+      "wrong_woman_01",
+      "wrong_woman_02",
+      "wrong_woman_03",
+      "wrong_woman_04",
+      "heard_woman_01",
+      "heard_woman_02",
+      "heard_woman_03",
+      "heard_woman_04",
+      "crowd_woman_01",
+      "crowd_woman_02",
+      "crowd_woman_03",
+      "crowd_woman_04",
+      "rain_woman_01",
+      "rain_woman_02",
+      "rain_woman_03",
+      "rain_woman_04",
+      "board_woman_01",
+      "board_woman_02",
+      "board_woman_03",
+      "board_woman_04",
+      "miss_woman_01",
+      "miss_woman_02",
+      "miss_woman_03",
+      "miss_woman_04",
+      "finish_woman_01",
+      "finish_woman_02",
+      "finish_woman_03",
+      "record_woman_01",
+      "record_woman_02",
+      "record_woman_03"
+    ]
+  },
+  "announcer": {
+    "id": "announcer",
+    "name": {
+      "mr": "उद्घोषणा",
+      "hi": "उद्घोषणा",
+      "en": "Station PA"
+    },
+    "folder": "announcer",
+    "language": "mr",
+    "voice_id": {
+      "mr": "female",
+      "hi": "female",
+      "en": 0
+    },
+    "rate": 1.16,
+    "pitch": 0.96,
+    "style": "formal",
+    "volume": 1,
+    "subtitle": {
+      "show_name": true,
+      "colour": "ffcd24"
+    },
+    "files": [
+      "approach_announcer_01",
+      "arrival_announcer_01",
+      "destination_announcer_01",
+      "platform1_announcer_01",
+      "platform2_announcer_01",
+      "change1_announcer_01",
+      "change2_announcer_01",
+      "delay_announcer_01",
+      "close_announcer_01",
+      "depart_announcer_01",
+      "next_announcer_01",
+      "safety_announcer_01",
+      "safety_announcer_02",
+      "safety_announcer_03",
+      "last_announcer_01",
+      "at_kopar_khairane",
+      "at_ghansoli",
+      "at_airoli",
+      "at_vashi",
+      "at_thane",
+      "at_ghatkopar",
+      "at_kurla",
+      "at_dadar",
+      "at_andheri",
+      "at_csmt"
+    ]
+  },
+  "driver": {
+    "id": "driver",
+    "name": {
+      "mr": "रिक्षाचालक",
+      "hi": "रिक्शा चालक",
+      "en": "Auto driver"
+    },
+    "folder": "auto_driver",
+    "language": "mr",
+    "voice_id": {
+      "mr": "male",
+      "hi": "male",
+      "en": 8
+    },
+    "rate": 1.15,
+    "pitch": 0.95,
+    "style": "friendly",
+    "volume": 0.93,
+    "subtitle": {
+      "show_name": true,
+      "colour": "4df5d3"
+    },
+    "files": [
+      "auto_driver_01",
+      "auto_driver_02",
+      "auto_driver_03"
+    ]
+  },
+  "boss": {
+    "id": "boss",
+    "name": {
+      "mr": "साहेब",
+      "hi": "साहब",
+      "en": "Boss"
+    },
+    "folder": "boss",
+    "language": "mr",
+    "voice_id": {
+      "mr": "male",
+      "hi": "male",
+      "en": 2
+    },
+    "rate": 1.09,
+    "pitch": 0.9,
+    "style": "stern",
+    "volume": 0.93,
+    "subtitle": {
+      "show_name": true,
+      "colour": "ff9569"
+    },
+    "files": [
+      "boss_boss_01",
+      "boss_boss_02",
+      "boss_boss_03",
+      "boss_boss_04",
+      "boss_boss_05",
+      "boss_boss_06"
+    ]
+  },
+  "mother": {
+    "id": "mother",
+    "name": {
+      "mr": "आई",
+      "hi": "माँ",
+      "en": "Mum"
+    },
+    "folder": "mother",
+    "language": "mr",
+    "voice_id": {
+      "mr": "female",
+      "hi": "female",
+      "en": 10
+    },
+    "rate": 1.08,
+    "pitch": 0.92,
+    "style": "warm",
+    "volume": 0.93,
+    "subtitle": {
+      "show_name": true,
+      "colour": "4df5d3"
+    },
+    "files": [
+      "home_mother_01",
+      "home_mother_02",
+      "home_mother_03",
+      "home_mother_04",
+      "home_mother_05"
+    ]
+  },
+  "vendor": {
+    "id": "vendor",
+    "name": {
+      "mr": "चहावाला",
+      "hi": "चायवाला",
+      "en": "Chai vendor"
+    },
+    "folder": "vendors",
+    "language": "mr",
+    "voice_id": {
+      "mr": "male",
+      "hi": "male",
+      "en": 6
+    },
+    "rate": 1.13,
+    "pitch": 1.08,
+    "style": "energetic",
+    "volume": 0.93,
+    "subtitle": {
+      "show_name": true,
+      "colour": "4df5d3"
+    },
+    "files": [
+      "vendor_vendor_01",
+      "vendor_vendor_02",
+      "vendor_vendor_03",
+      "vendor_vendor_04",
+      "chai_vendor_01",
+      "pav_vendor_01"
+    ]
+  },
+  "student": {
+    "id": "student",
+    "name": {
+      "mr": "विद्यार्थिनी",
+      "hi": "छात्रा",
+      "en": "Student"
+    },
+    "folder": "commuters",
+    "language": "mr",
+    "voice_id": {
+      "mr": "female",
+      "hi": "female",
+      "en": 1
+    },
+    "rate": 1.18,
+    "pitch": 1.08,
+    "style": "curious",
+    "volume": 0.93,
+    "subtitle": {
+      "show_name": true,
+      "colour": "4df5d3"
+    },
+    "files": [
+      "coach_student_01",
+      "chat_office",
+      "chat_traffic",
+      "chat_delay",
+      "chat_rain",
+      "chat_tea",
+      "chat_weekend",
+      "chat_crowd",
+      "chat_connection",
+      "chat_rush",
+      "chat_college",
+      "chat_pass",
+      "reply_seats"
+    ]
+  },
+  "senior": {
+    "id": "senior",
+    "name": {
+      "mr": "काका",
+      "hi": "अंकल",
+      "en": "Senior"
+    },
+    "folder": "commuters",
+    "language": "mr",
+    "voice_id": {
+      "mr": "male",
+      "hi": "male",
+      "en": 7
+    },
+    "rate": 1.02,
+    "pitch": 0.925,
+    "style": "calm",
+    "volume": 0.93,
+    "subtitle": {
+      "show_name": true,
+      "colour": "4df5d3"
+    },
+    "files": [
+      "coach_reply_senior_01",
+      "reply_office",
+      "reply_traffic",
+      "reply_delay",
+      "reply_rain",
+      "reply_tea",
+      "reply_weekend",
+      "reply_crowd",
+      "reply_connection",
+      "reply_rush",
+      "reply_college",
+      "reply_pass",
+      "chat_seats"
+    ]
+  },
+  "staff": {
+    "id": "staff",
+    "name": {
+      "mr": "कर्मचारी",
+      "hi": "कर्मचारी",
+      "en": "Station staff"
+    },
+    "folder": "commuters",
+    "language": "mr",
+    "voice_id": {
+      "mr": "female",
+      "hi": "female",
+      "en": 9
+    },
+    "rate": 1.14,
+    "pitch": 0.985,
+    "style": "calm",
+    "volume": 0.93,
+    "subtitle": {
+      "show_name": true,
+      "colour": "4df5d3"
+    },
+    "files": [
+      "ticket_staff_01",
+      "ticket_staff_02",
+      "cross_staff_01",
+      "staff_tip_0",
+      "staff_tip_1",
+      "staff_tip_2",
+      "staff_tip_3",
+      "staff_tip_4"
+    ]
+  },
+  "narrator": {
+    "id": "narrator",
+    "name": {
+      "mr": "मार्गदर्शक",
+      "hi": "मार्गदर्शक",
+      "en": "Guide"
+    },
+    "folder": "narrator",
+    "language": "mr",
+    "voice_id": {
+      "mr": "male",
+      "hi": "male",
+      "en": 5
+    },
+    "rate": 1.12,
+    "pitch": 0.975,
+    "style": "warm",
+    "volume": 0.93,
+    "subtitle": {
+      "show_name": true,
+      "colour": "4df5d3"
+    },
+    "files": [
+      "guide_narrator_01",
+      "guide_narrator_02",
+      "guide_narrator_03"
+    ]
+  }
+}

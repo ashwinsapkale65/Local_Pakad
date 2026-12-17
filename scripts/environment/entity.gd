@@ -9,6 +9,17 @@ var base_y: float
 func setup(kind):
 	key=kind
 	match kind:
+		"group":
+			for s in [-1,1]:
+				var n=Art.walker(self,Vector3(s*.39,0,0),0,"dev" if s>0 else "sahil")
+				n.scale=Vector3.ONE*.875
+				n.play("walk")
+				actors.append(n)
+		"smart":
+			model=Art.model(self,"props/focus",Vector3.ZERO)
+			Art.signboard(model,"GO",Vector3(0,.38,.06),.71,.41,"30ffbc")
+		"umbrella":
+			model=Art.model(self,"props/umbrella",Vector3(-.13,-.89,0),0,.51)
 		"ride":
 			model=Art.model(self,"vehicles/auto",Vector3(0,-.301,0),.62,.385)
 		"auto":
@@ -32,4 +43,8 @@ func update_art(item,clock,dt):
 		rotation.y=sin(clock*3+item.d*.27)*.73 if key=="coin" else clock*2
 		position.y=base_y+.951+sin(clock*4+item.d)*.122
 	for actor in actors:
+		if key in ["group","pedestrian"]:
+			var facing=PI if cos(clock*1.42+item.base)>0 else 0.0
+			actor.rotation.y=lerp_angle(actor.rotation.y,facing,1-exp(-8*dt))
+			actor.play("walk" if absf(cos(clock*1.42+item.base))>.23 else "idle")
 		actor.pose(dt)
