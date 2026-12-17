@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/story/chapter.gd" id="1"]
+[resource]
+script = ExtResource("1")
+number = 3
+title = "साहेबांची मीटिंग"
+english = "Pitch in the rain"
+opening = "Neela is stuck in traffic. A client needs forty trays today. Can you take the meeting?"
+main = "Leave early. Reach the meeting by 09:22."
+mr = "लवकर निघा. नऊ बावीसपर्यंत बैठकीला पोचा."
+optional = "side_3"
+weather = 3
+crowd = 2
+difficulty = 1
+events = Array[String](["boss","platform"])
+tasks = Array[String](["meeting"])
+prerequisite = 2
+next = 4
+reward = 250
+deadline = 562
+evening = false
+interchange = false
+festival = ""
+needs = "time"
+start = 495

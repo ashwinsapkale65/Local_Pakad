@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/story/chapter.gd" id="1"]
+[resource]
+script = ExtResource("1")
+number = 6
+title = "लोकलचा गोंधळ"
+english = "Change here"
+opening = "The direct service is out today. Rita has marked an alternative via Ghansoli on your ticket."
+main = "Change at Ghansoli and catch the Thane local."
+mr = "घणसोलीला गाडी बदला. ठाणे लोकल पकडा."
+optional = "side_6"
+weather = 1
+crowd = 3
+difficulty = 2
+events = Array[String](["platform","queue"])
+tasks = Array[String](["email"])
+prerequisite = 5
+next = 7
+reward = 325
+deadline = 576
+evening = false
+interchange = true
+festival = ""
+needs = "connection"
+start = 495

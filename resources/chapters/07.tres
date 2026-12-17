@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/story/chapter.gd" id="1"]
+[resource]
+script = ExtResource("1")
+number = 7
+title = "प्रमोशनची संधी"
+english = "Your pitch"
+opening = "Mira slides her chair to one side. Today you lead the meeting and present the team’s idea."
+main = "Arrive on time and lead two tasks. Office rep 18."
+mr = "वेळेत पोचा. बैठक व सादरीकरण पूर्ण करा."
+optional = "side_7"
+weather = 0
+crowd = 2
+difficulty = 2
+events = Array[String](["boss","signal"])
+tasks = Array[String](["meeting","presentation"])
+prerequisite = 6
+next = 8
+reward = 350
+deadline = 563
+evening = false
+interchange = false
+festival = ""
+needs = "time"
+start = 510

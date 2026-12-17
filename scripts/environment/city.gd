@@ -11,6 +11,7 @@ var crowd=preload("res://scripts/managers/crowd.gd").new()
 var traffic=preload("res://scripts/managers/traffic.gd").new()
 var runner_x=0.0
 var wave=""
+var station_titles=[]
 var signs=[]
 var trees=[]
 var shops=[]
@@ -159,7 +160,7 @@ func build_station():
 	station=A.group(self)
 	A.block(station,Vector3(0,-.144,-330),Vector3(59,.288,20),"d7b799")
 	A.model(station,"environments/station",Vector3(0,0,-330))
-	A.signboard(station,"कोपरखैरणे    KOPAR KHAIRANE",Vector3(0,5.62,-325.134),11.354,1.643,"201630")
+	station_titles.append(A.signboard(station,"कोपरखैरणे    KOPAR KHAIRANE",Vector3(0,5.62,-325.134),11.354,1.643,"201630"))
 	for s in [-1,1]:
 		A.signboard(station,"तिकीट    TICKETS",Vector3(s*8.258,2.978,-325.57),6.619,.704)
 		A.signboard(station,"CENTRAL RAILWAY",Vector3(s*7.912,5.6,-325.155),2.061,.391)
@@ -234,7 +235,7 @@ func build_station():
 	for i in [401,452,489]:
 		A.block(platform,Vector3(-3.411,1.546,-i),Vector3(.132,3.156,.151),"322945")
 		A.block(platform,Vector3(-3.411,2.571,-i),Vector3(3.221,1.281,.159),"ffbe21")
-		A.signboard(platform,"कोपरखैरणे\nKOPAR KHAIRANE",Vector3(-3.411,2.571,.099-i),2.926,.622,"151631")
+		station_titles.append(A.signboard(platform,"कोपरखैरणे\nKOPAR KHAIRANE",Vector3(-3.411,2.571,.099-i),2.926,.622,"151631"))
 	train=Train.instantiate()
 	platform.add_child(train)
 	train.changed.connect(func(_state): crowd.last=-999)
@@ -245,7 +246,7 @@ func show_platform(pf):
 		sign_text.text="%s    %s    •    PF  %d"%[train.schedule.display,train.schedule.destination,pf]
 	for board in gate_boards:
 		var n=2 if board[1]>0 else 1
-		board[0].text=("PF %d   THANE"%n if pf==n else "PF %d"%n)
+		board[0].text=("PF %d   %s"%[n,train.schedule.destination] if pf==n else "PF %d"%n)
 		board[0].modulate=Color("2dffbe" if pf==n else "d8dde8")
 
 func indicator(parent,p):

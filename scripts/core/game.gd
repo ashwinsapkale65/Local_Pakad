@@ -37,6 +37,7 @@ var menu_set
 var contact:MeshInstance3D
 var hud
 var audio
+var story
 var dialogue_director
 var home
 const Overlay=preload("res://scenes/ui/overlay.tscn")
@@ -80,6 +81,9 @@ func _ready():
 	dialogue_director=preload("res://scripts/audio/director.gd").new(self,audio.voice)
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("--seed="): seed_override=int(arg.substr(7))
+	story=preload("res://scripts/story/story.gd").new()
+	add_child(story)
+	story.setup(self)
 	choose(0)
 	reset("menu")
 
@@ -213,6 +217,7 @@ func bump(kind):
 	hud.tint=.28
 
 func pickup(_i,kind):
+	if story.live and kind=="umbrella": story.day.umbrella=true
 	dialogue_director.collect(kind)
 	audio.play_effect(kind)
 	hud.collect(kind)
@@ -232,6 +237,8 @@ func landmark(key):
 
 func finish(won):
 	passed=won
+	if story.live: story.resolve(won)
+	elif won: story.quick_result()
 	hud.finish(won)
 	dialogue_director.enter("result")
 	audio.play_effect("won" if won else "late")
@@ -263,11 +270,15 @@ func _notification(what):
 		if mode=="run": pause_game()
 
 func _unhandled_input(event):
+	if mode=="life":
+		if event is InputEventKey and event.pressed and event.keycode==KEY_ESCAPE: story.leave()
+		return
 	if event is InputEventKey and event.pressed and not event.echo:
 		match event.keycode:
 			KEY_ESCAPE, KEY_P: pause_game()
 			KEY_ENTER,KEY_R:
-				if mode in ["menu","late","won"]: start_journey()
+				if mode in ["late","won"] and story.live: story.resume()
+				elif mode in ["menu","late","won"]: start_journey()
 				elif mode=="intro": reset()
 			KEY_LEFT,KEY_A: command("left")
 			KEY_RIGHT,KEY_D: command("right")
@@ -295,6 +306,9 @@ func command(cmd):
 		rush.action(cmd)
 
 func _process(dt):
+	if mode=="life":
+		story.tick(dt)
+		return
 	var intro=mode=="intro"
 	dialogue_director.tick(dt)
 	if intro:

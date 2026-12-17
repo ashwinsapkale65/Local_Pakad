@@ -1,0 +1,1352 @@
+{
+ "ch1_opening": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9f158e5cfe3cb4bd517567b923216dd2908bbff10507c3bccc32bebb0ffe77b6",
+  "sha256": "880298abd2c8ec0782388fec28d2e79b17c0988624f768deda3a915a311edabf",
+  "seconds": 3.358,
+  "path": "res://assets/audio/story/en/ch1_opening.ogg",
+  "bytes": 27712
+ },
+ "ch1_alarm": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c04b5ac5ba906f1d023d4850c32958f99b1954466f1edae6efe4e0302d6463bb",
+  "sha256": "66e4cdc22ae1831ac52b086b11724b4bf134eda606b66103fe6ef625cf2ec668",
+  "seconds": 1.842,
+  "path": "res://assets/audio/story/en/ch1_alarm.ogg",
+  "bytes": 15108
+ },
+ "ch1_prep": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "73b9012e92155f5e8d545f68fa37187fe816e4458cb94a2c58866af2da3aad8b",
+  "sha256": "f080f264f774bce13a954f6ac278b81a5c4b06c4d44aed6fa49d3a9619df1765",
+  "seconds": 2.335,
+  "path": "res://assets/audio/story/en/ch1_prep.ogg",
+  "bytes": 17599
+ },
+ "ch1_route": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4aaccd3f163412136588d54919964284a397893b6910675b3af43798a9bbed44",
+  "sha256": "cdae2fb7c114eb5f15793b1d062b4e4f3702efe6f17fda5d9a9c1abb0b808d26",
+  "seconds": 1.405,
+  "path": "res://assets/audio/story/en/ch1_route.ogg",
+  "bytes": 13789
+ },
+ "ch1_side": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4e6124080d28a7642559c9e4621e2802738ee5955e6fef6413c08e321e26d81d",
+  "sha256": "27a8853335fcc23cb8aa7c2d98bedf60e3c1f251f2ebe361aa561e734b6b8928",
+  "seconds": 1.846,
+  "path": "res://assets/audio/story/en/ch1_side.ogg",
+  "bytes": 16777
+ },
+ "ch1_arrival": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "07ceb8aa1d5f21cb49ae3b25d959c4bb2fd75d3918a6004f673c81bc722d864c",
+  "sha256": "abc16d171e2d95fa269e87aecae65bcad42baef07aa74ee062b843227e5c730c",
+  "seconds": 1.432,
+  "path": "res://assets/audio/story/en/ch1_arrival.ogg",
+  "bytes": 12188
+ },
+ "ch1_office": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "28c59279fc88bb4ae98fd95efd6a611fb0c7bde6b2f48cec0932a860f41bae4d",
+  "sha256": "b28ddd75cc7f780293cd1c9202136aa0f4596e7e804a4c8fa552bce3cf1e9ce5",
+  "seconds": 2.334,
+  "path": "res://assets/audio/story/en/ch1_office.ogg",
+  "bytes": 17096
+ },
+ "ch1_lunch": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "62257dc1385833b06e960dead4700bcd9146764d1b6fc2ef8f9b0ecd13babb68",
+  "sha256": "6d66d1648ae530269e6e4a52ceaaf7c45a6731cb2d43d45d0c13cad46860b418",
+  "seconds": 1.838,
+  "path": "res://assets/audio/story/en/ch1_lunch.ogg",
+  "bytes": 17788
+ },
+ "ch1_close": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b6e0e021ce9d94e1ef210147a58e9a056d55fb8d98d62e32b88821368c0154d1",
+  "sha256": "7906a1ac4de00d682e98993c842f9d00593bf5c50ef8388225d1890b00cde689",
+  "seconds": 1.445,
+  "path": "res://assets/audio/story/en/ch1_close.ogg",
+  "bytes": 12248
+ },
+ "ch1_summary": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "592f4bf5582026629abb053bb9a2014908b2c49a2968ba01b2dd14ed164770c6",
+  "sha256": "aa8d16190c78990b7c3b0f454415ad44339ed0ac55d36f859a39fb7d5bbed302",
+  "seconds": 1.742,
+  "path": "res://assets/audio/story/en/ch1_summary.ogg",
+  "bytes": 15788
+ },
+ "ch2_opening": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "45cd65ed07421d43e0c7e5125d640fb0ea20f4cde395f11db3f927292cd2ce3c",
+  "sha256": "9d469d7f5c485f23e95b32fdddd8f549f99963214adb5559a97cc40df97b06e4",
+  "seconds": 1.322,
+  "path": "res://assets/audio/story/en/ch2_opening.ogg",
+  "bytes": 13352
+ },
+ "ch2_alarm": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f1c8a17cb1c5028a3e11f0292dadc1f9cb07d23a0555f90f243bbd72023cc888",
+  "sha256": "ebe3cc4f46167584939b060888953b8cde59af531bd9366eb30e0d523ff4625e",
+  "seconds": 2.082,
+  "path": "res://assets/audio/story/en/ch2_alarm.ogg",
+  "bytes": 16023
+ },
+ "ch2_prep": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "ceddbd9cf30439a7d223daaaef3c171aa0d4083cff953ac16b21aa83f5412a03",
+  "sha256": "46a937df2a408a070b0027a3883f57b4c37c17e0161b81d8ea4106c1d681cbd9",
+  "seconds": 1.338,
+  "path": "res://assets/audio/story/en/ch2_prep.ogg",
+  "bytes": 11729
+ },
+ "ch2_route": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "98f47689df3c0fd68c69139edeb0dda9bec40969c07daf0ed2a9b136942106b5",
+  "sha256": "1c7437cb02721e142573bc179ed12e25b3340506d9bd4473730384d0315c91e7",
+  "seconds": 1.357,
+  "path": "res://assets/audio/story/en/ch2_route.ogg",
+  "bytes": 11939
+ },
+ "ch2_side": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "721e3cc3dd65ab49dbfddd8dc99342837ffc3c18eb752d31c31feeaa19992634",
+  "sha256": "892ad75e9a60b387f877795f93334f264c8bd6d0a10dc33362280087e2c16ec0",
+  "seconds": 1.456,
+  "path": "res://assets/audio/story/en/ch2_side.ogg",
+  "bytes": 14111
+ },
+ "ch2_arrival": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "1a1c9af928fb4b41265badd51f385caa3d376400fc24bec50fd5210493329742",
+  "sha256": "1d365f37de54f9b274f3a6067cdf1d4cf60ad59d83fbeb3db24380b2fc28df84",
+  "seconds": 1.979,
+  "path": "res://assets/audio/story/en/ch2_arrival.ogg",
+  "bytes": 15255
+ },
+ "ch2_office": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "08d8da6b4dcc294195a3dbbb60c4cf255cd24386a19aaca92044d63697e0b0d5",
+  "sha256": "e79c7d3a5205eb0946c77fbe5ca83fce4a077782bc3346b5c0c3d1bd99b5e9d9",
+  "seconds": 1.668,
+  "path": "res://assets/audio/story/en/ch2_office.ogg",
+  "bytes": 14262
+ },
+ "ch2_lunch": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "5060d8e8b2ebf214761f81f3f33fcbfa9c2e4d5b9bdf3da11fd7769130d21f7b",
+  "sha256": "692bfdae4b1c6ba7c4e478e3f6da25339b3035638d19f104908897b0ca8de13a",
+  "seconds": 1.086,
+  "path": "res://assets/audio/story/en/ch2_lunch.ogg",
+  "bytes": 11356
+ },
+ "ch2_close": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "091cf6aae17f72fbc0cbade08025ceab322b725392894448aeeaaa9a8fbbee21",
+  "sha256": "05d50430662b6790b1f291d9cd362c628ada974a91f79825a63f981b16d57e3e",
+  "seconds": 1.767,
+  "path": "res://assets/audio/story/en/ch2_close.ogg",
+  "bytes": 14249
+ },
+ "ch2_summary": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c2736915eb47ffd0cfbde8bb3e3c1a5a706c33cc8783504109a4f42a3c93b189",
+  "sha256": "a01d1244fc703b651f4d7097e17a090b5fe12c688a10b69204cf4a1c691ab6de",
+  "seconds": 1.81,
+  "path": "res://assets/audio/story/en/ch2_summary.ogg",
+  "bytes": 16916
+ },
+ "ch3_opening": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e9e0d9dcee42d6fe3768c1d1c5f30c9687b4415d37fdccbd5a1eab0f873102ad",
+  "sha256": "e2ebbefc6e59a3d6c2c99f521206adbbb596208d31249c1a622f34bf19f6e239",
+  "seconds": 1.718,
+  "path": "res://assets/audio/story/en/ch3_opening.ogg",
+  "bytes": 15982
+ },
+ "ch3_alarm": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "5f68c9ed45ba2dc081c86a940e7068fd17c88638deecf40fde7bcdae02703bf2",
+  "sha256": "a918732ee08d7020af9849f39d742e7889cd81ec6638eaef767e94321239bf67",
+  "seconds": 1.464,
+  "path": "res://assets/audio/story/en/ch3_alarm.ogg",
+  "bytes": 12939
+ },
+ "ch3_prep": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "bb35ceed6e7afc605ee0c6eb8eed3fc9180a8a35905869b377f0acf108be8908",
+  "sha256": "09164d643dfeb1cf995f24dab487a1da09107ac04e068f75e7da858b913d734e",
+  "seconds": 1.969,
+  "path": "res://assets/audio/story/en/ch3_prep.ogg",
+  "bytes": 15422
+ },
+ "ch3_route": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "0bea1e60af840b1ed72b36f0d812995914cf179b451fe865ad8a806310391d6e",
+  "sha256": "330d9ba9522af76092603603222c3b8fb6faf932674ce66db789c42109bae575",
+  "seconds": 2.102,
+  "path": "res://assets/audio/story/en/ch3_route.ogg",
+  "bytes": 16683
+ },
+ "ch3_side": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "d4574aa824c8929aab0bc7605b298075bba5b2ef80ce53d60812eedca3a6c4f6",
+  "sha256": "27ea13e562c9e9509ac770aef3b2abeba32cc6fb46d3344b4e746829c311ef07",
+  "seconds": 1.484,
+  "path": "res://assets/audio/story/en/ch3_side.ogg",
+  "bytes": 14573
+ },
+ "ch3_arrival": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f853f59f1e07e071ec69678aefa8874ae350c7558d607f4f4cf4e59110ff619a",
+  "sha256": "0f8aea52c4a3830fa0773ac5765fdca60aa13110f17a5ab3c470cf525398b5ec",
+  "seconds": 1.633,
+  "path": "res://assets/audio/story/en/ch3_arrival.ogg",
+  "bytes": 13816
+ },
+ "ch3_office": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9bb9bad24d3ce98711aafd0905cf030921909c91a69472ba7d51d7c36cbf8e09",
+  "sha256": "f122bd5afc281e316a98835b0a54aa39def5e8e993f2c707a299967ac8f6a03f",
+  "seconds": 1.806,
+  "path": "res://assets/audio/story/en/ch3_office.ogg",
+  "bytes": 15203
+ },
+ "ch3_lunch": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e969b3c0a52420e98b5c2baa0e303dd948a3bf8d3d60fb361cba00d532d15ba8",
+  "sha256": "632a58775b434a4745189f25d66ef5bfdba11acbd4ff90f0e8375ae83ad37f16",
+  "seconds": 1.44,
+  "path": "res://assets/audio/story/en/ch3_lunch.ogg",
+  "bytes": 13772
+ },
+ "ch3_close": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e18be223f9d0d2f3cc54220b7970faba1e9ba8eb23b2b3caf6d117c34d25b0d4",
+  "sha256": "26c1f7a6e8674962975ad0232a55299650b0ad449f383e9096d4097703ac330e",
+  "seconds": 1.393,
+  "path": "res://assets/audio/story/en/ch3_close.ogg",
+  "bytes": 12272
+ },
+ "ch3_summary": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "422d80781efcc519af37937fe06826eaf92f753ecfdaec3b04a2a5c9dce1a9b0",
+  "sha256": "a79de6727f42a92a56248e212e8cfea98b67a2e5bf4253c1dbdd3f70c825fcf6",
+  "seconds": 1.45,
+  "path": "res://assets/audio/story/en/ch3_summary.ogg",
+  "bytes": 12976
+ },
+ "ch4_opening": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "faad32fdcbfa5a806614a52435c4c16a974a1cb17e61a3add6a95b0a91642c8c",
+  "sha256": "e770b2b26c9fd86cfa462acf3656cdab99111af20919b4002565c3c7a9970870",
+  "seconds": 1.76,
+  "path": "res://assets/audio/story/en/ch4_opening.ogg",
+  "bytes": 16840
+ },
+ "ch4_alarm": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "50b42fa070d94e6ad44335fefe0e2fd3e5ac75381e7db8e39e218aafe7d0caf6",
+  "sha256": "1a56b69a8a5db136de9716d1509a2cbbed38fe3b37e67d33255ca287c0e2a00c",
+  "seconds": 1.527,
+  "path": "res://assets/audio/story/en/ch4_alarm.ogg",
+  "bytes": 12411
+ },
+ "ch4_prep": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "052c668c3c7cda85974ff09b71cd753a92d5227a9e234cdff8e415a204258a64",
+  "sha256": "63cc91cf8dfa1d9b3c1b5d9bf2a40cb4d41730386382ca8bb0922117e1599119",
+  "seconds": 1.54,
+  "path": "res://assets/audio/story/en/ch4_prep.ogg",
+  "bytes": 13371
+ },
+ "ch4_route": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "5a76cb6405376aceae7931677d7bdaf6cf210849e0802401d6706e47646cf548",
+  "sha256": "fb3e2fcd77f0a9dcd0e9e1c88f91a2ac06418be9e174762da91ef6e245d071ad",
+  "seconds": 2.114,
+  "path": "res://assets/audio/story/en/ch4_route.ogg",
+  "bytes": 16575
+ },
+ "ch4_side": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "27e737abc17769e4c650ff66546f5253e13f0634fc2ca441603e98b391747e05",
+  "sha256": "5f6872798c93f1ca2974219418e6952d9d91a44f823b1065e4c6385df340658e",
+  "seconds": 1.193,
+  "path": "res://assets/audio/story/en/ch4_side.ogg",
+  "bytes": 12526
+ },
+ "ch4_arrival": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "5f737710ce7dfc1ddea51b02fcd68bfe1060456288261a011244a5a1d03d1cba",
+  "sha256": "f8e75c06becdbf031296585a56a5e08ed259c6d0904240fb385d45c7cc5f4496",
+  "seconds": 1.592,
+  "path": "res://assets/audio/story/en/ch4_arrival.ogg",
+  "bytes": 13667
+ },
+ "ch4_office": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "87e5ae378322f4674893792c2a5c3dc7713da4e59cef6a3e723fb90e0dd94406",
+  "sha256": "40eaa63252a431b6b3b705461ede04ac2052f7029ba7ae946282fa6113c7a312",
+  "seconds": 1.415,
+  "path": "res://assets/audio/story/en/ch4_office.ogg",
+  "bytes": 12209
+ },
+ "ch4_lunch": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6d2ac0a9b909bd07f204e11d29851f83e8116859fc32281972cefd2ef6225dbd",
+  "sha256": "2ca737836e8d8fe54f6e1d26c1f0cb03320dc34f6bd998028ea6308057f70749",
+  "seconds": 2.064,
+  "path": "res://assets/audio/story/en/ch4_lunch.ogg",
+  "bytes": 18284
+ },
+ "ch4_close": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4118b7d7a6f07ee09d8eea751eb7c25bd5afaa7c4efca8e9ddc0c7aab769e0ef",
+  "sha256": "163c6857eaa7d744371f32724f960eae034c483036923e1f7c1497361abd54db",
+  "seconds": 2.159,
+  "path": "res://assets/audio/story/en/ch4_close.ogg",
+  "bytes": 16186
+ },
+ "ch4_summary": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a071d87c4f018677a1618dcec85f485e4c679374d4257edb99f6fb50d1c61d12",
+  "sha256": "f51540a855ffeb0e0826bef465f83580b8fa51ea79787ca944c8de41f124c7d6",
+  "seconds": 1.52,
+  "path": "res://assets/audio/story/en/ch4_summary.ogg",
+  "bytes": 14582
+ },
+ "ch5_opening": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "d6c3a4de9a986f7c443d1c29d4784b12c3c729927afbd9db93aa916f8f0dec86",
+  "sha256": "cb6fdcdb27a2d3c95ef3ecc5d6c8506cd0f2d57d1f1626224af97696422d4764",
+  "seconds": 1.727,
+  "path": "res://assets/audio/story/en/ch5_opening.ogg",
+  "bytes": 15769
+ },
+ "ch5_alarm": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "651b72b5ae23e11c4bd87857de051780aa18b38f22a0dd915c4a17628b9fab38",
+  "sha256": "80ade6ef2d1f11a7517abd55dc7ebbbd6b3eefa0e277d1ec70f4565a2114d445",
+  "seconds": 1.451,
+  "path": "res://assets/audio/story/en/ch5_alarm.ogg",
+  "bytes": 12266
+ },
+ "ch5_prep": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c9fd9d52288e024e8dd319273ad839aebf6e6d9bdec5813bec974ec9b60b7d4c",
+  "sha256": "0760c26d81b0ca918edbc5e4c36a96f92eaa4a9743776b1d63dd5b31c68cb8dd",
+  "seconds": 2.145,
+  "path": "res://assets/audio/story/en/ch5_prep.ogg",
+  "bytes": 17392
+ },
+ "ch5_route": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "2ae25d163685aad0d74600f9837c33699d68cdefe8f2662c3007a0400cdc08cf",
+  "sha256": "925617d17f7996774b210def7b1952f31ae1bf118bcd2b8ebaa23a35b0544eec",
+  "seconds": 1.479,
+  "path": "res://assets/audio/story/en/ch5_route.ogg",
+  "bytes": 13335
+ },
+ "ch5_side": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4ae159192b7b7c99ca8d7cd933a65c58acdd183cb7b2f27c26c65ca16d14e80d",
+  "sha256": "09d762771fcd9e30110e1c20b325f434c7e73f5777f4d91290161e6b8a36242a",
+  "seconds": 1.526,
+  "path": "res://assets/audio/story/en/ch5_side.ogg",
+  "bytes": 14112
+ },
+ "ch5_arrival": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "63c19cf3dc0fedcfd5bc1c7c7f30f31c657222d84d3272a58f3dc5074a2280d5",
+  "sha256": "6abbd5d544dc14accd4cbf892ede67122ddaac95fe4fcc7ed37bd0de8c15108e",
+  "seconds": 1.437,
+  "path": "res://assets/audio/story/en/ch5_arrival.ogg",
+  "bytes": 12200
+ },
+ "ch5_office": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a307ce722ab671f451a53ad9fbc9eb20ae3e37b932c16b0726054a2f0d86540c",
+  "sha256": "2e2a0c48b8872f13766c0d7f182e71168f745df0a2592f4f4baa02ad85b8323b",
+  "seconds": 1.606,
+  "path": "res://assets/audio/story/en/ch5_office.ogg",
+  "bytes": 13044
+ },
+ "ch5_lunch": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "7a4e9f9cd70e7dc24e0aadb347a0aa72a562529047233c6eb8b987942de4b288",
+  "sha256": "3b6cd60c2dc512fe4f9f2bade85b022f92e125982ab78c3f2648a000fdea6f79",
+  "seconds": 1.677,
+  "path": "res://assets/audio/story/en/ch5_lunch.ogg",
+  "bytes": 14599
+ },
+ "ch5_close": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9c361cb19b6719f9b28bbf8c71875af36b914c57ab7cc0fc917e2ae763f81ae7",
+  "sha256": "4e1c79008af0af8e20af72be9e037237ce931dca8135653e27dee7502fc1eb50",
+  "seconds": 1.874,
+  "path": "res://assets/audio/story/en/ch5_close.ogg",
+  "bytes": 14892
+ },
+ "ch5_summary": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "34569ab702fe102bd1b5e8cd8b2e921b14f0092417b8e5029271dcf0d126c458",
+  "sha256": "fcabba0fd641b5dccb0de41a17a871d2410d25361a30aa320ba72b28e683c5f1",
+  "seconds": 1.155,
+  "path": "res://assets/audio/story/en/ch5_summary.ogg",
+  "bytes": 12324
+ },
+ "ch6_opening": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "0635fcce5f0a93b12bc3bb67a8838a8a4ea03427a8bd4d3ef9104fc2facc6193",
+  "sha256": "6c4f70a57a64ce5b3d8801bfb1f77f6a1b27f7c9ce3d350885935850698b99fe",
+  "seconds": 2.553,
+  "path": "res://assets/audio/story/en/ch6_opening.ogg",
+  "bytes": 21405
+ },
+ "ch6_alarm": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "431c90832298fd9e43ff7e9f3ceaad8285d0d6d6ed8c47186ef0617cb5eccd26",
+  "sha256": "ad1406ab22021b167a57aa87b149fb92bc36b045b381554fdd9f538323ffc0f2",
+  "seconds": 1.729,
+  "path": "res://assets/audio/story/en/ch6_alarm.ogg",
+  "bytes": 14550
+ },
+ "ch6_prep": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "7dc1cbf1d0b964234ca57818fc2adc07be97c888392ffcad8189d18bd6c4bafd",
+  "sha256": "84f70fa4fc05c9170f71194681fa3b116fedb1574321fe180ce0f23d99b98e1e",
+  "seconds": 1.35,
+  "path": "res://assets/audio/story/en/ch6_prep.ogg",
+  "bytes": 12010
+ },
+ "ch6_route": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e24c04ecd7088d4791dcfb57d9c9667ec65701e400f9d09185dd299874384472",
+  "sha256": "6dcf99b2edbfe91e11a5a015a912b11f2e4ee13aec8998620629254af9ae5235",
+  "seconds": 1.467,
+  "path": "res://assets/audio/story/en/ch6_route.ogg",
+  "bytes": 14127
+ },
+ "ch6_side": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "36572fcd1f3fa7f30638c9645f4d8784c4392a54f6322794fca5e9f2b25a543d",
+  "sha256": "b2a60b708cbbb05f6bb13ed2af75454a305d0f8fa43653d6e5a42c170c07a2cf",
+  "seconds": 1.946,
+  "path": "res://assets/audio/story/en/ch6_side.ogg",
+  "bytes": 16910
+ },
+ "ch6_arrival": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "ae8b77c1c950a04470e9caa1452881b882ecc7a5510027a0079096b7a2d101ab",
+  "sha256": "673b23ee4db61c98ec7dfaba2723710e9f11ec160c6d289581020e4637b2f534",
+  "seconds": 2.057,
+  "path": "res://assets/audio/story/en/ch6_arrival.ogg",
+  "bytes": 16077
+ },
+ "ch6_office": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b2bb99fa270493cc4ef09662f27c8ca8c9482649fac9f50b6cf34764d2d9bb6e",
+  "sha256": "65ea24c29ab1de36d8ae40b5cf289f747849db3ea1e30f172a8b832ef72e6814",
+  "seconds": 1.238,
+  "path": "res://assets/audio/story/en/ch6_office.ogg",
+  "bytes": 10855
+ },
+ "ch6_lunch": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "d6a37aaaa3dfefed1503ece949954cdb3b0db92cebe3a4dcc168884b714cb90f",
+  "sha256": "db33754a2481095090e154404f1def3f7586f6fb2408436c13e4bf1671c9b081",
+  "seconds": 1.688,
+  "path": "res://assets/audio/story/en/ch6_lunch.ogg",
+  "bytes": 16269
+ },
+ "ch6_close": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b6c450e291f3fe85507f783f9effebba472a43b2fa9cfaff7493589d75adca41",
+  "sha256": "44a11497e57a677286e6b92c5eb82c3c72610b813bed0b8c390a26d58e10b2e0",
+  "seconds": 2.091,
+  "path": "res://assets/audio/story/en/ch6_close.ogg",
+  "bytes": 15912
+ },
+ "ch6_summary": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "162c3533c2917750d8bac13a061787d167e40fa89414af7aaf4c3c4e9c78730d",
+  "sha256": "ccf052f8bbb7d79cf0f8175c2146f9986f6365886017b36b8d6e8490f530f95c",
+  "seconds": 1.712,
+  "path": "res://assets/audio/story/en/ch6_summary.ogg",
+  "bytes": 15131
+ },
+ "ch7_opening": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f28e4aa0fbf7944c739640efc21f8478f326838fa939607f59c4bfe039d5ac61",
+  "sha256": "280b224e9b4ae8fab0a098b77b53af82150be7ae77ba26b187ba3ca872ba50d6",
+  "seconds": 1.7,
+  "path": "res://assets/audio/story/en/ch7_opening.ogg",
+  "bytes": 14938
+ },
+ "ch7_alarm": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "17fe183cf2117bc92107b0a058ad897aeafaa0d1411a5df5a6214e4bd942da29",
+  "sha256": "13b0568a7a8c64fa259050d6274ebd87fc9c3f1bdd0e2014d223797bf81b4543",
+  "seconds": 2.335,
+  "path": "res://assets/audio/story/en/ch7_alarm.ogg",
+  "bytes": 17835
+ },
+ "ch7_prep": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "7873071916d82b499d04583f669406653fbc74d61a13f57effc9a7414f29f649",
+  "sha256": "54fbc22eafffdc3f5753acd2b3025023a3af78ecb7d3297ccbf7a2cc55672eb5",
+  "seconds": 1.284,
+  "path": "res://assets/audio/story/en/ch7_prep.ogg",
+  "bytes": 11309
+ },
+ "ch7_route": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "02037a1665b46de33f6fe81f6e615452da492c33bcd3c11e226a01702c46faab",
+  "sha256": "1d6830b46b0c57a54901a36f5c628207c392789791289226e9ff2cbd9360254c",
+  "seconds": 1.342,
+  "path": "res://assets/audio/story/en/ch7_route.ogg",
+  "bytes": 12323
+ },
+ "ch7_side": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f8cbf397031b4f7e0f3619a8729dcb18aeb13f11486c8fbb7acc8fd2afc0683c",
+  "sha256": "d6ee08f2510cb73fefbbf10f88df5f9a1dc70f2cdd1132c8755d9bc6a73b9cfa",
+  "seconds": 1.494,
+  "path": "res://assets/audio/story/en/ch7_side.ogg",
+  "bytes": 14451
+ },
+ "ch7_arrival": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f9f621e56a4a52f186090d33822bc2567ec214fa8ba9c326f5706920608ccb4f",
+  "sha256": "ce4003253cb0b4f6182974ba99648a34387b53451bcfa13e807a3df359bc5afd",
+  "seconds": 1.483,
+  "path": "res://assets/audio/story/en/ch7_arrival.ogg",
+  "bytes": 12101
+ },
+ "ch7_office": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9b857e873183cc9d9146dedd166fc83861ac50ecedb84840ee6b9a43c99bf9f0",
+  "sha256": "0817e4eed340a68e1949e6eaacd7468568381372f891de79ff3cb858db7d2dd1",
+  "seconds": 1.575,
+  "path": "res://assets/audio/story/en/ch7_office.ogg",
+  "bytes": 13037
+ },
+ "ch7_lunch": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "2ffe7b8e9fc3352c35d3aae959a79e480c824a0a052f1f15bc328780f706de1d",
+  "sha256": "732c72fb29fa323a33ce43f1fc57daa4fbaf1f5b280245e91928154744e2929c",
+  "seconds": 1.784,
+  "path": "res://assets/audio/story/en/ch7_lunch.ogg",
+  "bytes": 16047
+ },
+ "ch7_close": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "907a2e4f5ede20b5aa255087e59f3d061ccab8bc4e57672a2b2313d10b6c58f9",
+  "sha256": "9eb84f56e08c0dd0fd2e364aab5c9f33ce283a55dc1503cff9f97b325c7f94c9",
+  "seconds": 1.742,
+  "path": "res://assets/audio/story/en/ch7_close.ogg",
+  "bytes": 13986
+ },
+ "ch7_summary": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "0b394004fd91cd83dec189cfef3a5c325b40ee2fbb16f043fe4b4454bbbd29eb",
+  "sha256": "ed4c01dce3fa61ed13ad3574f3b8a2cb6bb21d5d2401fe0ce78aaab6c9027c71",
+  "seconds": 1.584,
+  "path": "res://assets/audio/story/en/ch7_summary.ogg",
+  "bytes": 14555
+ },
+ "ch8_opening": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "13db49de8fd5ea52688508b14c7f9ef0555d2763983f1d042ec1bb7451af42ac",
+  "sha256": "6826193eae7e4e2840a891681b22137396614ea951015270933f9d33f4e96d19",
+  "seconds": 3.266,
+  "path": "res://assets/audio/story/en/ch8_opening.ogg",
+  "bytes": 25546
+ },
+ "ch8_alarm": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "fd0281bcb91716317682d495eb914cc568aef79afd8ead062e66ee0606326ec7",
+  "sha256": "e0dc82df42d3c2a4f455fab4bd6ecab0e1d1aac19e9c7d6ca2e4675687192299",
+  "seconds": 2.701,
+  "path": "res://assets/audio/story/en/ch8_alarm.ogg",
+  "bytes": 20126
+ },
+ "ch8_prep": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e44e41c53de63c9cbe77b7777bda3fe2b4d666d5d763d5a19847260f08baa4d2",
+  "sha256": "ec1ae81fdcae19db7f0aef94e8b37f3e3c0085d63b99230b460932244b96f164",
+  "seconds": 1.565,
+  "path": "res://assets/audio/story/en/ch8_prep.ogg",
+  "bytes": 13792
+ },
+ "ch8_route": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "69024df77ee0bea38d61f006d8aaadefdf0c7ab67bd37bd46bf7967054bff3f0",
+  "sha256": "06b0f3d39feff65c61bd6203c1fd165dc511308ebec87b426653e1dfef90e676",
+  "seconds": 1.772,
+  "path": "res://assets/audio/story/en/ch8_route.ogg",
+  "bytes": 15876
+ },
+ "ch8_side": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "8969dc7aef36c7218cb9ae04a6473a880077d05485ba6e6a92a6a898b3d6ad86",
+  "sha256": "04f9205406103ea0f07a47a5e4fa4b7566fb093a172403cf253bea64e00d3fbf",
+  "seconds": 1.419,
+  "path": "res://assets/audio/story/en/ch8_side.ogg",
+  "bytes": 13288
+ },
+ "ch8_arrival": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "5a0296bf9edf46c7b4358aa245f37b6b7f49945fced3555b60ba2011bb59cf60",
+  "sha256": "ab57c4c014c32a0dd864f4082a3d20dc15c87acaf5dfb0f51834e8293676b9ac",
+  "seconds": 1.579,
+  "path": "res://assets/audio/story/en/ch8_arrival.ogg",
+  "bytes": 12809
+ },
+ "ch8_office": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "bbe27f56a8030a5abdc0275d556fbe8587ba0da3ba8ac94500adb280f0b7c700",
+  "sha256": "6cfee1d845546159c49a42fe5710ac6a1e6cfbc336dbadb0b33f6d8da8a36db2",
+  "seconds": 1.638,
+  "path": "res://assets/audio/story/en/ch8_office.ogg",
+  "bytes": 14652
+ },
+ "ch8_lunch": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "44c4936fefbfb6d4bec6d558bf25c88a7206bb4efecb72eadf51d6d6a9e4b837",
+  "sha256": "eaa8b56a02716263a31ec07b2baaf5afa471f8dfee17e725443be58b6542c936",
+  "seconds": 1.271,
+  "path": "res://assets/audio/story/en/ch8_lunch.ogg",
+  "bytes": 12812
+ },
+ "ch8_close": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e7af3c51efe168426691227b1d346ec612121322087afdadba221656ca03d081",
+  "sha256": "fe8ad07353b7fe3b2fe025f51975ee056b69f3b840e7d748212e9f1f63975176",
+  "seconds": 1.308,
+  "path": "res://assets/audio/story/en/ch8_close.ogg",
+  "bytes": 11496
+ },
+ "ch8_summary": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e9d1133ed51036174f5d5c6aabc01d18407720c910c81496f823111d66354187",
+  "sha256": "6f3210990c0e2d0ff01c61d4b27b56488a9fa9d842265502a75f20bf86e4b54d",
+  "seconds": 2.653,
+  "path": "res://assets/audio/story/en/ch8_summary.ogg",
+  "bytes": 20521
+ },
+ "ch9_opening": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9542ac2389eb795e97bc367de0ab69efc8629af205b735b7fca9e4e4e117c7a6",
+  "sha256": "2fc89648dadc5a50b92afedc0d7ac8e38489482c068923f379ad40886bad055a",
+  "seconds": 2.342,
+  "path": "res://assets/audio/story/en/ch9_opening.ogg",
+  "bytes": 20575
+ },
+ "ch9_alarm": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "10f233bad1717e753ea2c19941a21dffba206e43463bc162f2cb3d525399c837",
+  "sha256": "d515268f0561f64c43f3ddc99e9da8bfb2a9ceaebdd2208915b796fbb9ad5fcb",
+  "seconds": 1.464,
+  "path": "res://assets/audio/story/en/ch9_alarm.ogg",
+  "bytes": 12455
+ },
+ "ch9_prep": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f256bb41f16f6b5707a5c216278d4c4e22b5d2f859c2efd97d2e497cd5ed4c81",
+  "sha256": "aae590eb6104dab8027ae521cdcfedde218e8ee9967ab68841f13783348db882",
+  "seconds": 1.54,
+  "path": "res://assets/audio/story/en/ch9_prep.ogg",
+  "bytes": 13564
+ },
+ "ch9_route": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "53f33f79f9ccb477792badfec89662ba87fc372244e82d33860294920f4ce04e",
+  "sha256": "270592b7889395dd1364a1ef3c9a84086a59bcc2b63a1742bebcabb164e1ed2d",
+  "seconds": 1.467,
+  "path": "res://assets/audio/story/en/ch9_route.ogg",
+  "bytes": 14822
+ },
+ "ch9_side": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "037e2d0082a77f5db30941cc719fb1b99d6072c8827528d5d6a0f3dfef80aa44",
+  "sha256": "ab79993e1430d89e19a08a30c3f044d0c1ad4fd6a51ee4257423fc385dd0c58c",
+  "seconds": 1.378,
+  "path": "res://assets/audio/story/en/ch9_side.ogg",
+  "bytes": 13049
+ },
+ "ch9_arrival": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "358284e87503b404bd3d0c7c693c8a65ed52b20f643028e484581fa7106af4e0",
+  "sha256": "427d5d34628e1355930df184eb994635bef68b8e0e4617367297b4f02e863dab",
+  "seconds": 1.406,
+  "path": "res://assets/audio/story/en/ch9_arrival.ogg",
+  "bytes": 11857
+ },
+ "ch9_office": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "543da6901368a84d5c19b935743eb5bbfb7893bf7f3c04834efb1a9e50ee3eb0",
+  "sha256": "bb4000cb73d03ce1a1ae24e3699fe04c839bb78e1e69bfad3062a76214f7243e",
+  "seconds": 2.051,
+  "path": "res://assets/audio/story/en/ch9_office.ogg",
+  "bytes": 16015
+ },
+ "ch9_lunch": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9d0fec36462eafa7e6f091a2092980d32413cfd7f4e9938b15a365a3196cdc9d",
+  "sha256": "7af03e39c2883349432e428249d9244142331a160a661410653990898edfe7fa",
+  "seconds": 1.742,
+  "path": "res://assets/audio/story/en/ch9_lunch.ogg",
+  "bytes": 15479
+ },
+ "ch9_close": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "65f3fb0b5297e297200acf260fc5800ea6c61c6d68dd3b88ef3b5a8562eed6f8",
+  "sha256": "97c6e29f5c9e5dbfc5e8432fd3adb88389a9d5a00e55b727bcec04c58529b767",
+  "seconds": 2.069,
+  "path": "res://assets/audio/story/en/ch9_close.ogg",
+  "bytes": 16606
+ },
+ "ch9_summary": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "d4e341786733685d0f651dc2a684ca367aeacdd838661b02e41a3dfdc5fda024",
+  "sha256": "3eb92183cad85f86da01ccefdfee62f7ae6bc675df3a0b9ae8997b72f240ce6f",
+  "seconds": 2.593,
+  "path": "res://assets/audio/story/en/ch9_summary.ogg",
+  "bytes": 21608
+ },
+ "ch10_opening": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "05c49221ff3c2b1f24cd4d2d871917aefcd142314d5f9eaccf03c22bfc903274",
+  "sha256": "9a2eb41a2b35d3c223d7a401918108cdc7dd32382929654107f59d41e8f2b582",
+  "seconds": 1.858,
+  "path": "res://assets/audio/story/en/ch10_opening.ogg",
+  "bytes": 17360
+ },
+ "ch10_alarm": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "55c288d1f13f68ef26c3189d1e723223c756084b3624aa39a7e568354be213d3",
+  "sha256": "04f7800be68f319bffdc47789dddbb3122d9831dd326dcdcbfcfee65772c78db",
+  "seconds": 1.666,
+  "path": "res://assets/audio/story/en/ch10_alarm.ogg",
+  "bytes": 13494
+ },
+ "ch10_prep": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "061c5539efae19cce8e4e0b173b911e532acf601d58968b33f878d2191965e57",
+  "sha256": "4edf6b3a20bc363774ecfeda29033a2e2134d53ebefdfaf8c00263d1ac4816bc",
+  "seconds": 1.742,
+  "path": "res://assets/audio/story/en/ch10_prep.ogg",
+  "bytes": 14833
+ },
+ "ch10_route": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f324c08a389b26ad487609a56638e2571f28331e7eabefd0db258cde8c5ef29c",
+  "sha256": "f970d0cd7587082f6c898098b8d51a90ae315b654c861563cbdf024a71ce36a6",
+  "seconds": 1.344,
+  "path": "res://assets/audio/story/en/ch10_route.ogg",
+  "bytes": 12160
+ },
+ "ch10_side": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "bfb162d07c80aed7bb7fd39a87f251a6b67629a14c91f1f0f6e202d097c402b6",
+  "sha256": "7be1345878a460ad50bc645f3cd277d81f794fcc92c8bb6a0e1952df06ecf162",
+  "seconds": 1.322,
+  "path": "res://assets/audio/story/en/ch10_side.ogg",
+  "bytes": 13295
+ },
+ "ch10_arrival": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "d833b2b02cbd532d245555855826252a11906bd6333dba9f7006ad648588f0fe",
+  "sha256": "157dc5f289ed22554204ffc5298f39917971f66c4f15108085a01723152242d6",
+  "seconds": 1.573,
+  "path": "res://assets/audio/story/en/ch10_arrival.ogg",
+  "bytes": 13171
+ },
+ "ch10_office": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "1696e25d0a61be9310f94f2c1908fa4ec356ca270931bfa7bf6408967ddc74cd",
+  "sha256": "b95b9c59ee91dd6c6cc5b44cbb3f3a8337643c14fe1fec9fd0a0b2a5b0161b61",
+  "seconds": 1.738,
+  "path": "res://assets/audio/story/en/ch10_office.ogg",
+  "bytes": 14368
+ },
+ "ch10_lunch": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "5e6088a4250b9c65675fe8cbcf0b39d5c9dfc03dfa9a5859f04a33b011f9e83b",
+  "sha256": "313b04eed8a6431569946acebf4c62f83ea8f96307fa0009acf896e080a36286",
+  "seconds": 1.645,
+  "path": "res://assets/audio/story/en/ch10_lunch.ogg",
+  "bytes": 16227
+ },
+ "ch10_close": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "b6ced44b133b1187dd400b89e95d1ec5093c854fe3f4e529e36aee6151312c80",
+  "sha256": "fa99de3b1b85d2d43fcfee384235564efab3c21b2688fd79410c3f33f8966409",
+  "seconds": 1.941,
+  "path": "res://assets/audio/story/en/ch10_close.ogg",
+  "bytes": 14777
+ },
+ "ch10_summary": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "53b1fde52f892dd8e44d66652e01d80e8074b30c1a28db33c3d73a1ab62a661e",
+  "sha256": "642f3fdba0a4ef0e2c0d119f5e6577a699e95600e0b77e0ae61d537ec80b0ebc",
+  "seconds": 2.227,
+  "path": "res://assets/audio/story/en/ch10_summary.ogg",
+  "bytes": 18474
+ },
+ "life_missed": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "bf834c634505fe72b97d12215309bc4793e2f2b0a4951073ea31ffc2f6c3010d",
+  "sha256": "69dbee4e40c0bda0a5b2b7cc6ba1e0a70ad1061538428f2df0cd804b6ebacd37",
+  "seconds": 2.275,
+  "path": "res://assets/audio/story/en/life_missed.ogg",
+  "bytes": 18132
+ },
+ "life_retry": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "36c80fcc671d59cef8bf0289a48a614b13c01cadbd1982ebfd885ab57b4340bd",
+  "sha256": "c3a0f0500985b2f77f055ca942452617efaae106fa420dda51f09ace8c3a5414",
+  "seconds": 1.831,
+  "path": "res://assets/audio/story/en/life_retry.ogg",
+  "bytes": 14696
+ },
+ "life_transfer": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "517d292152a89e6f1e9850eff060ec91bfccf9ba2c3baed0ab2b962df885be96",
+  "sha256": "7e39cf8cd5104ebfdd8255a1b811d71c47496541974c0ef907725b5143ce7aa2",
+  "seconds": 1.744,
+  "path": "res://assets/audio/story/en/life_transfer.ogg",
+  "bytes": 15221
+ },
+ "life_bridge": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "672fa55510305a9072dc34b79e8ebea566717c969a65e292165263cc1089ee15",
+  "sha256": "578a9e01ba1c4e92046b503e04c9b9c6d9d84ed507deed5f731fd03c25e0a63c",
+  "seconds": 1.744,
+  "path": "res://assets/audio/story/en/life_bridge.ogg",
+  "bytes": 14824
+ },
+ "life_pay": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "431235db06d362d5c45e11322d1416cfdb2b3b1b60f27b5a456ad00f1619b1e5",
+  "sha256": "eda2d4585144004a78ed0066abb1a335e5e105c8134597ee101b8cd3235e6f77",
+  "seconds": 1.664,
+  "path": "res://assets/audio/story/en/life_pay.ogg",
+  "bytes": 13932
+ },
+ "life_save": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f8de0c7e0f9c9803bff20a15ab3830f5821d9c21601ba0fccd2a5dd5f8dd3710",
+  "sha256": "f1afe6adc83757c80914d5aaafb32a030c75d6cdedf7d9f3b94bb72fd9d73c23",
+  "seconds": 2.134,
+  "path": "res://assets/audio/story/en/life_save.ogg",
+  "bytes": 17048
+ },
+ "life_promotion": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e321ed58447b6334ad365c04f00b5ef774312802fcc19c83dd4615686be260ed",
+  "sha256": "83c97624e6236b6030f3addf01d3920f6bd70e9290a4f054d3cf74ff6ff90873",
+  "seconds": 2.381,
+  "path": "res://assets/audio/story/en/life_promotion.ogg",
+  "bytes": 17663
+ },
+ "life_legend": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9892c10423f184184c58cf5386d6edf36965b14b0fdcd648d77df98d10e0e58e",
+  "sha256": "050ad6ad0cdccaae2f79e9ad443cebc7adbcec6e97e2e23d025bb61ae8a649b3",
+  "seconds": 1.842,
+  "path": "res://assets/audio/story/en/life_legend.ogg",
+  "bytes": 14641
+ },
+ "life_festival": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "64a81192051fd65885ef68e33f3ae5cf446175d0d67adaf3b27bb87a1b2284e0",
+  "sha256": "88250cd524f49b0f5abdb30f8f03b8d393e12438bb051511b5cb57404940bdb0",
+  "seconds": 2.537,
+  "path": "res://assets/audio/story/en/life_festival.ogg",
+  "bytes": 19119
+ },
+ "life_diwali": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6aa1e864c425404e7f3c8853874abdec13908bcebea0a3bc80623b26b8face1a",
+  "sha256": "10d0143ed6766c637d3325fb00c504d5bfbabafc10a8ea3503ee3f5b14d466e4",
+  "seconds": 2.133,
+  "path": "res://assets/audio/story/en/life_diwali.ogg",
+  "bytes": 16960
+ },
+ "life_lamps": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4c2a84761209609f0669c332b5e8c9f807044cf3f59c93ea352cb2f998583241",
+  "sha256": "218d028aa048d6475e82700cd05cea66baa95fd58d4d5f1b18a0f01a7f87c145",
+  "seconds": 1.666,
+  "path": "res://assets/audio/story/en/life_lamps.ogg",
+  "bytes": 16209
+ },
+ "life_garlands": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "bc8bdf94a11896386510400ce687006679208400e13d8021a97113071c887201",
+  "sha256": "3fec3f1ebd877db86b93dbb81e5e1671577f6220af81f3896e55ada2361da5c6",
+  "seconds": 1.491,
+  "path": "res://assets/audio/story/en/life_garlands.ogg",
+  "bytes": 12812
+ },
+ "life_dinner": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "ba55f47589af9da88892547509b6dce1b05c77c06fea1b6aaf669377ea8b6a53",
+  "sha256": "2e97506ab41273028a2c339749ebb2c9616ec87d73cdc68d16e58de6bd9ccdfa",
+  "seconds": 1.619,
+  "path": "res://assets/audio/story/en/life_dinner.ogg",
+  "bytes": 13350
+ },
+ "life_night": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c1ea2ae65c676965f49da2fbca771ea7d7779d3bcab66c4e7efa730f69f63d33",
+  "sha256": "14913f7b7039866ec15d7773031088a58d0263e34473d9b62033b66f997a42cc",
+  "seconds": 2.184,
+  "path": "res://assets/audio/story/en/life_night.ogg",
+  "bytes": 16435
+ },
+ "life_evening": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "80dd1409f4788796c0fdb54491bffbcf21f79c44f05b4b9be2cc098dacc296c0",
+  "sha256": "5a7f65daea97abf0e8e3880ea01263e98e5fd76c5d016306908da8ff6377c113",
+  "seconds": 1.215,
+  "path": "res://assets/audio/story/en/life_evening.ogg",
+  "bytes": 12598
+ },
+ "life_overtime": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f5104fa7c59cc3ca492e8f78cd3876daa4cbb88ad6d92428458cc1c3a8fc3a87",
+  "sha256": "714b0ea4cb6e88eea60fe9863465e0eeb9b2c336520f295c97382a8e98f0198e",
+  "seconds": 1.532,
+  "path": "res://assets/audio/story/en/life_overtime.ogg",
+  "bytes": 12288
+ },
+ "life_safe": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "1a2dbab27b33ccab4a148892120c57bb1dc3f5c56defc9da410adb810226bc7a",
+  "sha256": "73e173401846d0e353d189d3540dd469d1e01fea7a59100d3dab4f09fb89d9e9",
+  "seconds": 1.297,
+  "path": "res://assets/audio/story/en/life_safe.ogg",
+  "bytes": 11754
+ },
+ "life_journal": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "981513b8a7ac64a28feeef5324e8bd26aeeaa44636e877196ff91e7ea93d86aa",
+  "sha256": "300af39f9036709b848bb52eea32a93cd17c5ccc101e6eae31dbf217f7b93935",
+  "seconds": 3.048,
+  "path": "res://assets/audio/story/en/life_journal.ogg",
+  "bytes": 25727
+ },
+ "life_week": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "ce3d9839b57fc624d97cfe5c77dccc219e07e2d1034fcb108cdf7605062c442c",
+  "sha256": "43a0db672b35766f84f43b3cebe0667f2ed8d98b2d9c82e43a62dfaaaf178f9a",
+  "seconds": 1.198,
+  "path": "res://assets/audio/story/en/life_week.ogg",
+  "bytes": 12278
+ },
+ "life_claim": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "86a2e948fe538d1901ef56ccad2015dcffee22356c6162a5701b0730375fa5d3",
+  "sha256": "a94fc3b17d4b56887e300a4fe1735f831ec032842345d886981a29859ab12acf",
+  "seconds": 1.35,
+  "path": "res://assets/audio/story/en/life_claim.ogg",
+  "bytes": 12794
+ },
+ "life_career": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f44d0c4483251fa5bfc1cb9b94ad7c4502fe381fbeba2206f4f7ec727197b5d8",
+  "sha256": "92cfdabc175284c58b244f260c861bd8f99f5d79281e45aa42e95837fdaa40da",
+  "seconds": 1.379,
+  "path": "res://assets/audio/story/en/life_career.ogg",
+  "bytes": 11590
+ },
+ "life_friend": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "f5d6af793cc4d197a11ba54fca8d2667ca13ebeb726337ff9810165385507ff0",
+  "sha256": "4e555d8ba5e42438385e4346f57c688aef213a04b284bba7abc7dd58617ce08c",
+  "seconds": 1.655,
+  "path": "res://assets/audio/story/en/life_friend.ogg",
+  "bytes": 16132
+ },
+ "life_home": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "37975c6ebfcec0ea9d0a0a3ede02850b8ef3dbb1584a6f002acbd0b83197aab1",
+  "sha256": "780fd4784cb095d61c8edebbb0cb4fdf816a3c334af7116ca5e67756a550d093",
+  "seconds": 2.082,
+  "path": "res://assets/audio/story/en/life_home.ogg",
+  "bytes": 17191
+ },
+ "life_pass": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "8a67d4e4773c475d66d311b44aa6160be88b10f878e92a2cfb6fb18b619e77ef",
+  "sha256": "c3dc31d24eeb3a26db011b044bc6fb5eb446db73b47cfa666e320bc6f314a286",
+  "seconds": 2.181,
+  "path": "res://assets/audio/story/en/life_pass.ogg",
+  "bytes": 17667
+ },
+ "life_bag": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "c22f25714459c0baa944d3e1d9aa16f42bcac13616a179c16459a474825f3060",
+  "sha256": "518507f36ed720035339e94612b58f196630ae10e6d32f36773538b454061173",
+  "seconds": 1.161,
+  "path": "res://assets/audio/story/en/life_bag.ogg",
+  "bytes": 11508
+ },
+ "life_food": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4a34c5125ff6b8ac9798d68c1992a457f5436ae3eafdc4ed7dcb62c5854bfa95",
+  "sha256": "2f0de8422c6d8e1ee607412f1c80d15291d64985ef3c154de4ceba5aba66ba63",
+  "seconds": 0.997,
+  "path": "res://assets/audio/story/en/life_food.ogg",
+  "bytes": 10085
+ },
+ "life_clothes": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "7ac2d73f24794dea7b1787ddbc66205052a9ea9d4e91a7550cf0fe2f3ca582c6",
+  "sha256": "4f43d087d1f3be85fe80461dcd8a8427ca557fa02811d2cbba282aaf180e669b",
+  "seconds": 1.262,
+  "path": "res://assets/audio/story/en/life_clothes.ogg",
+  "bytes": 11630
+ },
+ "life_schedule": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "344b44b3f08c1bf361d13eda49c9745fb5f3589b5efe56ae24fb5ed06ad47d40",
+  "sha256": "f5abcea5a0210f1f1a5786261a18f5c1fe1143a7e80981a06b51d3c2d3d7ef04",
+  "seconds": 1.132,
+  "path": "res://assets/audio/story/en/life_schedule.ogg",
+  "bytes": 10769
+ },
+ "life_coffee": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "07e66e508b1075fa26cfaba826471037223d75a038266301cdea44656738766c",
+  "sha256": "c765eb3695cbe103fd4fd04d4cffdb469d4d0548b88f0584c16f0b6269283e70",
+  "seconds": 1.054,
+  "path": "res://assets/audio/story/en/life_coffee.ogg",
+  "bytes": 10782
+ },
+ "life_extra": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "517528749e12747e32573b4f1a7a7e75b8ad8f7a7b1e737575eb6c9b656f8fc3",
+  "sha256": "ef146082cadf6d45909f6aa4a574398dfb1967e37fda3129d181253e5fee9b9b",
+  "seconds": 1.858,
+  "path": "res://assets/audio/story/en/life_extra.ogg",
+  "bytes": 14569
+ },
+ "life_welcome": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "1b3a4adb999e6dca15ca76f85e3bd5368491e98c4b4d31878690e75b80f94e77",
+  "sha256": "e1635143bf8407ba4313d62c999c81e9db45010a1018e6f5512d385808e3565a",
+  "seconds": 1.419,
+  "path": "res://assets/audio/story/en/life_welcome.ogg",
+  "bytes": 12468
+ },
+ "life_meeting": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "8db3088ef49ad07713ae145e82177eac503fcdddd587b874179480e36690ae6b",
+  "sha256": "338a2900d03ab42573b7a2f1dca8ef00fcb9f847059e7803e8ea9152025b25c5",
+  "seconds": 1.105,
+  "path": "res://assets/audio/story/en/life_meeting.ogg",
+  "bytes": 10106
+ },
+ "life_match": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "07a7ac3b70d7af8b2307eb1e04554d677850ed29522777fb3a12adfe23c41c83",
+  "sha256": "5542aedecb881529ea4c1c30877b793ea2de4c8981feeac6699d03c256ff7db7",
+  "seconds": 1.256,
+  "path": "res://assets/audio/story/en/life_match.ogg",
+  "bytes": 11246
+ },
+ "life_email": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a2e1381abcba4706e462c5f2ee9a709bb0b68d2c52a627320e1bfbf24c101288",
+  "sha256": "d2ed206706450ee70ab80f3925898f8b8aa4407357c37adfc3a3024d22db1e6f",
+  "seconds": 1.661,
+  "path": "res://assets/audio/story/en/life_email.ogg",
+  "bytes": 13592
+ },
+ "life_presentation": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "8a15d9a7f0c4417731f84e657113342aa4397a93b2e478bb19c0b10b0e638835",
+  "sha256": "ef64fbf76743a4a115aa0da0a360d5ac90959a05d3a69082759197cb5980a7bf",
+  "seconds": 1.134,
+  "path": "res://assets/audio/story/en/life_presentation.ogg",
+  "bytes": 10022
+ },
+ "life_deadline": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "9495f2237ef36c6e868df696684cc163a817afb9ee7a6457a3aaef2d90af25da",
+  "sha256": "7f4d66392c2eb663b011cb96812d38dd0b3a4e565df71db7a2b43faec08f5192",
+  "seconds": 1.15,
+  "path": "res://assets/audio/story/en/life_deadline.ogg",
+  "bytes": 10634
+ },
+ "life_diwali_open": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "ee76b9d855435b98df6207e4dfda46ec330b854546a300d6e13b6e192823c917",
+  "sha256": "34f98af055a712b425fccac349ad96d2fabebd9f8652a9d9667b022cdc88d150",
+  "seconds": 2.358,
+  "path": "res://assets/audio/story/en/life_diwali_open.ogg",
+  "bytes": 18169
+ },
+ "life_diwali_route": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "7c789edd9fd01f97442fdb35c1d2f185d463caf241da7ed3aeeef20ac418ee66",
+  "sha256": "2808c8153dcc9f02211310fd82559b6c51492362c774da40fb537da1a4909faf",
+  "seconds": 1.87,
+  "path": "res://assets/audio/story/en/life_diwali_route.ogg",
+  "bytes": 15270
+ },
+ "life_diwali_side": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "88325fd22bc21fd99d62bd4d0018b0e86519b9eb33fae33384707c382bac6b86",
+  "sha256": "8ee0142d937451dcba173e703d4d8ec12170bae7790e83deffff96dcb619c927",
+  "seconds": 1.462,
+  "path": "res://assets/audio/story/en/life_diwali_side.ogg",
+  "bytes": 14011
+ },
+ "life_diwali_lunch": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "8cd1a0d8824bc9fadc1138ad6b5e3a9b6a8942b4bc84c91776cded666ada10e9",
+  "sha256": "0c82b5d637e28cf4b31a093450aeac84a9ab55085d631506bcf2b0005e3115d4",
+  "seconds": 1.183,
+  "path": "res://assets/audio/story/en/life_diwali_lunch.ogg",
+  "bytes": 11560
+ },
+ "life_diwali_summary": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "114bef3c0f77ffa9a4007a7206c888c18184cf4fea04f104353df4c7ab110c16",
+  "sha256": "c7c67e1fadab4e0072b11236cca3ac746714f4c76b43c9bc0613a3689dffd66f",
+  "seconds": 1.274,
+  "path": "res://assets/audio/story/en/life_diwali_summary.ogg",
+  "bytes": 12872
+ },
+ "life_auto": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "10cb34af7d8b9cb6079b2dc3733ca339fe94bbd79ae5c73b7ffff99ccf935e79",
+  "sha256": "2914892487b6222556a2fdfbfe04af27f6658b23982f88eaef670395dd00a530",
+  "seconds": 1.301,
+  "path": "res://assets/audio/story/en/life_auto.ogg",
+  "bytes": 11687
+ },
+ "life_walk": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "dfd4341114b6205cf52275e18b834a45b9f87a6a531072003052571acc4d7a01",
+  "sha256": "8f87b019c1585a1eb5534637482e37e646ea346430aa20b41c4abf9fecd2422a",
+  "seconds": 1.724,
+  "path": "res://assets/audio/story/en/life_walk.ogg",
+  "bytes": 15732
+ },
+ "life_regular": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "cc1fdb8751e7a4951797e3c16c86613ee9b4c69e7b33d4780a2ec60dcc666aec",
+  "sha256": "deea4bc8fde73709179fa0ea2ed4937c5514f6919023b7be36b57d7248784328",
+  "seconds": 1.92,
+  "path": "res://assets/audio/story/en/life_regular.ogg",
+  "bytes": 16705
+ },
+ "life_vendor": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "a6839dcc537ac18f81ecece8d30d98b943101b0fdab7dfb8c43671a3647f20a5",
+  "sha256": "f7e97804ed79a61760bb5f4ec0c902a614ca625d06df21cfc3de15cea5ae0cae",
+  "seconds": 1.967,
+  "path": "res://assets/audio/story/en/life_vendor.ogg",
+  "bytes": 16289
+ },
+ "life_help": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "e4c043ab1090930e5da8f36ad6f5165e6005cf8aa028d7607fad27a74a0598b9",
+  "sha256": "e481b44f1e76921fbf7efaf5eba922ce4265d0cf2ce4b0d326b3d10e51ae18c0",
+  "seconds": 1.497,
+  "path": "res://assets/audio/story/en/life_help.ogg",
+  "bytes": 13265
+ },
+ "life_rain": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "32c140bd67e210912d3ef3298499fea5a83b53bdb121c3a8c76a6960b8cceae8",
+  "sha256": "0d88c1fe9204a4c6856ff8f0a627929a017f32420054cf3a45ac3cb6c061e165",
+  "seconds": 2.364,
+  "path": "res://assets/audio/story/en/life_rain.ogg",
+  "bytes": 19121
+ },
+ "life_commute": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "8048f9183a6943e929fd72b254f99660f1d932aa3391d9e111397096ee72baf6",
+  "sha256": "540f86ad1bab9708427344400097f99990ffae8360b3ec4bd91eb79ed176b180",
+  "seconds": 1.908,
+  "path": "res://assets/audio/story/en/life_commute.ogg",
+  "bytes": 16659
+ },
+ "life_life": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "6aab856ac6d414a00f012e8060f82ea23b3737be9c6ef8a4dc24e7db26cd7c0b",
+  "sha256": "611836c418540a2b9c11b9b3fea4df7c9a9805bcc9073dcf3260a7928d843ed8",
+  "seconds": 2.537,
+  "path": "res://assets/audio/story/en/life_life.ogg",
+  "bytes": 19482
+ },
+ "life_thanks": {
+  "source": "piper-libritts-r",
+  "manual": false,
+  "fingerprint": "4a26cfddba62682e0665c16bba77507120e2b407b093a2773d5895e8ec2095a1",
+  "sha256": "d768a88c94354e4d65980254c7f5f46b8ac585d1892d090ad63921830fff9118",
+  "seconds": 1.645,
+  "path": "res://assets/audio/story/en/life_thanks.ogg",
+  "bytes": 15118
+ }
+}

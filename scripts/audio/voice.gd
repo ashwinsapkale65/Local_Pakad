@@ -37,7 +37,7 @@ var elapsed_silence=0.0
 func _ready():
 	audio=get_parent()
 	rng.randomize()
-	for row in lines:
+	for row in lines+JSON.parse_string(FileAccess.get_file_as_string("res://resources/dialogues/story.json")):
 		if not by_event.has(row.trigger): by_event[row.trigger]=[]
 		by_event[row.trigger].append(row)
 	add_child(dry)
@@ -99,7 +99,7 @@ func pick(tag,which=""):
 	return choices[rng.randi_range(0,choices.size()-1)]
 
 func request(tag,at=null,which="",force=false):
-	if tag=="station_id" and which!="kopar_khairane": return false
+	if tag=="station_id" and which not in ["kopar_khairane","thane","ghansoli"]: return false
 	if scene=="menu" or not audio.enabled or locked.get(tag,0)>clock: return false
 	if current.get("trigger","")==tag or queue.any(func(item):return item.row.trigger==tag): return false
 	var row=pick(tag,which)

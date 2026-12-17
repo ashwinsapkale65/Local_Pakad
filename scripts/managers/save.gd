@@ -1,7 +1,8 @@
 extends RefCounted
-const VERSION=2
+const VERSION=3
+const Days=preload("res://scripts/story/schedule.gd")
 const DEFAULTS={
-	"version":2,"wallet":0,"best":[0,0,0],"completed":0,"caught":0,"missed":0,
+	"life":{},"version":VERSION,"wallet":0,"best":[0,0,0],"completed":0,"caught":0,"missed":0,
 	"fastest":0.0,"combo":0,"history":[],"mode":0,"rank":1,"ranks":[1,1,1],"flow":-1,"weather":-1,
 	"quality":2,"effects":2,"language":0,"fov":1,"reduced":false,"audio":true,
 	"speech_lang":0,"caption_lang":0,"captions":true,"caption_size":1,"quiet":false,"mute_chat":false,"intros":true,"volumes":[80,40,80,80,60,100,80],"preview":0
@@ -18,6 +19,9 @@ func valid(record):
 	for key in DEFAULTS:
 		if not record.has(key): return false
 		match typeof(DEFAULTS[key]):
+			TYPE_DICTIONARY:
+				if typeof(record[key])!=TYPE_DICTIONARY: return false
+				if not record[key].is_empty() and not Days.valid(record[key]): return false
 			TYPE_ARRAY:
 				if typeof(record[key])!=TYPE_ARRAY: return false
 				for v in record[key]:
@@ -45,6 +49,9 @@ func parse(path):
 	if document.parse(FileAccess.get_file_as_string(path))!=OK: return null
 	var value=document.data
 	if typeof(value)==TYPE_DICTIONARY:
+		if value.get("version",0)==2:
+			value.version=VERSION
+			value.life={}
 		for key in ["speech_lang","caption_lang","captions","caption_size","quiet","mute_chat","intros"]:
 			if not value.has(key): value[key]=DEFAULTS[key]
 		if typeof(value.get("volumes"))==TYPE_ARRAY and value.volumes.size()==5:

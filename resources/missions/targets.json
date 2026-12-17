@@ -1,0 +1,104 @@
+{
+ "daily": [
+  [
+   "catch",
+   "Board a local",
+   "लोकल पकडा",
+   1,
+   60
+  ],
+  [
+   "clean",
+   "Finish without a hit",
+   "धक्का न लागता पोचा",
+   1,
+   100
+  ],
+  [
+   "coins",
+   "Gather coins",
+   "नाणी गोळा करा",
+   20,
+   80
+  ],
+  [
+   "time",
+   "Arrive on time",
+   "वेळेत ऑफिसला पोचा",
+   1,
+   75
+  ],
+  [
+   "work",
+   "Finish an assignment",
+   "एक काम पूर्ण करा",
+   1,
+   60
+  ],
+  [
+   "energy",
+   "Finish with stamina",
+   "ऊर्जा राखून पोचा",
+   1,
+   50
+  ],
+  [
+   "catch",
+   "Catch two trains",
+   "दोन लोकल पकडा",
+   2,
+   90
+  ],
+  [
+   "rain",
+   "Ride in rain",
+   "पावसात प्रवास करा",
+   1,
+   90
+  ],
+  [
+   "connection",
+   "Change trains",
+   "लोकल बदला",
+   1,
+   120
+  ]
+ ],
+ "weekly": [
+  [
+   "catch",
+   "Catch ten locals",
+   "दहा लोकल पकडा",
+   10,
+   450
+  ],
+  [
+   "time",
+   "Five timely arrivals",
+   "पाच वेळा वेळेत पोचा",
+   5,
+   375
+  ],
+  [
+   "rain",
+   "Ride in rain",
+   "पावसात प्रवास करा",
+   3,
+   300
+  ],
+  [
+   "connection",
+   "Change trains twice",
+   "दोनदा लोकल बदला",
+   2,
+   320
+  ],
+  [
+   "clean",
+   "Five clean trips",
+   "पाच सुरक्षित प्रवास",
+   5,
+   420
+  ]
+ ]
+}

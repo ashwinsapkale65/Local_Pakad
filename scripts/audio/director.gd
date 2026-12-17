@@ -27,7 +27,7 @@ func enter(scene):
 		voice.request("home",null,"home_mother_%02d"%idx)
 	if scene=="run":
 		next_chat=voice.clock+6
-		voice.request("start",null,"",true)
+		if game.city.train.schedule.display=="09:15": voice.request("start",null,"",true)
 	if scene=="result":
 		result_clock=0
 		voice.request("board" if game.passed else "miss")
@@ -137,7 +137,7 @@ func tick(dt):
 	if r.distance>288 and not seen.has("approach"):
 		seen.approach=true
 		if not r.plan.events.has("platform") and not r.plan.events.has("pass"):
-			voice.request("station")
+			if rail.station=="kopar_khairane": voice.request("station")
 	if r.distance>314 and not seen.has("hall"):
 		seen.hall=true
 		if not r.plan.events.has("platform"): rail.announce("platform")

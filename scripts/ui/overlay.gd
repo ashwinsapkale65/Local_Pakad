@@ -134,7 +134,7 @@ func burst(n,c):
 		sparks.append([p,Vector2(cos(a),sin(a))*randf_range(150,372),.421,c,0])
 
 func finish(won):
-	new_best=profile.record(game.rush,won,game.mode_id)
+	new_best=false if game.story.live else profile.record(game.rush,won,game.mode_id)
 	game.completed=profile.data.completed
 	wallet=profile.data.wallet
 	best=profile.data.best[game.mode_id]
@@ -205,6 +205,12 @@ func _input(ev):
 
 func activate(k):
 	sound.play_effect("tap")
+	if k.begins_with("life_"):
+		game.story.input(k.trim_prefix("life_"))
+		return
+	if k=="home" and game.story.live:
+		game.story.leave()
+		return
 	if k.begins_with("volume"):
 		var channel=int(k.right(1))
 		sound.volumes[channel]=(int(sound.volumes[channel]/20)*20+20)%120
@@ -367,7 +373,8 @@ func menu():
 	pill(261,934,198,51,PANEL,26)
 	text_at(preview_names[game.preview],360,959,31)
 	action_btn("play","PLAY",1012,410)
-	chip("modes",Director.MODES[game.mode_id].to_upper()+"    ›",118,1155,484,68,INK,TEAL,34)
+	chip("modes",Director.MODES[game.mode_id].to_upper()+"  ›",39,1155,309,70,INK,TEAL,28)
+	chip("life_open","STORY MODE   ›",365,1155,316,70,TEAL,INK,32)
 	text_at("KOPAR KHAIRANE   •   "+Director.NAMES[game.selection].to_upper(),360,1250,22,MILK,5)
 
 
@@ -570,6 +577,11 @@ func results():
 		if e.id in r.plan.events.encountered: names.append(e.name)
 	text_at("  •  ".join(names) if names else "No disruptions",360,1001,22,Color("45648b"),0,INK,FACE,590)
 	text_at("SEED  %d     /     %s"%( [r.plan.seed_value,Director.MODES[game.mode_id].to_upper()] ),360,1038,20,INK)
+	if game.story.live:
+		chip("life_menu","SAVE & EXIT",64,1071,590,56,Color("294766"),MILK,24)
+		chip("life_resume","CONTINUE",133,1140,454,73,SUN,INK,40)
+		draw_set_transform(Vector2.ZERO)
+		return
 	chip("home","HOME",64,1071,142,56,Color("294766"),MILK,24)
 	chip("records","RECORDS",217,1071,211,56,Color("294766"),MILK,24)
 	chip("modes","CHANGE MODE",439,1071,216,56,Color("294766"),MILK,23)
@@ -600,7 +612,7 @@ func subtitles():
 		else: part=longer
 	wrapped.append(part)
 	var h=59+wrapped.size()*(size+9)
-	var y=255 if game.mode=="run" else (1063-h if game.mode=="intro" else 404)
+	var y=172 if game.mode=="life" else 255 if game.mode=="run" else (1063-h if game.mode=="intro" else 404)
 	var accent=Color(who.subtitle.colour)
 	pill(57,y,606,h,Color("081930f2"),23,2,Color("344d71"))
 	pill(72,y+16,6,h-32,accent,3)
@@ -617,6 +629,11 @@ func intro_panel():
 func _draw():
 	if not game: return
 	buttons.clear()
+	if game.mode=="life":
+		game.story.panel.draw()
+		if showing_caption(): subtitles()
+		if save_issue: text_at("Save unavailable",360,184,30,CORAL,5)
+		return
 	if game.rush and game.mode in ["run","menu"]: game.city.weather.rain_draw(self,ui_time,game.rush.distance,game.city.level)
 	for fx in sparks:
 		var c=fx[3]

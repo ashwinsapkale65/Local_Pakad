@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "ch1_opening",
+    "trigger": "ch1_opening",
+    "character": "narrator",
+    "mr": "पहिली नोकरी. खिशात पास, मनात धडधड.",
+    "en": "First job. Pass in your pocket, butterflies in your stomach.",
+    "hi": "पहली नौकरी। जेब में पास, दिल में धड़कन।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.065,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch1_opening.ogg",
+      "en": "res://assets/audio/story/en/ch1_opening.ogg",
+      "hi": "res://assets/audio/story/hi/ch1_opening.ogg"
+    }
+  },
+  {
+    "id": "ch1_alarm",
+    "trigger": "ch1_alarm",
+    "character": "mother",
+    "mr": "आज उठवायला दोन गजर लावलेत मी.",
+    "en": "I set two alarms for you today.",
+    "hi": "आज मैंने दो अलार्म लगाए हैं।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.792,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch1_alarm.ogg",
+      "en": "res://assets/audio/story/en/ch1_alarm.ogg",
+      "hi": "res://assets/audio/story/hi/ch1_alarm.ogg"
+    }
+  },
+  {
+    "id": "ch1_prep",
+    "trigger": "ch1_prep",
+    "character": "mother",
+    "mr": "दुसरा डबा कुणासाठी ते दुपारी कळेल.",
+    "en": "At noon you’ll see who the second box is for.",
+    "hi": "दूसरा डिब्बा किसके लिए है, दोपहर में पता चलेगा।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.941,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch1_prep.ogg",
+      "en": "res://assets/audio/story/en/ch1_prep.ogg",
+      "hi": "res://assets/audio/story/hi/ch1_prep.ogg"
+    }
+  },
+  {
+    "id": "ch1_route",
+    "trigger": "ch1_route",
+    "character": "driver",
+    "mr": "पहिला दिवस? चला, मीटरने जाऊ.",
+    "en": "First day? Let’s go by the meter.",
+    "hi": "पहला दिन? चलो, मीटर से चलते हैं।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.564,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch1_route.ogg",
+      "en": "res://assets/audio/story/en/ch1_route.ogg",
+      "hi": "res://assets/audio/story/hi/ch1_route.ogg"
+    }
+  },
+  {
+    "id": "ch1_side",
+    "trigger": "ch1_side",
+    "character": "student",
+    "mr": "माझा डबा घरीच राहिला. वाटून खाऊया का?",
+    "en": "I left my lunch at home. Can we share?",
+    "hi": "मेरा डिब्बा घर रह गया। बाँट लें?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.095,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch1_side.ogg",
+      "en": "res://assets/audio/story/en/ch1_side.ogg",
+      "hi": "res://assets/audio/story/hi/ch1_side.ogg"
+    }
+  },
+  {
+    "id": "ch1_arrival",
+    "trigger": "ch1_arrival",
+    "character": "boss",
+    "mr": "डबा डिझाइनमध्ये तुमचं स्वागत आहे.",
+    "en": "Welcome to Dabba Design.",
+    "hi": "डब्बा डिज़ाइन में आपका स्वागत है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.354,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch1_arrival.ogg",
+      "en": "res://assets/audio/story/en/ch1_arrival.ogg",
+      "hi": "res://assets/audio/story/hi/ch1_arrival.ogg"
+    }
+  },
+  {
+    "id": "ch1_office",
+    "trigger": "ch1_office",
+    "character": "boss",
+    "mr": "पाहुणे आलेत. त्यांना भेटून घ्या.",
+    "en": "Our guests are here. Go say hello.",
+    "hi": "मेहमान आए हैं। उनसे मिल लीजिए।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.489,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch1_office.ogg",
+      "en": "res://assets/audio/story/en/ch1_office.ogg",
+      "hi": "res://assets/audio/story/hi/ch1_office.ogg"
+    }
+  },
+  {
+    "id": "ch1_lunch",
+    "trigger": "ch1_lunch",
+    "character": "student",
+    "mr": "अगदी माझ्या आईसारखी भाजी आहे!",
+    "en": "This tastes just like my mum’s curry!",
+    "hi": "बिल्कुल मेरी माँ जैसी सब्ज़ी है!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.062,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch1_lunch.ogg",
+      "en": "res://assets/audio/story/en/ch1_lunch.ogg",
+      "hi": "res://assets/audio/story/hi/ch1_lunch.ogg"
+    }
+  },
+  {
+    "id": "ch1_close",
+    "trigger": "ch1_close",
+    "character": "boss",
+    "mr": "उद्या ह्याच वेळी भेटूया.",
+    "en": "See you tomorrow, same time.",
+    "hi": "कल इसी समय मिलेंगे।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.623,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch1_close.ogg",
+      "en": "res://assets/audio/story/en/ch1_close.ogg",
+      "hi": "res://assets/audio/story/hi/ch1_close.ogg"
+    }
+  },
+  {
+    "id": "ch1_summary",
+    "trigger": "ch1_summary",
+    "character": "narrator",
+    "mr": "पहिल्या दिवशीच मैत्री झाली तर!",
+    "en": "A friend on your very first day!",
+    "hi": "पहले ही दिन दोस्ती हो गई!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.808,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch1_summary.ogg",
+      "en": "res://assets/audio/story/en/ch1_summary.ogg",
+      "hi": "res://assets/audio/story/hi/ch1_summary.ogg"
+    }
+  },
+  {
+    "id": "ch2_opening",
+    "trigger": "ch2_opening",
+    "character": "narrator",
+    "mr": "आज जाणं आणि येणं, दोन्ही लोकलने.",
+    "en": "A local both ways today.",
+    "hi": "आज आना और जाना, दोनों लोकल से।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.059,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch2_opening.ogg",
+      "en": "res://assets/audio/story/en/ch2_opening.ogg",
+      "hi": "res://assets/audio/story/hi/ch2_opening.ogg"
+    }
+  },
+  {
+    "id": "ch2_alarm",
+    "trigger": "ch2_alarm",
+    "character": "mother",
+    "mr": "रोज गजराला रविवार वाटतो का रे?",
+    "en": "Does your alarm think every day is Sunday?",
+    "hi": "अलार्म को रोज़ रविवार लगता है क्या?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.552,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch2_alarm.ogg",
+      "en": "res://assets/audio/story/en/ch2_alarm.ogg",
+      "hi": "res://assets/audio/story/hi/ch2_alarm.ogg"
+    }
+  },
+  {
+    "id": "ch2_prep",
+    "trigger": "ch2_prep",
+    "character": "mother",
+    "mr": "पाण्याची बाटली भरून ठेवली आहे.",
+    "en": "I filled your water bottle.",
+    "hi": "पानी की बोतल भर दी है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.325,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch2_prep.ogg",
+      "en": "res://assets/audio/story/en/ch2_prep.ogg",
+      "hi": "res://assets/audio/story/hi/ch2_prep.ogg"
+    }
+  },
+  {
+    "id": "ch2_route",
+    "trigger": "ch2_route",
+    "character": "driver",
+    "mr": "सकाळची गर्दी अजून वाढणार आहे.",
+    "en": "The morning crowd will grow.",
+    "hi": "सुबह की भीड़ अभी और बढ़ेगी।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.993,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch2_route.ogg",
+      "en": "res://assets/audio/story/en/ch2_route.ogg",
+      "hi": "res://assets/audio/story/hi/ch2_route.ogg"
+    }
+  },
+  {
+    "id": "ch2_side",
+    "trigger": "ch2_side",
+    "character": "student",
+    "mr": "परतीचा फलाट शोधायला मदत करशील का?",
+    "en": "Help me find the return platform?",
+    "hi": "वापसी का प्लेटफॉर्म ढूँढने में मदद करोगे?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.541,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch2_side.ogg",
+      "en": "res://assets/audio/story/en/ch2_side.ogg",
+      "hi": "res://assets/audio/story/hi/ch2_side.ogg"
+    }
+  },
+  {
+    "id": "ch2_arrival",
+    "trigger": "ch2_arrival",
+    "character": "boss",
+    "mr": "बरोबर वेळेत. सवय होतेय वाटतं.",
+    "en": "Right on time. Getting the hang of it?",
+    "hi": "बिल्कुल समय पर। आदत हो रही है?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.845,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch2_arrival.ogg",
+      "en": "res://assets/audio/story/en/ch2_arrival.ogg",
+      "hi": "res://assets/audio/story/hi/ch2_arrival.ogg"
+    }
+  },
+  {
+    "id": "ch2_office",
+    "trigger": "ch2_office",
+    "character": "boss",
+    "mr": "आधी तातडीचे संदेश बघा.",
+    "en": "Look at urgent messages first.",
+    "hi": "पहले ज़रूरी संदेश देखिए।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.982,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch2_office.ogg",
+      "en": "res://assets/audio/story/en/ch2_office.ogg",
+      "hi": "res://assets/audio/story/hi/ch2_office.ogg"
+    }
+  },
+  {
+    "id": "ch2_lunch",
+    "trigger": "ch2_lunch",
+    "character": "student",
+    "mr": "आजचा चहा माझ्याकडून.",
+    "en": "Tea is on me today.",
+    "hi": "आज चाय मेरी तरफ़ से।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.418,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch2_lunch.ogg",
+      "en": "res://assets/audio/story/en/ch2_lunch.ogg",
+      "hi": "res://assets/audio/story/hi/ch2_lunch.ogg"
+    }
+  },
+  {
+    "id": "ch2_close",
+    "trigger": "ch2_close",
+    "character": "boss",
+    "mr": "परतीच्या प्रवासासाठी ताकद राखा.",
+    "en": "Save some energy for the way back.",
+    "hi": "वापसी के लिए ताकत बचाइए।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.316,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch2_close.ogg",
+      "en": "res://assets/audio/story/en/ch2_close.ogg",
+      "hi": "res://assets/audio/story/hi/ch2_close.ogg"
+    }
+  },
+  {
+    "id": "ch2_summary",
+    "trigger": "ch2_summary",
+    "character": "narrator",
+    "mr": "जाता येता आता चेहरे ओळखीचे वाटतात.",
+    "en": "Familiar faces on both rides now.",
+    "hi": "अब दोनों तरफ़ जाने पहचाने चेहरे दिखते हैं।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.463,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch2_summary.ogg",
+      "en": "res://assets/audio/story/en/ch2_summary.ogg",
+      "hi": "res://assets/audio/story/hi/ch2_summary.ogg"
+    }
+  },
+  {
+    "id": "ch3_opening",
+    "trigger": "ch3_opening",
+    "character": "narrator",
+    "mr": "आजच्या बैठकीवर मोठी ऑर्डर ठरणार आहे.",
+    "en": "A big order hinges on this meeting.",
+    "hi": "आज की बैठक से बड़ा ऑर्डर तय होगा।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.282,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch3_opening.ogg",
+      "en": "res://assets/audio/story/en/ch3_opening.ogg",
+      "hi": "res://assets/audio/story/hi/ch3_opening.ogg"
+    }
+  },
+  {
+    "id": "ch3_alarm",
+    "trigger": "ch3_alarm",
+    "character": "mother",
+    "mr": "सकाळीच मीटिंग ना? उठ आता.",
+    "en": "An early meeting? Up you get.",
+    "hi": "सुबह ही मीटिंग है ना? अब उठो।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.808,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch3_alarm.ogg",
+      "en": "res://assets/audio/story/en/ch3_alarm.ogg",
+      "hi": "res://assets/audio/story/hi/ch3_alarm.ogg"
+    }
+  },
+  {
+    "id": "ch3_prep",
+    "trigger": "ch3_prep",
+    "character": "mother",
+    "mr": "इस्त्रीचा शर्ट कपाटात आहे.",
+    "en": "Your pressed shirt is in the wardrobe.",
+    "hi": "इस्त्री की हुई कमीज़ अलमारी में है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.246,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch3_prep.ogg",
+      "en": "res://assets/audio/story/en/ch3_prep.ogg",
+      "hi": "res://assets/audio/story/hi/ch3_prep.ogg"
+    }
+  },
+  {
+    "id": "ch3_route",
+    "trigger": "ch3_route",
+    "character": "driver",
+    "mr": "पाऊस येतोय. छत्री जवळ ठेवा.",
+    "en": "Rain ahead. Keep an umbrella handy.",
+    "hi": "बारिश आ रही है। छाता साथ रखें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.32,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch3_route.ogg",
+      "en": "res://assets/audio/story/en/ch3_route.ogg",
+      "hi": "res://assets/audio/story/hi/ch3_route.ogg"
+    }
+  },
+  {
+    "id": "ch3_side",
+    "trigger": "ch3_side",
+    "character": "student",
+    "mr": "माझ्या नोंदी बैठकीत पोचवशील का?",
+    "en": "Can you bring my notes to the meeting?",
+    "hi": "मेरे नोट्स बैठक में पहुँचा दोगे?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.381,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch3_side.ogg",
+      "en": "res://assets/audio/story/en/ch3_side.ogg",
+      "hi": "res://assets/audio/story/hi/ch3_side.ogg"
+    }
+  },
+  {
+    "id": "ch3_arrival",
+    "trigger": "ch3_arrival",
+    "character": "boss",
+    "mr": "किती ट्रे कमी आहेत ते तपासूया.",
+    "en": "Let’s check how many trays we need.",
+    "hi": "देखें कितनी ट्रे कम हैं।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.26,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch3_arrival.ogg",
+      "en": "res://assets/audio/story/en/ch3_arrival.ogg",
+      "hi": "res://assets/audio/story/hi/ch3_arrival.ogg"
+    }
+  },
+  {
+    "id": "ch3_office",
+    "trigger": "ch3_office",
+    "character": "boss",
+    "mr": "आज ग्राहकांचे प्रश्न तुम्ही घ्या.",
+    "en": "You take the client’s questions today.",
+    "hi": "आज ग्राहक के सवाल आप संभालिए।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.176,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch3_office.ogg",
+      "en": "res://assets/audio/story/en/ch3_office.ogg",
+      "hi": "res://assets/audio/story/hi/ch3_office.ogg"
+    }
+  },
+  {
+    "id": "ch3_lunch",
+    "trigger": "ch3_lunch",
+    "character": "student",
+    "mr": "नशीब, सगळे आकडे लक्षात होते!",
+    "en": "Good thing we remembered the numbers!",
+    "hi": "अच्छा हुआ सारे आँकड़े याद रहे!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.386,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch3_lunch.ogg",
+      "en": "res://assets/audio/story/en/ch3_lunch.ogg",
+      "hi": "res://assets/audio/story/hi/ch3_lunch.ogg"
+    }
+  },
+  {
+    "id": "ch3_close",
+    "trigger": "ch3_close",
+    "character": "boss",
+    "mr": "छान उत्तरं दिलीत. करार झाला.",
+    "en": "Good answers. We have a deal.",
+    "hi": "अच्छे जवाब दिए। सौदा तय हुआ।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.598,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch3_close.ogg",
+      "en": "res://assets/audio/story/en/ch3_close.ogg",
+      "hi": "res://assets/audio/story/hi/ch3_close.ogg"
+    }
+  },
+  {
+    "id": "ch3_summary",
+    "trigger": "ch3_summary",
+    "character": "narrator",
+    "mr": "घरातली पहिली बैठक आता जेवणावर.",
+    "en": "One more meeting at home, over dinner.",
+    "hi": "घर की अगली बैठक खाने पर होगी।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.195,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch3_summary.ogg",
+      "en": "res://assets/audio/story/en/ch3_summary.ogg",
+      "hi": "res://assets/audio/story/hi/ch3_summary.ogg"
+    }
+  },
+  {
+    "id": "ch4_opening",
+    "trigger": "ch4_opening",
+    "character": "narrator",
+    "mr": "आज मुंबईच्या पावसाची पहिली परीक्षा.",
+    "en": "Mumbai’s rain sets the first test.",
+    "hi": "आज मुंबई की बारिश की पहली परीक्षा है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.293,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch4_opening.ogg",
+      "en": "res://assets/audio/story/en/ch4_opening.ogg",
+      "hi": "res://assets/audio/story/hi/ch4_opening.ogg"
+    }
+  },
+  {
+    "id": "ch4_alarm",
+    "trigger": "ch4_alarm",
+    "character": "mother",
+    "mr": "पावसाचा आवाज गजरापेक्षा मोठा आहे.",
+    "en": "The rain is louder than the alarm.",
+    "hi": "बारिश का शोर अलार्म से तेज़ है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.517,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch4_alarm.ogg",
+      "en": "res://assets/audio/story/en/ch4_alarm.ogg",
+      "hi": "res://assets/audio/story/hi/ch4_alarm.ogg"
+    }
+  },
+  {
+    "id": "ch4_prep",
+    "trigger": "ch4_prep",
+    "character": "mother",
+    "mr": "डबा पिशवीत गुंडाळून ठेवलाय.",
+    "en": "Your tiffin is wrapped up tight.",
+    "hi": "डिब्बा थैली में लपेटा है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.296,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch4_prep.ogg",
+      "en": "res://assets/audio/story/en/ch4_prep.ogg",
+      "hi": "res://assets/audio/story/hi/ch4_prep.ogg"
+    }
+  },
+  {
+    "id": "ch4_route",
+    "trigger": "ch4_route",
+    "character": "driver",
+    "mr": "पाणी साचलंय. वळसा घेऊया.",
+    "en": "Waterlogging ahead. Let’s go around.",
+    "hi": "पानी भरा है। घूमकर चलते हैं।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.192,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch4_route.ogg",
+      "en": "res://assets/audio/story/en/ch4_route.ogg",
+      "hi": "res://assets/audio/story/hi/ch4_route.ogg"
+    }
+  },
+  {
+    "id": "ch4_side",
+    "trigger": "ch4_side",
+    "character": "student",
+    "mr": "आपण कोरड्या वाटेने जाऊया का?",
+    "en": "Shall we take the dry path?",
+    "hi": "सूखे रास्ते से चलें?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.753,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch4_side.ogg",
+      "en": "res://assets/audio/story/en/ch4_side.ogg",
+      "hi": "res://assets/audio/story/hi/ch4_side.ogg"
+    }
+  },
+  {
+    "id": "ch4_arrival",
+    "trigger": "ch4_arrival",
+    "character": "boss",
+    "mr": "ओले कागद जपून ठेवा.",
+    "en": "Take care of those damp papers.",
+    "hi": "गीले कागज़ सँभालिए।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.619,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch4_arrival.ogg",
+      "en": "res://assets/audio/story/en/ch4_arrival.ogg",
+      "hi": "res://assets/audio/story/hi/ch4_arrival.ogg"
+    }
+  },
+  {
+    "id": "ch4_office",
+    "trigger": "ch4_office",
+    "character": "boss",
+    "mr": "खोक्यावरचा क्रमांक जुळवा.",
+    "en": "Match the number on the box.",
+    "hi": "डिब्बे का नंबर मिलाइए।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.868,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch4_office.ogg",
+      "en": "res://assets/audio/story/en/ch4_office.ogg",
+      "hi": "res://assets/audio/story/hi/ch4_office.ogg"
+    }
+  },
+  {
+    "id": "ch4_lunch",
+    "trigger": "ch4_lunch",
+    "character": "student",
+    "mr": "गरम चहा आणि पाऊस. काय जोडी आहे!",
+    "en": "Hot tea and rain. A perfect pair!",
+    "hi": "गर्म चाय और बारिश। क्या जोड़ी है!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.838,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch4_lunch.ogg",
+      "en": "res://assets/audio/story/en/ch4_lunch.ogg",
+      "hi": "res://assets/audio/story/hi/ch4_lunch.ogg"
+    }
+  },
+  {
+    "id": "ch4_close",
+    "trigger": "ch4_close",
+    "character": "boss",
+    "mr": "आज सगळे सुखरूप पोचले हे महत्त्वाचं.",
+    "en": "What matters is everyone got here safely.",
+    "hi": "अच्छा है कि सब सुरक्षित पहुँच गए।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.69,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch4_close.ogg",
+      "en": "res://assets/audio/story/en/ch4_close.ogg",
+      "hi": "res://assets/audio/story/hi/ch4_close.ogg"
+    }
+  },
+  {
+    "id": "ch4_summary",
+    "trigger": "ch4_summary",
+    "character": "narrator",
+    "mr": "बाल्कनीत छत्री वाळत घालायची राहिली.",
+    "en": "We still need to dry that umbrella.",
+    "hi": "बालकनी में छाता सुखाना बाकी है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.137,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch4_summary.ogg",
+      "en": "res://assets/audio/story/en/ch4_summary.ogg",
+      "hi": "res://assets/audio/story/hi/ch4_summary.ogg"
+    }
+  },
+  {
+    "id": "ch5_opening",
+    "trigger": "ch5_opening",
+    "character": "narrator",
+    "mr": "पहिला पगार. खरेदीची यादी तयार आहे का?",
+    "en": "First payday. Got your list?",
+    "hi": "पहली तनख्वाह। सूची तैयार है?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.098,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch5_opening.ogg",
+      "en": "res://assets/audio/story/en/ch5_opening.ogg",
+      "hi": "res://assets/audio/story/hi/ch5_opening.ogg"
+    }
+  },
+  {
+    "id": "ch5_alarm",
+    "trigger": "ch5_alarm",
+    "character": "mother",
+    "mr": "आज गजराच्या आधीच जाग आली वाटतं!",
+    "en": "Up before the alarm today!",
+    "hi": "आज अलार्म से पहले ही उठ गए!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.789,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch5_alarm.ogg",
+      "en": "res://assets/audio/story/en/ch5_alarm.ogg",
+      "hi": "res://assets/audio/story/hi/ch5_alarm.ogg"
+    }
+  },
+  {
+    "id": "ch5_prep",
+    "trigger": "ch5_prep",
+    "character": "mother",
+    "mr": "खर्च लिहायची वही बॅगेत ठेवलीय.",
+    "en": "I packed a notebook for expenses.",
+    "hi": "खर्च की कॉपी बैग में रखी है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.45,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch5_prep.ogg",
+      "en": "res://assets/audio/story/en/ch5_prep.ogg",
+      "hi": "res://assets/audio/story/hi/ch5_prep.ogg"
+    }
+  },
+  {
+    "id": "ch5_route",
+    "trigger": "ch5_route",
+    "character": "driver",
+    "mr": "रोजचा प्रवासही खर्चात धरावा लागतो.",
+    "en": "Daily travel adds up too.",
+    "hi": "रोज़ का सफ़र भी खर्च में जोड़ना पड़ता है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.297,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch5_route.ogg",
+      "en": "res://assets/audio/story/en/ch5_route.ogg",
+      "hi": "res://assets/audio/story/hi/ch5_route.ogg"
+    }
+  },
+  {
+    "id": "ch5_side",
+    "trigger": "ch5_side",
+    "character": "student",
+    "mr": "आज घरच्यांसाठी नाश्ता नेशील का?",
+    "en": "Bring breakfast for the family today?",
+    "hi": "आज घरवालों के लिए नाश्ता ले जाओगे?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.295,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch5_side.ogg",
+      "en": "res://assets/audio/story/en/ch5_side.ogg",
+      "hi": "res://assets/audio/story/hi/ch5_side.ogg"
+    }
+  },
+  {
+    "id": "ch5_arrival",
+    "trigger": "ch5_arrival",
+    "character": "boss",
+    "mr": "तुमची पहिली पगाराची पावती तयार आहे.",
+    "en": "Your first payslip is ready.",
+    "hi": "आपकी पहली वेतन पर्ची तैयार है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.609,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch5_arrival.ogg",
+      "en": "res://assets/audio/story/en/ch5_arrival.ogg",
+      "hi": "res://assets/audio/story/hi/ch5_arrival.ogg"
+    }
+  },
+  {
+    "id": "ch5_office",
+    "trigger": "ch5_office",
+    "character": "boss",
+    "mr": "हिशेब नीट जुळवा. मग सुट्टी.",
+    "en": "Balance the figures before you go.",
+    "hi": "हिसाब मिलाकर ही निकलना।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.797,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch5_office.ogg",
+      "en": "res://assets/audio/story/en/ch5_office.ogg",
+      "hi": "res://assets/audio/story/hi/ch5_office.ogg"
+    }
+  },
+  {
+    "id": "ch5_lunch",
+    "trigger": "ch5_lunch",
+    "character": "student",
+    "mr": "पहिल्या पगारात आईसाठी काय घेणार?",
+    "en": "What will you get Mum with your first pay?",
+    "hi": "पहली तनख्वाह से माँ के लिए क्या लोगे?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.966,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch5_lunch.ogg",
+      "en": "res://assets/audio/story/en/ch5_lunch.ogg",
+      "hi": "res://assets/audio/story/hi/ch5_lunch.ogg"
+    }
+  },
+  {
+    "id": "ch5_close",
+    "trigger": "ch5_close",
+    "character": "boss",
+    "mr": "पगार जमा झाला. थोडी बचत करा.",
+    "en": "Pay deposited. Set some aside.",
+    "hi": "वेतन आ गया। थोड़ी बचत कीजिए।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.983,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch5_close.ogg",
+      "en": "res://assets/audio/story/en/ch5_close.ogg",
+      "hi": "res://assets/audio/story/hi/ch5_close.ogg"
+    }
+  },
+  {
+    "id": "ch5_summary",
+    "trigger": "ch5_summary",
+    "character": "narrator",
+    "mr": "आज बाबांनी पेढे आणलेत.",
+    "en": "Dad brought sweets today.",
+    "hi": "आज पापा पेड़े लाए हैं।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.496,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch5_summary.ogg",
+      "en": "res://assets/audio/story/en/ch5_summary.ogg",
+      "hi": "res://assets/audio/story/hi/ch5_summary.ogg"
+    }
+  },
+  {
+    "id": "ch6_opening",
+    "trigger": "ch6_opening",
+    "character": "narrator",
+    "mr": "एक बदल, दोन गाड्या आणि भरपूर गोंधळ.",
+    "en": "One change, two trains and plenty of confusion.",
+    "hi": "एक बदलाव, दो गाड़ियाँ और खूब उलझन।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.595,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch6_opening.ogg",
+      "en": "res://assets/audio/story/en/ch6_opening.ogg",
+      "hi": "res://assets/audio/story/hi/ch6_opening.ogg"
+    }
+  },
+  {
+    "id": "ch6_alarm",
+    "trigger": "ch6_alarm",
+    "character": "mother",
+    "mr": "आज जरा लवकर निघायला हवं.",
+    "en": "Better set off a bit early today.",
+    "hi": "आज थोड़ा जल्दी निकलना होगा।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.075,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch6_alarm.ogg",
+      "en": "res://assets/audio/story/en/ch6_alarm.ogg",
+      "hi": "res://assets/audio/story/hi/ch6_alarm.ogg"
+    }
+  },
+  {
+    "id": "ch6_prep",
+    "trigger": "ch6_prep",
+    "character": "mother",
+    "mr": "घणसोलीचं नाव नीट लक्षात ठेव.",
+    "en": "Remember the name Ghansoli.",
+    "hi": "घणसोली का नाम याद रखना।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.722,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch6_prep.ogg",
+      "en": "res://assets/audio/story/en/ch6_prep.ogg",
+      "hi": "res://assets/audio/story/hi/ch6_prep.ogg"
+    }
+  },
+  {
+    "id": "ch6_route",
+    "trigger": "ch6_route",
+    "character": "driver",
+    "mr": "जिन्याजवळचा फलक पाहा.",
+    "en": "Check the board by the stairs.",
+    "hi": "सीढ़ियों के पास बोर्ड देखना।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.598,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch6_route.ogg",
+      "en": "res://assets/audio/story/en/ch6_route.ogg",
+      "hi": "res://assets/audio/story/hi/ch6_route.ogg"
+    }
+  },
+  {
+    "id": "ch6_side",
+    "trigger": "ch6_side",
+    "character": "student",
+    "mr": "मला गाडी बदलायची आहे. सोबत येशील?",
+    "en": "I need to change trains. Coming along?",
+    "hi": "मुझे ट्रेन बदलनी है। साथ चलोगे?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.62,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch6_side.ogg",
+      "en": "res://assets/audio/story/en/ch6_side.ogg",
+      "hi": "res://assets/audio/story/hi/ch6_side.ogg"
+    }
+  },
+  {
+    "id": "ch6_arrival",
+    "trigger": "ch6_arrival",
+    "character": "boss",
+    "mr": "गाडी बदलूनही वेळेत काम सुरू करूया.",
+    "en": "A change of trains and still time to work.",
+    "hi": "ट्रेन बदलकर भी काम समय पर शुरू करें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.38,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch6_arrival.ogg",
+      "en": "res://assets/audio/story/en/ch6_arrival.ogg",
+      "hi": "res://assets/audio/story/hi/ch6_arrival.ogg"
+    }
+  },
+  {
+    "id": "ch6_office",
+    "trigger": "ch6_office",
+    "character": "boss",
+    "mr": "नवीन वेळ सगळ्यांना कळवा.",
+    "en": "Tell everyone the new time.",
+    "hi": "नया समय सबको बताइए।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.826,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch6_office.ogg",
+      "en": "res://assets/audio/story/en/ch6_office.ogg",
+      "hi": "res://assets/audio/story/hi/ch6_office.ogg"
+    }
+  },
+  {
+    "id": "ch6_lunch",
+    "trigger": "ch6_lunch",
+    "character": "student",
+    "mr": "आज किती जिने चढलो आपण!",
+    "en": "How many stairs did we climb today!",
+    "hi": "आज कितनी सीढ़ियाँ चढ़े हम!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.662,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch6_lunch.ogg",
+      "en": "res://assets/audio/story/en/ch6_lunch.ogg",
+      "hi": "res://assets/audio/story/hi/ch6_lunch.ogg"
+    }
+  },
+  {
+    "id": "ch6_close",
+    "trigger": "ch6_close",
+    "character": "boss",
+    "mr": "बदल सांभाळलात. उद्याही असंच करा.",
+    "en": "You handled the changes well. Keep it up.",
+    "hi": "बदलाव अच्छे से सँभाले। कल भी ऐसे ही करना।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.053,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch6_close.ogg",
+      "en": "res://assets/audio/story/en/ch6_close.ogg",
+      "hi": "res://assets/audio/story/hi/ch6_close.ogg"
+    }
+  },
+  {
+    "id": "ch6_summary",
+    "trigger": "ch6_summary",
+    "character": "narrator",
+    "mr": "आता घणसोलीचाही सराव झाला.",
+    "en": "Ghansoli feels familiar now too.",
+    "hi": "अब घणसोली की भी आदत हो गई।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.754,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch6_summary.ogg",
+      "en": "res://assets/audio/story/en/ch6_summary.ogg",
+      "hi": "res://assets/audio/story/hi/ch6_summary.ogg"
+    }
+  },
+  {
+    "id": "ch7_opening",
+    "trigger": "ch7_opening",
+    "character": "narrator",
+    "mr": "आजच्या कामावर बढतीचा निर्णय ठरेल.",
+    "en": "Today’s work could earn a promotion.",
+    "hi": "आज के काम से तरक्की तय होगी।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.119,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch7_opening.ogg",
+      "en": "res://assets/audio/story/en/ch7_opening.ogg",
+      "hi": "res://assets/audio/story/hi/ch7_opening.ogg"
+    }
+  },
+  {
+    "id": "ch7_alarm",
+    "trigger": "ch7_alarm",
+    "character": "mother",
+    "mr": "मोठा दिवस आहे. नाश्ता तरी करून जा.",
+    "en": "Big day. At least have breakfast.",
+    "hi": "बड़ा दिन है। नाश्ता करके जाना।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.249,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch7_alarm.ogg",
+      "en": "res://assets/audio/story/en/ch7_alarm.ogg",
+      "hi": "res://assets/audio/story/hi/ch7_alarm.ogg"
+    }
+  },
+  {
+    "id": "ch7_prep",
+    "trigger": "ch7_prep",
+    "character": "mother",
+    "mr": "ओळखपत्र आरशाजवळ आहे.",
+    "en": "Your ID is by the mirror.",
+    "hi": "पहचान पत्र आईने के पास है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.256,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch7_prep.ogg",
+      "en": "res://assets/audio/story/en/ch7_prep.ogg",
+      "hi": "res://assets/audio/story/hi/ch7_prep.ogg"
+    }
+  },
+  {
+    "id": "ch7_route",
+    "trigger": "ch7_route",
+    "character": "driver",
+    "mr": "तुमची मीटिंग म्हणजे माझीही परीक्षा!",
+    "en": "Your meeting tests me too!",
+    "hi": "आपकी मीटिंग मेरी भी परीक्षा है!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.047,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch7_route.ogg",
+      "en": "res://assets/audio/story/en/ch7_route.ogg",
+      "hi": "res://assets/audio/story/hi/ch7_route.ogg"
+    }
+  },
+  {
+    "id": "ch7_side",
+    "trigger": "ch7_side",
+    "character": "student",
+    "mr": "माझं ओळखपत्र सापडलं तर आणशील का?",
+    "en": "Could you bring my badge if you find it?",
+    "hi": "मेरा कार्ड मिले तो ले आओगे?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.798,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch7_side.ogg",
+      "en": "res://assets/audio/story/en/ch7_side.ogg",
+      "hi": "res://assets/audio/story/hi/ch7_side.ogg"
+    }
+  },
+  {
+    "id": "ch7_arrival",
+    "trigger": "ch7_arrival",
+    "character": "boss",
+    "mr": "आज सादरीकरणाची जबाबदारी तुमची.",
+    "en": "You’re leading the presentation.",
+    "hi": "आज प्रस्तुति आपकी ज़िम्मेदारी है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.231,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch7_arrival.ogg",
+      "en": "res://assets/audio/story/en/ch7_arrival.ogg",
+      "hi": "res://assets/audio/story/hi/ch7_arrival.ogg"
+    }
+  },
+  {
+    "id": "ch7_office",
+    "trigger": "ch7_office",
+    "character": "boss",
+    "mr": "आधी गरज सांगा. मग उपाय.",
+    "en": "Start with the need. Then the plan.",
+    "hi": "पहले ज़रूरत बताओ। फिर उपाय।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.621,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch7_office.ogg",
+      "en": "res://assets/audio/story/en/ch7_office.ogg",
+      "hi": "res://assets/audio/story/hi/ch7_office.ogg"
+    }
+  },
+  {
+    "id": "ch7_lunch",
+    "trigger": "ch7_lunch",
+    "character": "student",
+    "mr": "आज सगळे तुमचंच कौतुक करत होते.",
+    "en": "Everyone was singing your praises today.",
+    "hi": "आज सब आपकी तारीफ़ कर रहे थे।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.259,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch7_lunch.ogg",
+      "en": "res://assets/audio/story/en/ch7_lunch.ogg",
+      "hi": "res://assets/audio/story/hi/ch7_lunch.ogg"
+    }
+  },
+  {
+    "id": "ch7_close",
+    "trigger": "ch7_close",
+    "character": "boss",
+    "mr": "नवी जबाबदारी घ्यायला तयार आहात?",
+    "en": "Ready for a new responsibility?",
+    "hi": "नई ज़िम्मेदारी के लिए तैयार हैं?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.091,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch7_close.ogg",
+      "en": "res://assets/audio/story/en/ch7_close.ogg",
+      "hi": "res://assets/audio/story/hi/ch7_close.ogg"
+    }
+  },
+  {
+    "id": "ch7_summary",
+    "trigger": "ch7_summary",
+    "character": "narrator",
+    "mr": "आईच्या डोळ्यात आज आनंद दिसतोय.",
+    "en": "There’s pride in Mum’s eyes.",
+    "hi": "माँ की आँखों में आज खुशी है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.035,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch7_summary.ogg",
+      "en": "res://assets/audio/story/en/ch7_summary.ogg",
+      "hi": "res://assets/audio/story/hi/ch7_summary.ogg"
+    }
+  },
+  {
+    "id": "ch8_opening",
+    "trigger": "ch8_opening",
+    "character": "narrator",
+    "mr": "गल्लीत फुलांचा सुगंध. गणेशोत्सव आला!",
+    "en": "Flowers scent the lane. Ganeshotsav is here!",
+    "hi": "गली में फूलों की खुशबू। गणेशोत्सव आ गया!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.048,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch8_opening.ogg",
+      "en": "res://assets/audio/story/en/ch8_opening.ogg",
+      "hi": "res://assets/audio/story/hi/ch8_opening.ogg"
+    }
+  },
+  {
+    "id": "ch8_alarm",
+    "trigger": "ch8_alarm",
+    "character": "mother",
+    "mr": "उठ, आज आरतीला वेळेत यायचंय.",
+    "en": "Up now. We want to be on time for aarti.",
+    "hi": "उठो, आज आरती में समय पर आना है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.527,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch8_alarm.ogg",
+      "en": "res://assets/audio/story/en/ch8_alarm.ogg",
+      "hi": "res://assets/audio/story/hi/ch8_alarm.ogg"
+    }
+  },
+  {
+    "id": "ch8_prep",
+    "trigger": "ch8_prep",
+    "character": "mother",
+    "mr": "मोदकांचा डबा वरच्या कप्प्यात ठेव.",
+    "en": "Put the modaks in the top pocket.",
+    "hi": "मोदक ऊपर की जेब में रखना।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.904,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch8_prep.ogg",
+      "en": "res://assets/audio/story/en/ch8_prep.ogg",
+      "hi": "res://assets/audio/story/hi/ch8_prep.ogg"
+    }
+  },
+  {
+    "id": "ch8_route",
+    "trigger": "ch8_route",
+    "character": "driver",
+    "mr": "मंडपाजवळचा रस्ता गर्दीचा आहे.",
+    "en": "The road by the pandal is crowded.",
+    "hi": "पंडाल के पास भीड़ है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.016,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch8_route.ogg",
+      "en": "res://assets/audio/story/en/ch8_route.ogg",
+      "hi": "res://assets/audio/story/hi/ch8_route.ogg"
+    }
+  },
+  {
+    "id": "ch8_side",
+    "trigger": "ch8_side",
+    "character": "student",
+    "mr": "फुलांच्या माळा पोचवायला हात देशील?",
+    "en": "Can you help deliver these garlands?",
+    "hi": "फूलों की मालाएँ पहुँचाने में मदद करोगे?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.988,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch8_side.ogg",
+      "en": "res://assets/audio/story/en/ch8_side.ogg",
+      "hi": "res://assets/audio/story/hi/ch8_side.ogg"
+    }
+  },
+  {
+    "id": "ch8_arrival",
+    "trigger": "ch8_arrival",
+    "character": "boss",
+    "mr": "आज काम लवकर आटपूया.",
+    "en": "Let’s wrap up early today.",
+    "hi": "आज काम जल्दी पूरा करें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.616,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch8_arrival.ogg",
+      "en": "res://assets/audio/story/en/ch8_arrival.ogg",
+      "hi": "res://assets/audio/story/hi/ch8_arrival.ogg"
+    }
+  },
+  {
+    "id": "ch8_office",
+    "trigger": "ch8_office",
+    "character": "boss",
+    "mr": "सणाच्या आमंत्रणांची यादी तपासा.",
+    "en": "Check the festival invitation list.",
+    "hi": "उत्सव के निमंत्रण की सूची देखिए।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.383,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch8_office.ogg",
+      "en": "res://assets/audio/story/en/ch8_office.ogg",
+      "hi": "res://assets/audio/story/hi/ch8_office.ogg"
+    }
+  },
+  {
+    "id": "ch8_lunch",
+    "trigger": "ch8_lunch",
+    "character": "student",
+    "mr": "उकडीच्या मोदकांची मजाच वेगळी!",
+    "en": "Nothing like steamed modaks!",
+    "hi": "भाप में बने मोदक की बात ही अलग है!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.003,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch8_lunch.ogg",
+      "en": "res://assets/audio/story/en/ch8_lunch.ogg",
+      "hi": "res://assets/audio/story/hi/ch8_lunch.ogg"
+    }
+  },
+  {
+    "id": "ch8_close",
+    "trigger": "ch8_close",
+    "character": "boss",
+    "mr": "घरी सगळे वाट पाहत असतील.",
+    "en": "Your family must be waiting.",
+    "hi": "घर पर सब इंतज़ार कर रहे होंगे।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.847,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch8_close.ogg",
+      "en": "res://assets/audio/story/en/ch8_close.ogg",
+      "hi": "res://assets/audio/story/hi/ch8_close.ogg"
+    }
+  },
+  {
+    "id": "ch8_summary",
+    "trigger": "ch8_summary",
+    "character": "narrator",
+    "mr": "गणपती बाप्पा मोरया! सगळे एकत्र आले.",
+    "en": "Ganpati Bappa Morya! Everyone’s here.",
+    "hi": "गणपति बाप्पा मोरया! सब एक साथ हैं।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.127,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch8_summary.ogg",
+      "en": "res://assets/audio/story/en/ch8_summary.ogg",
+      "hi": "res://assets/audio/story/hi/ch8_summary.ogg"
+    }
+  },
+  {
+    "id": "ch9_opening",
+    "trigger": "ch9_opening",
+    "character": "narrator",
+    "mr": "आज जादा काम. शेवटची लोकल लक्षात ठेवा.",
+    "en": "Overtime today. Remember the last local.",
+    "hi": "आज देर तक काम है। आखिरी लोकल याद रखना।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.16,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch9_opening.ogg",
+      "en": "res://assets/audio/story/en/ch9_opening.ogg",
+      "hi": "res://assets/audio/story/hi/ch9_opening.ogg"
+    }
+  },
+  {
+    "id": "ch9_alarm",
+    "trigger": "ch9_alarm",
+    "character": "mother",
+    "mr": "रात्री उशीर होणार आहे ना?",
+    "en": "You’ll be late tonight, right?",
+    "hi": "रात को देर होगी ना?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.019,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch9_alarm.ogg",
+      "en": "res://assets/audio/story/en/ch9_alarm.ogg",
+      "hi": "res://assets/audio/story/hi/ch9_alarm.ogg"
+    }
+  },
+  {
+    "id": "ch9_prep",
+    "trigger": "ch9_prep",
+    "character": "mother",
+    "mr": "डब्यात अजून दोन पोळ्या ठेवल्यात.",
+    "en": "I packed two extra rotis.",
+    "hi": "डिब्बे में दो रोटियाँ और रखी हैं।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.791,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch9_prep.ogg",
+      "en": "res://assets/audio/story/en/ch9_prep.ogg",
+      "hi": "res://assets/audio/story/hi/ch9_prep.ogg"
+    }
+  },
+  {
+    "id": "ch9_route",
+    "trigger": "ch9_route",
+    "character": "driver",
+    "mr": "रात्री परतताना फोन करा.",
+    "en": "Call on the way back tonight.",
+    "hi": "रात को लौटते हुए फ़ोन करना।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.563,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch9_route.ogg",
+      "en": "res://assets/audio/story/en/ch9_route.ogg",
+      "hi": "res://assets/audio/story/hi/ch9_route.ogg"
+    }
+  },
+  {
+    "id": "ch9_side",
+    "trigger": "ch9_side",
+    "character": "student",
+    "mr": "जेवायला घरी येशील ना?",
+    "en": "You’ll be back for dinner, right?",
+    "hi": "खाने के लिए घर आओगे ना?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.367,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch9_side.ogg",
+      "en": "res://assets/audio/story/en/ch9_side.ogg",
+      "hi": "res://assets/audio/story/hi/ch9_side.ogg"
+    }
+  },
+  {
+    "id": "ch9_arrival",
+    "trigger": "ch9_arrival",
+    "character": "boss",
+    "mr": "शेवटची ऑर्डर बाकी आहे.",
+    "en": "One last order to go.",
+    "hi": "आखिरी ऑर्डर बाकी है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.692,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch9_arrival.ogg",
+      "en": "res://assets/audio/story/en/ch9_arrival.ogg",
+      "hi": "res://assets/audio/story/hi/ch9_arrival.ogg"
+    }
+  },
+  {
+    "id": "ch9_office",
+    "trigger": "ch9_office",
+    "character": "boss",
+    "mr": "वेळ कमी आहे. पत्ते नीट तपासा.",
+    "en": "Time is short. Check the addresses.",
+    "hi": "समय कम है। पते ध्यान से देखिए।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.944,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch9_office.ogg",
+      "en": "res://assets/audio/story/en/ch9_office.ogg",
+      "hi": "res://assets/audio/story/hi/ch9_office.ogg"
+    }
+  },
+  {
+    "id": "ch9_lunch",
+    "trigger": "ch9_lunch",
+    "character": "student",
+    "mr": "वेळेत जेवून घे. काम थांबू शकतं.",
+    "en": "Eat on time. Work can wait.",
+    "hi": "समय पर खा लो। काम रुक सकता है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.47,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch9_lunch.ogg",
+      "en": "res://assets/audio/story/en/ch9_lunch.ogg",
+      "hi": "res://assets/audio/story/hi/ch9_lunch.ogg"
+    }
+  },
+  {
+    "id": "ch9_close",
+    "trigger": "ch9_close",
+    "character": "boss",
+    "mr": "झालं काम. आता थेट स्टेशनला जा.",
+    "en": "All done. Head straight to the station.",
+    "hi": "काम हुआ। अब सीधे स्टेशन जाओ।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.987,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch9_close.ogg",
+      "en": "res://assets/audio/story/en/ch9_close.ogg",
+      "hi": "res://assets/audio/story/hi/ch9_close.ogg"
+    }
+  },
+  {
+    "id": "ch9_summary",
+    "trigger": "ch9_summary",
+    "character": "narrator",
+    "mr": "रात्र झाली तरी घरात दिवा चालूच होता.",
+    "en": "It was late, but the light was still on.",
+    "hi": "देर हुई, फिर भी घर का दीया जल रहा था।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.384,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch9_summary.ogg",
+      "en": "res://assets/audio/story/en/ch9_summary.ogg",
+      "hi": "res://assets/audio/story/hi/ch9_summary.ogg"
+    }
+  },
+  {
+    "id": "ch10_opening",
+    "trigger": "ch10_opening",
+    "character": "narrator",
+    "mr": "पहिली नोकरी ते आजचा मोठा दिवस. तयार आहात?",
+    "en": "From that first job to today. Ready?",
+    "hi": "पहली नौकरी से आज तक। तैयार हैं?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.2,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch10_opening.ogg",
+      "en": "res://assets/audio/story/en/ch10_opening.ogg",
+      "hi": "res://assets/audio/story/hi/ch10_opening.ogg"
+    }
+  },
+  {
+    "id": "ch10_alarm",
+    "trigger": "ch10_alarm",
+    "character": "mother",
+    "mr": "पहिल्या दिवशीचा गजर आठवतोय का?",
+    "en": "Remember your very first alarm?",
+    "hi": "पहले दिन का अलार्म याद है?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.548,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch10_alarm.ogg",
+      "en": "res://assets/audio/story/en/ch10_alarm.ogg",
+      "hi": "res://assets/audio/story/hi/ch10_alarm.ogg"
+    }
+  },
+  {
+    "id": "ch10_prep",
+    "trigger": "ch10_prep",
+    "character": "mother",
+    "mr": "आज पुन्हा दोन डबे दिलेत.",
+    "en": "I packed two lunches again today.",
+    "hi": "आज फिर दो डिब्बे दिए हैं।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.09,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch10_prep.ogg",
+      "en": "res://assets/audio/story/en/ch10_prep.ogg",
+      "hi": "res://assets/audio/story/hi/ch10_prep.ogg"
+    }
+  },
+  {
+    "id": "ch10_route",
+    "trigger": "ch10_route",
+    "character": "driver",
+    "mr": "आता तर तुम्हालाच सगळे रस्ते माहीत आहेत.",
+    "en": "You know every road now.",
+    "hi": "अब तो आपको सारे रास्ते मालूम हैं।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.578,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch10_route.ogg",
+      "en": "res://assets/audio/story/en/ch10_route.ogg",
+      "hi": "res://assets/audio/story/hi/ch10_route.ogg"
+    }
+  },
+  {
+    "id": "ch10_side",
+    "trigger": "ch10_side",
+    "character": "student",
+    "mr": "पहिल्या दिवसासारखं पुन्हा एकत्र जेवूया?",
+    "en": "Share lunch like our first day?",
+    "hi": "पहले दिन की तरह साथ खाएँ?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.432,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch10_side.ogg",
+      "en": "res://assets/audio/story/en/ch10_side.ogg",
+      "hi": "res://assets/audio/story/hi/ch10_side.ogg"
+    }
+  },
+  {
+    "id": "ch10_arrival",
+    "trigger": "ch10_arrival",
+    "character": "boss",
+    "mr": "संपूर्ण संघ तुमच्यावर विसंबून आहे.",
+    "en": "The whole team is counting on you.",
+    "hi": "पूरी टीम को आप पर भरोसा है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.571,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch10_arrival.ogg",
+      "en": "res://assets/audio/story/en/ch10_arrival.ogg",
+      "hi": "res://assets/audio/story/hi/ch10_arrival.ogg"
+    }
+  },
+  {
+    "id": "ch10_office",
+    "trigger": "ch10_office",
+    "character": "boss",
+    "mr": "शेवटचं सादरीकरण लक्षात राहिलं पाहिजे.",
+    "en": "Make this last presentation memorable.",
+    "hi": "आखिरी प्रस्तुति यादगार बनाओ।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.735,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch10_office.ogg",
+      "en": "res://assets/audio/story/en/ch10_office.ogg",
+      "hi": "res://assets/audio/story/hi/ch10_office.ogg"
+    }
+  },
+  {
+    "id": "ch10_lunch",
+    "trigger": "ch10_lunch",
+    "character": "student",
+    "mr": "या डब्यापासूनच आपली मैत्री सुरू झाली.",
+    "en": "Our friendship began with this tiffin.",
+    "hi": "इसी डिब्बे से हमारी दोस्ती हुई थी।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.579,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch10_lunch.ogg",
+      "en": "res://assets/audio/story/en/ch10_lunch.ogg",
+      "hi": "res://assets/audio/story/hi/ch10_lunch.ogg"
+    }
+  },
+  {
+    "id": "ch10_close",
+    "trigger": "ch10_close",
+    "character": "boss",
+    "mr": "काम फत्ते! सगळ्यांना तुमचा अभिमान आहे.",
+    "en": "Job done! You’ve made us proud.",
+    "hi": "काम पूरा! सबको आप पर गर्व है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.595,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch10_close.ogg",
+      "en": "res://assets/audio/story/en/ch10_close.ogg",
+      "hi": "res://assets/audio/story/hi/ch10_close.ogg"
+    }
+  },
+  {
+    "id": "ch10_summary",
+    "trigger": "ch10_summary",
+    "character": "narrator",
+    "mr": "मुंबईकर नंबर एक. प्रवास अजून बाकी आहे!",
+    "en": "Mumbai’s number one. More journeys await!",
+    "hi": "मुंबईकर नंबर एक। सफ़र अभी बाकी है!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.303,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/ch10_summary.ogg",
+      "en": "res://assets/audio/story/en/ch10_summary.ogg",
+      "hi": "res://assets/audio/story/hi/ch10_summary.ogg"
+    }
+  },
+  {
+    "id": "life_missed",
+    "trigger": "life_missed",
+    "character": "staff",
+    "mr": "गाडी गेली. पुढच्या गाडीची वाट पाहा.",
+    "en": "That train has left. Wait for the next one.",
+    "hi": "गाड़ी चली गई। अगली का इंतज़ार करें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.986,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_missed.ogg",
+      "en": "res://assets/audio/story/en/life_missed.ogg",
+      "hi": "res://assets/audio/story/hi/life_missed.ogg"
+    }
+  },
+  {
+    "id": "life_retry",
+    "trigger": "life_retry",
+    "character": "staff",
+    "mr": "घाई नको. जिन्यानेच जा.",
+    "en": "No hurry. Use the stairs.",
+    "hi": "जल्दी मत करो। सीढ़ियों से जाओ।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.186,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_retry.ogg",
+      "en": "res://assets/audio/story/en/life_retry.ogg",
+      "hi": "res://assets/audio/story/hi/life_retry.ogg"
+    }
+  },
+  {
+    "id": "life_transfer",
+    "trigger": "life_transfer",
+    "character": "staff",
+    "mr": "घणसोलीला उतरून फलक तपासा.",
+    "en": "Get off at Ghansoli and check the board.",
+    "hi": "घणसोली उतरकर बोर्ड देखें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.468,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_transfer.ogg",
+      "en": "res://assets/audio/story/en/life_transfer.ogg",
+      "hi": "res://assets/audio/story/hi/life_transfer.ogg"
+    }
+  },
+  {
+    "id": "life_bridge",
+    "trigger": "life_bridge",
+    "character": "staff",
+    "mr": "पूल मोकळा आहे. इकडून या.",
+    "en": "The bridge is clear. This way.",
+    "hi": "पुल खाली है। इधर आइए।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.187,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_bridge.ogg",
+      "en": "res://assets/audio/story/en/life_bridge.ogg",
+      "hi": "res://assets/audio/story/hi/life_bridge.ogg"
+    }
+  },
+  {
+    "id": "life_pay",
+    "trigger": "life_pay",
+    "character": "boss",
+    "mr": "आज पगाराचा दिवस. पावती तपासा.",
+    "en": "Payday. Check your payslip.",
+    "hi": "आज वेतन का दिन है। पर्ची जाँचिए।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.061,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_pay.ogg",
+      "en": "res://assets/audio/story/en/life_pay.ogg",
+      "hi": "res://assets/audio/story/hi/life_pay.ogg"
+    }
+  },
+  {
+    "id": "life_save",
+    "trigger": "life_save",
+    "character": "senior",
+    "mr": "थोडे पैसे बाजूला ठेवले की बरं वाटतं.",
+    "en": "It feels good to put a little aside.",
+    "hi": "थोड़ा पैसा बचाकर अच्छा लगता है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.69,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_save.ogg",
+      "en": "res://assets/audio/story/en/life_save.ogg",
+      "hi": "res://assets/audio/story/hi/life_save.ogg"
+    }
+  },
+  {
+    "id": "life_promotion",
+    "trigger": "life_promotion",
+    "character": "boss",
+    "mr": "तुमची बढती झाली. मनापासून अभिनंदन!",
+    "en": "You’ve been promoted. Congratulations!",
+    "hi": "आपकी तरक्की हुई। बहुत बधाई!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.284,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_promotion.ogg",
+      "en": "res://assets/audio/story/en/life_promotion.ogg",
+      "hi": "res://assets/audio/story/hi/life_promotion.ogg"
+    }
+  },
+  {
+    "id": "life_legend",
+    "trigger": "life_legend",
+    "character": "mother",
+    "mr": "तुझ्या पहिल्या डब्याची गोष्ट अजून आठवते.",
+    "en": "I still remember your first lunchbox.",
+    "hi": "तुम्हारा पहला डिब्बा अब भी याद है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.153,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_legend.ogg",
+      "en": "res://assets/audio/story/en/life_legend.ogg",
+      "hi": "res://assets/audio/story/hi/life_legend.ogg"
+    }
+  },
+  {
+    "id": "life_festival",
+    "trigger": "life_festival",
+    "character": "mother",
+    "mr": "आरती झाली. चला प्रसाद घेऊया.",
+    "en": "Aarti is over. Let’s share the prasad.",
+    "hi": "आरती हो गई। चलो प्रसाद लें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.811,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_festival.ogg",
+      "en": "res://assets/audio/story/en/life_festival.ogg",
+      "hi": "res://assets/audio/story/hi/life_festival.ogg"
+    }
+  },
+  {
+    "id": "life_diwali",
+    "trigger": "life_diwali",
+    "character": "mother",
+    "mr": "शुभ दीपावली! आकाशकंदील किती छान दिसतोय!",
+    "en": "Happy Diwali! Look at that beautiful lantern!",
+    "hi": "शुभ दीपावली! कितना सुंदर आकाशदीप है!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 4.04,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_diwali.ogg",
+      "en": "res://assets/audio/story/en/life_diwali.ogg",
+      "hi": "res://assets/audio/story/hi/life_diwali.ogg"
+    }
+  },
+  {
+    "id": "life_lamps",
+    "trigger": "life_lamps",
+    "character": "student",
+    "mr": "यंदा पणत्या आपण रंगवल्या आहेत.",
+    "en": "We painted the lamps ourselves this year.",
+    "hi": "इस साल दीये हमने रंगे हैं।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.235,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_lamps.ogg",
+      "en": "res://assets/audio/story/en/life_lamps.ogg",
+      "hi": "res://assets/audio/story/hi/life_lamps.ogg"
+    }
+  },
+  {
+    "id": "life_garlands",
+    "trigger": "life_garlands",
+    "character": "vendor",
+    "mr": "झेंडूच्या माळा तयार आहेत.",
+    "en": "The marigold garlands are ready.",
+    "hi": "गेंदे की मालाएँ तैयार हैं।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.303,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_garlands.ogg",
+      "en": "res://assets/audio/story/en/life_garlands.ogg",
+      "hi": "res://assets/audio/story/hi/life_garlands.ogg"
+    }
+  },
+  {
+    "id": "life_dinner",
+    "trigger": "life_dinner",
+    "character": "senior",
+    "mr": "तुझी आवडती आमटी केलीय.",
+    "en": "We made your favourite dal.",
+    "hi": "तुम्हारी पसंद की दाल बनाई है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.596,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_dinner.ogg",
+      "en": "res://assets/audio/story/en/life_dinner.ogg",
+      "hi": "res://assets/audio/story/hi/life_dinner.ogg"
+    }
+  },
+  {
+    "id": "life_night",
+    "trigger": "life_night",
+    "character": "senior",
+    "mr": "आलास का रे चंद्रा? खिडकीतून बघ जरा.",
+    "en": "Hello moon! Take a look out the window.",
+    "hi": "चाँद आ गया? खिड़की से देखो।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.414,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_night.ogg",
+      "en": "res://assets/audio/story/en/life_night.ogg",
+      "hi": "res://assets/audio/story/hi/life_night.ogg"
+    }
+  },
+  {
+    "id": "life_evening",
+    "trigger": "life_evening",
+    "character": "student",
+    "mr": "संध्याकाळची गर्दी सुरू झाली.",
+    "en": "The evening rush has started.",
+    "hi": "शाम की भीड़ शुरू हो गई।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.841,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_evening.ogg",
+      "en": "res://assets/audio/story/en/life_evening.ogg",
+      "hi": "res://assets/audio/story/hi/life_evening.ogg"
+    }
+  },
+  {
+    "id": "life_overtime",
+    "trigger": "life_overtime",
+    "character": "boss",
+    "mr": "उशीर झालाय. आता घरी जा.",
+    "en": "It’s late. Head home now.",
+    "hi": "देर हो गई। अब घर जाओ।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.396,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_overtime.ogg",
+      "en": "res://assets/audio/story/en/life_overtime.ogg",
+      "hi": "res://assets/audio/story/hi/life_overtime.ogg"
+    }
+  },
+  {
+    "id": "life_safe",
+    "trigger": "life_safe",
+    "character": "staff",
+    "mr": "पिवळ्या रेषेच्या मागेच थांबा.",
+    "en": "Stay behind the yellow line.",
+    "hi": "पीली रेखा के पीछे रहें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.961,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_safe.ogg",
+      "en": "res://assets/audio/story/en/life_safe.ogg",
+      "hi": "res://assets/audio/story/hi/life_safe.ogg"
+    }
+  },
+  {
+    "id": "life_journal",
+    "trigger": "life_journal",
+    "character": "narrator",
+    "mr": "आजची तीन आव्हानं पाहूया.",
+    "en": "Let’s see today’s three challenges.",
+    "hi": "आज की तीन चुनौतियाँ देखें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.507,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_journal.ogg",
+      "en": "res://assets/audio/story/en/life_journal.ogg",
+      "hi": "res://assets/audio/story/hi/life_journal.ogg"
+    }
+  },
+  {
+    "id": "life_week",
+    "trigger": "life_week",
+    "character": "narrator",
+    "mr": "या आठवड्यात जमेल तेवढंच करा.",
+    "en": "Do what you can this week.",
+    "hi": "इस हफ़्ते जितना हो सके उतना करें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.891,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_week.ogg",
+      "en": "res://assets/audio/story/en/life_week.ogg",
+      "hi": "res://assets/audio/story/hi/life_week.ogg"
+    }
+  },
+  {
+    "id": "life_claim",
+    "trigger": "life_claim",
+    "character": "narrator",
+    "mr": "बक्षीस खात्यात जमा झालं.",
+    "en": "Your reward is in your wallet.",
+    "hi": "इनाम खाते में आ गया।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.543,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_claim.ogg",
+      "en": "res://assets/audio/story/en/life_claim.ogg",
+      "hi": "res://assets/audio/story/hi/life_claim.ogg"
+    }
+  },
+  {
+    "id": "life_career",
+    "trigger": "life_career",
+    "character": "boss",
+    "mr": "तुमची प्रगती बघूया का?",
+    "en": "Let’s review your progress.",
+    "hi": "आपकी प्रगति देखें?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.597,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_career.ogg",
+      "en": "res://assets/audio/story/en/life_career.ogg",
+      "hi": "res://assets/audio/story/hi/life_career.ogg"
+    }
+  },
+  {
+    "id": "life_friend",
+    "trigger": "life_friend",
+    "character": "student",
+    "mr": "एवढ्या दिवसांनी आपण भेटतोय!",
+    "en": "It’s been ages since we met!",
+    "hi": "कितने दिनों बाद मिले हैं!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.774,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_friend.ogg",
+      "en": "res://assets/audio/story/en/life_friend.ogg",
+      "hi": "res://assets/audio/story/hi/life_friend.ogg"
+    }
+  },
+  {
+    "id": "life_home",
+    "trigger": "life_home",
+    "character": "mother",
+    "mr": "घरात पाऊल ठेवलं की थकवा जातो.",
+    "en": "One step inside and the tiredness fades.",
+    "hi": "घर आते ही थकान मिट जाती है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.677,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_home.ogg",
+      "en": "res://assets/audio/story/en/life_home.ogg",
+      "hi": "res://assets/audio/story/hi/life_home.ogg"
+    }
+  },
+  {
+    "id": "life_pass",
+    "trigger": "life_pass",
+    "character": "staff",
+    "mr": "पास नसेल तर डावीकडे तिकीट तपासा.",
+    "en": "No pass? Validate your ticket on the left.",
+    "hi": "पास नहीं है तो बाईं ओर टिकट जाँचें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.838,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_pass.ogg",
+      "en": "res://assets/audio/story/en/life_pass.ogg",
+      "hi": "res://assets/audio/story/hi/life_pass.ogg"
+    }
+  },
+  {
+    "id": "life_bag",
+    "trigger": "life_bag",
+    "character": "mother",
+    "mr": "बॅगेची साखळी लावलीस ना?",
+    "en": "Did you zip up the bag?",
+    "hi": "बैग की ज़िप बंद की?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.975,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_bag.ogg",
+      "en": "res://assets/audio/story/en/life_bag.ogg",
+      "hi": "res://assets/audio/story/hi/life_bag.ogg"
+    }
+  },
+  {
+    "id": "life_food",
+    "trigger": "life_food",
+    "character": "mother",
+    "mr": "गरम पोहे तयार आहेत.",
+    "en": "Hot poha is ready.",
+    "hi": "गरम पोहा तैयार है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.808,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_food.ogg",
+      "en": "res://assets/audio/story/en/life_food.ogg",
+      "hi": "res://assets/audio/story/hi/life_food.ogg"
+    }
+  },
+  {
+    "id": "life_clothes",
+    "trigger": "life_clothes",
+    "character": "mother",
+    "mr": "निळा शर्ट छान दिसतो.",
+    "en": "The blue shirt looks good.",
+    "hi": "नीली कमीज़ अच्छी लगती है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.775,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_clothes.ogg",
+      "en": "res://assets/audio/story/en/life_clothes.ogg",
+      "hi": "res://assets/audio/story/hi/life_clothes.ogg"
+    }
+  },
+  {
+    "id": "life_schedule",
+    "trigger": "life_schedule",
+    "character": "staff",
+    "mr": "गाडीची वेळ निघण्याआधी तपासा.",
+    "en": "Check the time before leaving.",
+    "hi": "निकलने से पहले समय देख लें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.366,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_schedule.ogg",
+      "en": "res://assets/audio/story/en/life_schedule.ogg",
+      "hi": "res://assets/audio/story/hi/life_schedule.ogg"
+    }
+  },
+  {
+    "id": "life_coffee",
+    "trigger": "life_coffee",
+    "character": "student",
+    "mr": "दोन मिनिटं बसू. चहा घेशील?",
+    "en": "Sit for a minute. Tea?",
+    "hi": "दो मिनट बैठते हैं। चाय लोगे?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.156,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_coffee.ogg",
+      "en": "res://assets/audio/story/en/life_coffee.ogg",
+      "hi": "res://assets/audio/story/hi/life_coffee.ogg"
+    }
+  },
+  {
+    "id": "life_extra",
+    "trigger": "life_extra",
+    "character": "boss",
+    "mr": "वेळ असेल तर अजून एक काम आहे.",
+    "en": "There’s another task if you have time.",
+    "hi": "समय हो तो एक और काम है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.166,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_extra.ogg",
+      "en": "res://assets/audio/story/en/life_extra.ogg",
+      "hi": "res://assets/audio/story/hi/life_extra.ogg"
+    }
+  },
+  {
+    "id": "life_welcome",
+    "trigger": "life_welcome",
+    "character": "boss",
+    "mr": "दोन पाहुणे स्वागतकक्षात आहेत.",
+    "en": "Two guests are at reception.",
+    "hi": "दो मेहमान स्वागत कक्ष में हैं।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.204,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_welcome.ogg",
+      "en": "res://assets/audio/story/en/life_welcome.ogg",
+      "hi": "res://assets/audio/story/hi/life_welcome.ogg"
+    }
+  },
+  {
+    "id": "life_meeting",
+    "trigger": "life_meeting",
+    "character": "boss",
+    "mr": "बैठकीची नोंद कोण घेणार?",
+    "en": "Who will take the minutes?",
+    "hi": "बैठक के नोट्स कौन लेगा?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.861,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_meeting.ogg",
+      "en": "res://assets/audio/story/en/life_meeting.ogg",
+      "hi": "res://assets/audio/story/hi/life_meeting.ogg"
+    }
+  },
+  {
+    "id": "life_match",
+    "trigger": "life_match",
+    "character": "boss",
+    "mr": "जोड्या लावायला सुरुवात करूया.",
+    "en": "Let’s match the pairs.",
+    "hi": "जोड़ियाँ मिलाना शुरू करें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.898,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_match.ogg",
+      "en": "res://assets/audio/story/en/life_match.ogg",
+      "hi": "res://assets/audio/story/hi/life_match.ogg"
+    }
+  },
+  {
+    "id": "life_email",
+    "trigger": "life_email",
+    "character": "boss",
+    "mr": "कोणत्या पत्राला आधी उत्तर द्याल?",
+    "en": "Which email will you answer first?",
+    "hi": "किस ईमेल का जवाब पहले देंगे?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.102,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_email.ogg",
+      "en": "res://assets/audio/story/en/life_email.ogg",
+      "hi": "res://assets/audio/story/hi/life_email.ogg"
+    }
+  },
+  {
+    "id": "life_presentation",
+    "trigger": "life_presentation",
+    "character": "boss",
+    "mr": "चित्रांचा क्रम लक्षात ठेवा.",
+    "en": "Remember the slide order.",
+    "hi": "स्लाइड का क्रम याद रखें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.921,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_presentation.ogg",
+      "en": "res://assets/audio/story/en/life_presentation.ogg",
+      "hi": "res://assets/audio/story/hi/life_presentation.ogg"
+    }
+  },
+  {
+    "id": "life_deadline",
+    "trigger": "life_deadline",
+    "character": "boss",
+    "mr": "घड्याळाकडे लक्ष असू द्या.",
+    "en": "Keep an eye on the clock.",
+    "hi": "घड़ी पर ध्यान रखें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.782,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_deadline.ogg",
+      "en": "res://assets/audio/story/en/life_deadline.ogg",
+      "hi": "res://assets/audio/story/hi/life_deadline.ogg"
+    }
+  },
+  {
+    "id": "life_diwali_open",
+    "trigger": "life_diwali_open",
+    "character": "narrator",
+    "mr": "खिडकीत कंदील आणि दारात रांगोळी.",
+    "en": "Lanterns in the window, rangoli at the door.",
+    "hi": "खिड़की पर कंदील और दरवाज़े पर रंगोली।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.045,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_diwali_open.ogg",
+      "en": "res://assets/audio/story/en/life_diwali_open.ogg",
+      "hi": "res://assets/audio/story/hi/life_diwali_open.ogg"
+    }
+  },
+  {
+    "id": "life_diwali_route",
+    "trigger": "life_diwali_route",
+    "character": "driver",
+    "mr": "दिव्यांची रांग बघा. काय रोषणाई!",
+    "en": "Look at the row of lamps. What a sight!",
+    "hi": "दीयों की कतार देखिए। क्या रोशनी है!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.531,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_diwali_route.ogg",
+      "en": "res://assets/audio/story/en/life_diwali_route.ogg",
+      "hi": "res://assets/audio/story/hi/life_diwali_route.ogg"
+    }
+  },
+  {
+    "id": "life_diwali_side",
+    "trigger": "life_diwali_side",
+    "character": "student",
+    "mr": "फराळाचा डबा पोचवशील का?",
+    "en": "Could you deliver the Diwali treats?",
+    "hi": "मिठाइयों का डिब्बा पहुँचा दोगे?",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.744,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_diwali_side.ogg",
+      "en": "res://assets/audio/story/en/life_diwali_side.ogg",
+      "hi": "res://assets/audio/story/hi/life_diwali_side.ogg"
+    }
+  },
+  {
+    "id": "life_diwali_lunch",
+    "trigger": "life_diwali_lunch",
+    "character": "student",
+    "mr": "तुझ्या चकल्या सगळ्यांना आवडल्या.",
+    "en": "Everyone loved your chakli.",
+    "hi": "सबको तुम्हारी चकली पसंद आई।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.806,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_diwali_lunch.ogg",
+      "en": "res://assets/audio/story/en/life_diwali_lunch.ogg",
+      "hi": "res://assets/audio/story/hi/life_diwali_lunch.ogg"
+    }
+  },
+  {
+    "id": "life_diwali_summary",
+    "trigger": "life_diwali_summary",
+    "character": "narrator",
+    "mr": "आज सगळी मुंबई उजळून निघाली.",
+    "en": "All of Mumbai lit up tonight.",
+    "hi": "आज सारी मुंबई जगमगा उठी।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.762,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_diwali_summary.ogg",
+      "en": "res://assets/audio/story/en/life_diwali_summary.ogg",
+      "hi": "res://assets/audio/story/hi/life_diwali_summary.ogg"
+    }
+  },
+  {
+    "id": "life_auto",
+    "trigger": "life_auto",
+    "character": "driver",
+    "mr": "चला, नाक्यापर्यंत सोडतो.",
+    "en": "I’ll drop you at the corner.",
+    "hi": "चलो, मोड़ तक छोड़ देता हूँ।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.716,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_auto.ogg",
+      "en": "res://assets/audio/story/en/life_auto.ogg",
+      "hi": "res://assets/audio/story/hi/life_auto.ogg"
+    }
+  },
+  {
+    "id": "life_walk",
+    "trigger": "life_walk",
+    "character": "vendor",
+    "mr": "चालत गेलात तर डावीकडे बाग लागेल.",
+    "en": "Walk past the garden on the left.",
+    "hi": "पैदल जाएँ तो बाईं ओर बगीचा है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.914,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_walk.ogg",
+      "en": "res://assets/audio/story/en/life_walk.ogg",
+      "hi": "res://assets/audio/story/hi/life_walk.ogg"
+    }
+  },
+  {
+    "id": "life_regular",
+    "trigger": "life_regular",
+    "character": "senior",
+    "mr": "नेहमीची जागा रिकामी आहे आज.",
+    "en": "Our usual spot is free today.",
+    "hi": "आज हमारी जगह खाली है।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.055,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_regular.ogg",
+      "en": "res://assets/audio/story/en/life_regular.ogg",
+      "hi": "res://assets/audio/story/hi/life_regular.ogg"
+    }
+  },
+  {
+    "id": "life_vendor",
+    "trigger": "life_vendor",
+    "character": "vendor",
+    "mr": "आज उधारी नाही, चहा माझ्याकडून!",
+    "en": "No tab today. This tea’s on me!",
+    "hi": "आज उधार नहीं, चाय मेरी तरफ़ से!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 1.919,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_vendor.ogg",
+      "en": "res://assets/audio/story/en/life_vendor.ogg",
+      "hi": "res://assets/audio/story/hi/life_vendor.ogg"
+    }
+  },
+  {
+    "id": "life_help",
+    "trigger": "life_help",
+    "character": "staff",
+    "mr": "तुमच्या मदतीमुळे त्यांची गाडी सुटली नाही.",
+    "en": "With your help they caught their train.",
+    "hi": "आपकी मदद से उनकी ट्रेन नहीं छूटी।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.775,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_help.ogg",
+      "en": "res://assets/audio/story/en/life_help.ogg",
+      "hi": "res://assets/audio/story/hi/life_help.ogg"
+    }
+  },
+  {
+    "id": "life_rain",
+    "trigger": "life_rain",
+    "character": "driver",
+    "mr": "रस्त्यावर पाणी आहे. सावकाश जाऊ.",
+    "en": "Water on the road. Let’s take it slowly.",
+    "hi": "सड़क पर पानी है। आराम से चलें।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.723,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_rain.ogg",
+      "en": "res://assets/audio/story/en/life_rain.ogg",
+      "hi": "res://assets/audio/story/hi/life_rain.ogg"
+    }
+  },
+  {
+    "id": "life_commute",
+    "trigger": "life_commute",
+    "character": "narrator",
+    "mr": "आजचं ध्येय एकच. लोकल पकड!",
+    "en": "One goal today. Catch that local!",
+    "hi": "आज एक ही लक्ष्य। लोकल पकड़ो!",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.552,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_commute.ogg",
+      "en": "res://assets/audio/story/en/life_commute.ogg",
+      "hi": "res://assets/audio/story/hi/life_commute.ogg"
+    }
+  },
+  {
+    "id": "life_life",
+    "trigger": "life_life",
+    "character": "mother",
+    "mr": "रोजची धावपळ. पण नाश्ता चुकवू नकोस.",
+    "en": "Same old rush. Don’t miss breakfast.",
+    "hi": "रोज़ की भागदौड़। नाश्ता मत छोड़ना।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 3.548,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_life.ogg",
+      "en": "res://assets/audio/story/en/life_life.ogg",
+      "hi": "res://assets/audio/story/hi/life_life.ogg"
+    }
+  },
+  {
+    "id": "life_thanks",
+    "trigger": "life_thanks",
+    "character": "student",
+    "mr": "डब्यासाठी आणि मैत्रीसाठी धन्यवाद.",
+    "en": "Thanks for lunch and for being a friend.",
+    "hi": "खाने और दोस्ती के लिए धन्यवाद।",
+    "priority": 65,
+    "cooldown": 0,
+    "probability": 1,
+    "emotion": "warm",
+    "subtitle_duration": 2.406,
+    "audio": {
+      "mr": "res://assets/audio/story/mr/life_thanks.ogg",
+      "en": "res://assets/audio/story/en/life_thanks.ogg",
+      "hi": "res://assets/audio/story/hi/life_thanks.ogg"
+    }
+  }
+]

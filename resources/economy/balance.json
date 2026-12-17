@@ -1,0 +1,16 @@
+{
+  "auto": 45,
+  "ticket": 20,
+  "pass": 8,
+  "lunch": 60,
+  "gear": 350,
+  "rent": 3200,
+  "allowance": 90,
+  "bonus": 60,
+  "breakfast": 30,
+  "ride_xp": 25,
+  "time_xp": 15,
+  "work_xp": 20,
+  "chapter_xp": 40,
+  "side_xp": 12
+}

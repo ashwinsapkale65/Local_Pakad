@@ -1,0 +1,66 @@
+[
+ [
+  "Trainee",
+  0,
+  0,
+  25000,
+  "Welcome visitors",
+  "Mint"
+ ],
+ [
+  "Junior Employee",
+  80,
+  2,
+  27500,
+  "Manage inbox",
+  "Azure"
+ ],
+ [
+  "Employee",
+  210,
+  5,
+  30000,
+  "Check stock",
+  "Lime"
+ ],
+ [
+  "Senior Employee",
+  340,
+  8,
+  34000,
+  "Lead meetings",
+  "Rose"
+ ],
+ [
+  "Team Lead",
+  490,
+  12,
+  40000,
+  "Plan a pitch",
+  "Gold"
+ ],
+ [
+  "Assistant Manager",
+  710,
+  18,
+  48000,
+  "Dispatch",
+  "Coral"
+ ],
+ [
+  "Manager",
+  880,
+  21,
+  57000,
+  "Coach a team",
+  "Violet"
+ ],
+ [
+  "Mumbai Corporate Legend",
+  1080,
+  26,
+  70000,
+  "Final review",
+  "Sunrise"
+ ]
+]

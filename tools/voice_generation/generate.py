@@ -15,7 +15,10 @@ DATA = ROOT / "resources/dialogues"
 RATE = 24000
 read = lambda p: json.loads(p.read_text(encoding="utf8"))
 cast = read(ROOT / "resources/voice_profiles/cast.json")
-rows = read(DATA / "lines.json")
+story = "--story" in sys.argv
+if story: sys.argv.remove("--story")
+script = "story.json" if story else "lines.json"
+rows = read(DATA / script)
 styles = {"energetic":1.04,"anxious":1.045,"sad":.91,"tired":.94,"relieved":.96,"urgent":1.035}
 models = {}
 
@@ -69,7 +72,7 @@ def main():
     parser.add_argument("--force",action="store_true")
     parser.add_argument("--merge",action="store_true")
     opt=parser.parse_args()
-    logs=ROOT/"docs/audio"
+    logs=ROOT/("docs/audio/story" if story else "docs/audio")
     logs.mkdir(parents=True,exist_ok=True)
     if opt.merge:
         merged={}
@@ -82,8 +85,8 @@ def main():
                 assert hashlib.sha256(f.read_bytes()).hexdigest()==item["sha256"]
                 merged.setdefault(row["id"],{})[lang]=item["seconds"]
                 if lang=="mr": row["subtitle_duration"]=item["seconds"]
-        (DATA/"durations.json").write_text(json.dumps(merged,indent=1)+"\n",encoding="utf8")
-        (DATA/"lines.json").write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+        (DATA/("story_durations.json" if story else "durations.json")).write_text(json.dumps(merged,indent=1)+"\n",encoding="utf8")
+        (DATA/script).write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
         print(len(merged),"lines verified in all languages")
         return
     errors=0

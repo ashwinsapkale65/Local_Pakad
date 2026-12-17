@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/story/chapter.gd" id="1"]
+[resource]
+script = ExtResource("1")
+number = 4
+title = "मुंबईचा पाऊस"
+english = "Cloudburst"
+opening = "The rain has swallowed the lane. Salim knows a dry way round, and the local is running late."
+main = "Get an umbrella and catch the delayed local."
+mr = "छत्री घ्या आणि उशिरा येणारी लोकल पकडा."
+optional = "side_4"
+weather = 4
+crowd = 2
+difficulty = 2
+events = Array[String](["surge","delay"])
+tasks = Array[String](["match"])
+prerequisite = 3
+next = 5
+reward = 275
+deadline = 575
+evening = false
+interchange = false
+festival = ""
+needs = "umbrella"
+start = 510

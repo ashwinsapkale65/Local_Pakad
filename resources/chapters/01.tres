@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/story/chapter.gd" id="1"]
+[resource]
+script = ExtResource("1")
+number = 1
+title = "पहिली नोकरी"
+english = "First day"
+opening = "At 23, your first job starts today. Aai has packed two lunches. Who is the second one for?"
+main = "Catch the Thane local and meet Mira by 09:30."
+mr = "ठाणे लोकल पकडून साडेनऊपर्यंत मीराला भेटा."
+optional = "side_1"
+weather = 0
+crowd = 0
+difficulty = 0
+events = Array[String](["boss"])
+tasks = Array[String](["welcome"])
+prerequisite = 0
+next = 2
+reward = 200
+deadline = 570
+evening = false
+interchange = false
+festival = ""
+needs = "time"
+start = 510

@@ -12,6 +12,7 @@ var faces=1
 var trip_seconds=4.6
 var called=false
 var scheduled=false
+var destinations=[]
 var arrivals=0
 var openness := 1.0
 var speed := 0.0
@@ -33,7 +34,7 @@ func _ready():
 		for j in [-6,6]:
 			for k in [-1,1]:
 				wheels.append(Art.model(car,"trains/hub",Vector3(-1.311,.444,j+.923*k)))
-		Art.signboard(car,schedule.destination,Vector3(0,3.433,9.228),1.82,.335,"ffbe24")
+		destinations.append(Art.signboard(car,schedule.destination,Vector3(0,3.433,9.228),1.82,.335,"ffbe24"))
 		for j in [-6,0,6]:
 			for s in [-1,1]:
 				var door = Art.model(car,"trains/door",Vector3(-1.665,2.291,j+s*1.39))

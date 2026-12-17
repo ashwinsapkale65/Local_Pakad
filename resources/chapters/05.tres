@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/story/chapter.gd" id="1"]
+[resource]
+script = ExtResource("1")
+number = 5
+title = "पगाराचा दिवस"
+english = "First payday"
+opening = "Aai found your first shopping list. Three mangoes and a fridge. Time to look at the budget."
+main = "Check orders, pay rent and choose savings."
+mr = "काम पूर्ण करा. भाडे भरा आणि बचत ठरवा."
+optional = "side_5"
+weather = 0
+crowd = 1
+difficulty = 1
+events = Array[String](["queue"])
+tasks = Array[String](["match"])
+prerequisite = 4
+next = 6
+reward = 300
+deadline = 570
+evening = false
+interchange = false
+festival = ""
+needs = "catch"
+start = 510

@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/story/chapter.gd" id="1"]
+[resource]
+script = ExtResource("1")
+number = 10
+title = "मुंबईकर नंबर १"
+english = "Mumbai Legend"
+opening = "Two lunchboxes again. This time one is for the friend who gave you a seat on your first day."
+main = "Connect, present and get home. Office rep 24."
+mr = "गाडी बदला, सादरीकरण करा आणि घरी पोचा."
+optional = "side_10"
+weather = 4
+crowd = 2
+difficulty = 3
+events = Array[String](["platform","delay"])
+tasks = Array[String](["match","presentation"])
+prerequisite = 9
+next = 10
+reward = 425
+deadline = 575
+evening = true
+interchange = true
+festival = ""
+needs = "connection"
+start = 495

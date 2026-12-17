@@ -1,0 +1,25 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/story/chapter.gd" id="1"]
+[resource]
+script = ExtResource("1")
+number = 9
+title = "शेवटची लोकल"
+english = "Last local"
+opening = "One order is stuck. Baba says he will keep dinner warm, even if the whole building goes to sleep."
+main = "Finish overtime and board the 22:50 home."
+mr = "जादा काम संपवून शेवटची लोकल पकडा."
+optional = "side_9"
+weather = 1
+crowd = 2
+difficulty = 2
+events = Array[String](["boss"])
+tasks = Array[String](["deadline"])
+prerequisite = 8
+next = 10
+reward = 400
+deadline = 570
+evening = true
+interchange = false
+festival = ""
+needs = "evening"
+start = 510
